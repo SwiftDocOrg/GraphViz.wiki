@@ -18,6 +18,22 @@ twopi draws graphs using a radial layout (see G. Wills, Symposium on Graph Drawi
 case twopi
 ```
 
+## patchwork
+
+patchwork draws the graph as a squarified treemap (see M. Bruls et al., "Squarified treemaps", Proc. Joint Eurographics and IEEE TCVG Symp. on Visualization, 2000, pp. 33-42). The clusters of the graph are used to specify the tree.
+
+``` swift
+case patchwork
+```
+
+## sfdp
+
+sfdp also draws undirected graphs using the \`\`spring'' model described above, but it uses a multi-scale approach to produce layouts of large graphs in a reasonably short time.
+
+``` swift
+case sfdp
+```
+
 ## circo
 
 circo draws graphs using a circular layout (see Six and Tollis, GD '99 and ALENEX '99, and Kaufmann and Wiese, GD '02.) The tool identifies biconnected components and draws the nodes of the component on a circle. The block‐cutpoint tree is then laid out using a recursive radial algorithm. Edge crossings within a circle are minimized by placing as many edges on the circle's perimeter as possible. In particular, if the component is outerplanar, the component will have a planar layout.
@@ -25,14 +41,6 @@ If a node belongs to multiple non‐trivial biconnected components, the layout p
 
 ``` swift
 case circo
-```
-
-## dot
-
-dot draws directed graphs. It works well on DAGs and other graphs that can be drawn as hierarchies.
-
-``` swift
-case dot
 ```
 
 ## neato
@@ -43,12 +51,12 @@ neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, I
 case neato
 ```
 
-## patchwork
+## dot
 
-patchwork draws the graph as a squarified treemap (see M. Bruls et al., "Squarified treemaps", Proc. Joint Eurographics and IEEE TCVG Symp. on Visualization, 2000, pp. 33-42). The clusters of the graph are used to specify the tree.
+dot draws directed graphs. It works well on DAGs and other graphs that can be drawn as hierarchies.
 
 ``` swift
-case patchwork
+case dot
 ```
 
 ## fdp
@@ -57,12 +65,4 @@ fdp draws undirected graphs using a \`\`spring'' model. It relies on a force‐d
 
 ``` swift
 case fdp
-```
-
-## sfdp
-
-sfdp also draws undirected graphs using the \`\`spring'' model described above, but it uses a multi-scale approach to produce layouts of large graphs in a reasonably short time.
-
-``` swift
-case sfdp
 ```

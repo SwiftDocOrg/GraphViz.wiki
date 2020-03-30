@@ -10,6 +10,51 @@ public struct Attributes: Hashable
 
 ## Properties
 
+## dictionaryValue
+
+``` swift
+var dictionaryValue: [String: Any]
+```
+
+## style
+
+Set style information for components of the graph. For cluster subgraphs, if style="filled", the cluster box's background is filled.
+If the default style attribute has been set for a component, an individual component can use style="" to revert to the normal default. For example, if the graph has
+
+``` swift
+var style: Style?
+```
+
+edge \[style="invis"\]
+
+making all edges invisible, a specific edge can overrride this via:
+
+a -\> b \[style=""\]
+
+Of course, the component can also explicitly set its style attribute to the desired value.
+
+## fontSize
+
+``` swift
+var fontSize: Double?
+```
+
+## headPort
+
+Indicates where on the head node to attach the head of the edge. In the default case, the edge is aimed towards the center of the node, and then clipped at the node boundary. See limitation.
+
+``` swift
+var headPort: Port?
+```
+
+## headClip
+
+If true, the head of an edge is clipped to the boundary of the head node; otherwise, the end of the edge goes to the center of the node, or the center of a port, if applicable.
+
+``` swift
+var headClip: Bool?
+```
+
 ## minimumRankDifference
 
 minlen
@@ -21,6 +66,14 @@ var minimumRankDifference: Int?
 
 > E    int    1    0    dot only
 
+## headLabelPosition
+
+Position of an edge's head label, in points. The position indicates the center of the label.
+
+``` swift
+var headLabelPosition: Point?
+```
+
 ## tailClip
 
 If true, the tail of an edge is clipped to the boundary of the tail node; otherwise, the end of the edge goes to the center of the node, or the center of a port, if applicable.
@@ -31,6 +84,56 @@ var tailClip: Bool?
 
 > Seealso: headClip
 
+## tooltip
+
+Tooltip annotation attached to the non-label part of an edge. This is used only if the edge has a URL or edgeURL attribute.
+
+``` swift
+var tooltip: String?
+```
+
+> E    escString    ""        svg, cmap only
+
+## labelFloat
+
+``` swift
+var labelFloat: Bool?
+```
+
+> If true, allows edge labels to be less constrained in position. In particular, it may appear on top of other edges
+
+## guideBoxLocation
+
+showboxes
+Print guide boxes in PostScript at the beginning of routesplines if 1, or at the end if 2. (Debugging)
+
+``` swift
+var guideBoxLocation: Location?
+```
+
+> 
+> 
+> ``` 
+> ENG    int    0    0    dot only
+> ```
+
+## comment
+
+Comments are inserted into output. Device-dependent
+
+``` swift
+var comment: String?
+```
+
+## fontName
+
+``` swift
+var fontName: String?
+```
+
+> The name of the used font. (System dependend)
+> The font size for object labels.
+
 ## logicalTail
 
 Logical tail of an edge. When compound is true, if ltail is defined and is the name of a cluster containing the real head, the edge is clipped to the boundary of the cluster. See limitation.
@@ -39,10 +142,36 @@ Logical tail of an edge. When compound is true, if ltail is defined and is the n
 var logicalTail: String?
 ```
 
-## head
+## tailTarget
+
+If the edge has a tailURL, this attribute determines which window of the browser is used for the URL. Setting it to "\_graphviz" will open a new window if it doesn't already exist, or reuse it if it does. If undefined, the value of the target is used.
 
 ``` swift
-var head: Arrow?
+var tailTarget: String?
+```
+
+> Seealso: headTarget
+
+## noJustify
+
+By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
+
+``` swift
+var noJustify: Bool?
+```
+
+## tailTooltip
+
+``` swift
+var tailTooltip: String?
+```
+
+> Seealso: headTooltip
+
+## labelURL
+
+``` swift
+var labelURL: URL?
 ```
 
 ## labelDistance
@@ -54,20 +183,42 @@ Multiplicative scaling factor adjusting the distance that the headlabel(taillabe
 var labelDistance: Double?
 ```
 
-## comment
-
-Comments are inserted into output. Device-dependent
+## tailURL
 
 ``` swift
-var comment: String?
+var tailURL: URL?
 ```
 
-## exteriorLabelPosition
+> Seealso: headURL
 
-Position of an exterior label, in points. The position indicates the center of the label.
+## logicalHead
+
+Logical head of an edge. When compound is true, if lhead is defined and is the name of a cluster containing the real head, the edge is clipped to the boundary of the cluster. See limitation.
 
 ``` swift
-var exteriorLabelPosition: Point?
+var logicalHead: String?
+```
+
+## head
+
+``` swift
+var head: Arrow?
+```
+
+## decorate
+
+If true, attach edge label to edge by a 2-segment polyline, underlining the label, then going to the closest point of spline.
+
+``` swift
+var decorate: Bool?
+```
+
+## \`class\`
+
+Unofficial, but supported by certain output formats, like svg.
+
+``` swift
+var `class`: String?
 ```
 
 ## exteriorLabel
@@ -77,12 +228,6 @@ These labels are added after all nodes and edges have been placed. The labels wi
 
 ``` swift
 var exteriorLabel: String?
-```
-
-## headLabel
-
-``` swift
-var headLabel: String?
 ```
 
 ## constraint
@@ -104,10 +249,16 @@ b -\> c \[constraint=false\];
 
 the edge b -\> c does not add a constraint during rank assignment, so the only constraints are that a be above b and c, yielding the graph:
 
-## dictionaryValue
+## headLabel
 
 ``` swift
-var dictionaryValue: [String: Any]
+var headLabel: String?
+```
+
+## href
+
+``` swift
+var href: String?
 ```
 
 ## headTooltip
@@ -118,26 +269,68 @@ Tooltip annotation attached to the head of an edge. This is used only if the edg
 var headTooltip: String?
 ```
 
+## strokeColor
+
+``` swift
+var strokeColor: Color?
+```
+
+> Basic drawing color for graphics.
+
+## textColor
+
+``` swift
+var textColor: Color?
+```
+
+> The font color for object labels.
+
+## tailLabel
+
+``` swift
+var tailLabel: String?
+```
+
+## url
+
+``` swift
+var url: URL?
+```
+
+## preferredEdgeLength
+
+len
+Preferred edge length, in inches.
+
+``` swift
+var preferredEdgeLength: Double?
+```
+
+## labelAngle
+
+This, along with labeldistance, determine where the headlabel (taillabel) are placed with respect to the head (tail) in polar coordinates. The origin in the coordinate system is the point where the edge touches the node. The ray of 0 degrees goes from the origin back along the edge, parallel to the edge at the origin.
+The angle, in degrees, specifies the rotation from the 0 degree ray, with positive angles moving counterclockwise and negative angles moving clockwise.
+
+``` swift
+var labelAngle: Double?
+```
+
+## weight
+
+Weight of edge. In dot, the heavier the weight, the shorter, straighter and more vertical the edge is. N.B. Weights in dot must be integers. For twopi, a weight of 0 indicates the edge should not be used in constructing a spanning tree from the root. For other layouts, a larger weight encourages the layout to make the edge length closer to that specified by the len attribute.
+
+``` swift
+var weight: Double?
+```
+
+weight    E    int
+double    1    0(dot,twopi)
+1(neato,fdp)
+
 ## headURL
 
 ``` swift
 var headURL: URL?
-```
-
-## tailTooltip
-
-``` swift
-var tailTooltip: String?
-```
-
-> Seealso: headTooltip
-
-## logicalHead
-
-Logical head of an edge. When compound is true, if lhead is defined and is the name of a cluster containing the real head, the edge is clipped to the boundary of the cluster. See limitation.
-
-``` swift
-var logicalHead: String?
 ```
 
 ## strokeWidth
@@ -149,10 +342,34 @@ Specifies the width of the pen, in points, used to draw lines and curves, includ
 var strokeWidth: Double?
 ```
 
-## url
+## sameHead
+
+Edges with the same head and the same samehead value are aimed at the same point on the head. This has no effect on loops. Each node can have at most 5 unique samehead values. See limitation.
 
 ``` swift
-var url: URL?
+var sameHead: String?
+```
+
+> 
+> 
+> ``` 
+> dot only
+> ```
+
+## exteriorLabelPosition
+
+Position of an exterior label, in points. The position indicates the center of the label.
+
+``` swift
+var exteriorLabelPosition: Point?
+```
+
+## labelWidth
+
+Width of graph or cluster label, in inches.
+
+``` swift
+var labelWidth: Double?
 ```
 
 ## sameTail
@@ -171,11 +388,13 @@ var sameTail: String?
 
 > Seealso: sameHead
 
-## labelURL
+## tail
 
 ``` swift
-var labelURL: URL?
+var tail: Arrow?
 ```
+
+> Seealso: head
 
 ## headTarget
 
@@ -183,138 +402,6 @@ If the edge has a headURL, this attribute determines which window of the browser
 
 ``` swift
 var headTarget: String?
-```
-
-## labelFloat
-
-``` swift
-var labelFloat: Bool?
-```
-
-> If true, allows edge labels to be less constrained in position. In particular, it may appear on top of other edges
-
-## fontName
-
-``` swift
-var fontName: String?
-```
-
-> The name of the used font. (System dependend)
-> The font size for object labels.
-
-## guideBoxLocation
-
-showboxes
-Print guide boxes in PostScript at the beginning of routesplines if 1, or at the end if 2. (Debugging)
-
-``` swift
-var guideBoxLocation: Location?
-```
-
-> 
-> 
-> ``` 
-> ENG    int    0    0    dot only
-> ```
-
-## style
-
-Set style information for components of the graph. For cluster subgraphs, if style="filled", the cluster box's background is filled.
-If the default style attribute has been set for a component, an individual component can use style="" to revert to the normal default. For example, if the graph has
-
-``` swift
-var style: Style?
-```
-
-edge \[style="invis"\]
-
-making all edges invisible, a specific edge can overrride this via:
-
-a -\> b \[style=""\]
-
-Of course, the component can also explicitly set its style attribute to the desired value.
-
-## tailURL
-
-``` swift
-var tailURL: URL?
-```
-
-> Seealso: headURL
-
-## labelAngle
-
-This, along with labeldistance, determine where the headlabel (taillabel) are placed with respect to the head (tail) in polar coordinates. The origin in the coordinate system is the point where the edge touches the node. The ray of 0 degrees goes from the origin back along the edge, parallel to the edge at the origin.
-The angle, in degrees, specifies the rotation from the 0 degree ray, with positive angles moving counterclockwise and negative angles moving clockwise.
-
-``` swift
-var labelAngle: Double?
-```
-
-## noJustify
-
-By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
-
-``` swift
-var noJustify: Bool?
-```
-
-## headLabelPosition
-
-Position of an edge's head label, in points. The position indicates the center of the label.
-
-``` swift
-var headLabelPosition: Point?
-```
-
-## headClip
-
-If true, the head of an edge is clipped to the boundary of the head node; otherwise, the end of the edge goes to the center of the node, or the center of a port, if applicable.
-
-``` swift
-var headClip: Bool?
-```
-
-## href
-
-``` swift
-var href: String?
-```
-
-## labelWidth
-
-Width of graph or cluster label, in inches.
-
-``` swift
-var labelWidth: Double?
-```
-
-## decorate
-
-If true, attach edge label to edge by a 2-segment polyline, underlining the label, then going to the closest point of spline.
-
-``` swift
-var decorate: Bool?
-```
-
-## sameHead
-
-Edges with the same head and the same samehead value are aimed at the same point on the head. This has no effect on loops. Each node can have at most 5 unique samehead values. See limitation.
-
-``` swift
-var sameHead: String?
-```
-
-> 
-> 
-> ``` 
-> dot only
-> ```
-
-## fontSize
-
-``` swift
-var fontSize: Double?
 ```
 
 ## ordering
@@ -325,88 +412,10 @@ If the value of the attribute is "out", then the outedges of a node, that is, ed
 var ordering: Ordering?
 ```
 
-## weight
-
-Weight of edge. In dot, the heavier the weight, the shorter, straighter and more vertical the edge is. N.B. Weights in dot must be integers. For twopi, a weight of 0 indicates the edge should not be used in constructing a spanning tree from the root. For other layouts, a larger weight encourages the layout to make the edge length closer to that specified by the len attribute.
-
-``` swift
-var weight: Double?
-```
-
-weight    E    int
-double    1    0(dot,twopi)
-1(neato,fdp)
-
-## tooltip
-
-Tooltip annotation attached to the non-label part of an edge. This is used only if the edge has a URL or edgeURL attribute.
-
-``` swift
-var tooltip: String?
-```
-
-> E    escString    ""        svg, cmap only
-
 ## arrowSize
 
 Multiplicative scale factor for arrowheads.
 
 ``` swift
 var arrowSize: Double?
-```
-
-## \`class\`
-
-Unofficial, but supported by certain output formats, like svg.
-
-``` swift
-var `class`: String?
-```
-
-## strokeColor
-
-``` swift
-var strokeColor: Color?
-```
-
-> Basic drawing color for graphics.
-
-## tail
-
-``` swift
-var tail: Arrow?
-```
-
-> Seealso: head
-
-## tailLabel
-
-``` swift
-var tailLabel: String?
-```
-
-## textColor
-
-``` swift
-var textColor: Color?
-```
-
-> The font color for object labels.
-
-## tailTarget
-
-If the edge has a tailURL, this attribute determines which window of the browser is used for the URL. Setting it to "\_graphviz" will open a new window if it doesn't already exist, or reuse it if it does. If undefined, the value of the target is used.
-
-``` swift
-var tailTarget: String?
-```
-
-> Seealso: headTarget
-
-## headPort
-
-Indicates where on the head node to attach the head of the edge. In the default case, the edge is aimed towards the center of the node, and then clipped at the node boundary. See limitation.
-
-``` swift
-var headPort: Port?
 ```

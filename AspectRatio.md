@@ -12,6 +12,14 @@ public enum AspectRatio
 
 ## Enumeration Cases
 
+## expand
+
+If ratio = "expand", the size attribute is set, and both the width and the height of the graph are less than the value in size, node positions are scaled uniformly until at least one dimension fits size exactly. Note that this is distinct from using size as the desired size, as here the drawing is expanded before edges are generated and all node and text sizes remain unchanged.
+
+``` swift
+case expand
+```
+
 ## auto
 
 If ratio = "auto", the page attribute is set and the graph cannot be drawn on a single page, then size is set to an \`\`ideal'' value. In particular, the size in a given dimension will be the smallest integral multiple of the page size in that dimension which is at least half the current size. The two dimensions are then scaled independently to the new size. This feature only works in dot.
@@ -26,14 +34,6 @@ If ratio = "compress" and the size attribute is set, dot attempts to compress th
 
 ``` swift
 case compress
-```
-
-## expand
-
-If ratio = "expand", the size attribute is set, and both the width and the height of the graph are less than the value in size, node positions are scaled uniformly until at least one dimension fits size exactly. Note that this is distinct from using size as the desired size, as here the drawing is expanded before edges are generated and all node and text sizes remain unchanged.
-
-``` swift
-case expand
 ```
 
 ## fill

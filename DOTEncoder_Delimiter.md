@@ -28,14 +28,6 @@ The delimiter used for statements.
 var statementDelimiter: Delimiter?
 ```
 
-## attributeDelimiter
-
-The delimiter used for attributes.
-
-``` swift
-var attributeDelimiter: Delimiter?
-```
-
 ## indentation
 
 The number of spaces used for indentation; `2` by default.
@@ -52,6 +44,14 @@ Whether to omit node statements that comprise only an ID.
 var omitEmptyNodes: Bool = true
 ```
 
+## attributeDelimiter
+
+The delimiter used for attributes.
+
+``` swift
+var attributeDelimiter: Delimiter?
+```
+
 ## Methods
 
 ## encode(\_:)
@@ -59,7 +59,7 @@ var omitEmptyNodes: Bool = true
 Encode the specified graph in DOT language.
 
 ``` swift
-public func encode(_ graph: Graph) -> String
+public static func encode(_ graph: Graph) -> String
 ```
 
 ### Parameters
@@ -75,7 +75,7 @@ The DOT language representation.
 Encode the specified graph in DOT language.
 
 ``` swift
-public static func encode(_ graph: Graph) -> String
+public func encode(_ graph: Graph) -> String
 ```
 
 ### Parameters

@@ -26,6 +26,12 @@ Sample values: 50,50,.5,'2.8 BSD' or 100,100,2,450,300. The first will take the 
 var width: Double
 ```
 
+## height
+
+``` swift
+var height: Double
+```
+
 ## center
 
 ``` swift
@@ -36,10 +42,4 @@ var center: Center
 
 ``` swift
 var scale: Double
-```
-
-## height
-
-``` swift
-var height: Double
 ```

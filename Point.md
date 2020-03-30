@@ -30,14 +30,14 @@ var z: Double?
 var x: Double
 ```
 
-## y
-
-``` swift
-var y: Double
-```
-
 ## fixed
 
 ``` swift
 var fixed: Bool = false
+```
+
+## y
+
+``` swift
+var y: Double
 ```
