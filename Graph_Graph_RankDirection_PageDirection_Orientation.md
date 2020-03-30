@@ -12,26 +12,6 @@ public enum Orientation
 
 [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode)
 
-## Enumeration Cases
-
-## custom
-
-``` swift
-case custom(degrees: Double)
-```
-
-## landscape
-
-``` swift
-case landscape
-```
-
-## portrait
-
-``` swift
-case portrait
-```
-
 ## Initializers
 
 ## init?(rawValue:)

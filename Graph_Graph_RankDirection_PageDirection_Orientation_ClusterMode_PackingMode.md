@@ -16,23 +16,3 @@ public enum PackingMode
 ## Nested Types
 
 [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline)
-
-## Enumeration Cases
-
-## cluster
-
-``` swift
-case cluster
-```
-
-## graph
-
-``` swift
-case graph
-```
-
-## node
-
-``` swift
-case node
-```

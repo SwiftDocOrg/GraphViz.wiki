@@ -13,35 +13,3 @@ public enum Rank
 ## Nested Types
 
 [`Subgraph.Subgraph.Rank.Style`](Subgraph_Subgraph_Rank_Style)
-
-## Enumeration Cases
-
-## max
-
-``` swift
-case max
-```
-
-## min
-
-``` swift
-case min
-```
-
-## same
-
-``` swift
-case same
-```
-
-## sink
-
-``` swift
-case sink
-```
-
-## source
-
-``` swift
-case source
-```

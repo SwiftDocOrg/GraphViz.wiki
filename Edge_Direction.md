@@ -12,32 +12,6 @@ public enum Direction
 
 [`Edge.Direction.Edge.Arrow`](Edge_Direction_Edge_Arrow)
 
-## Enumeration Cases
-
-## backward
-
-``` swift
-case backward
-```
-
-## both
-
-``` swift
-case both
-```
-
-## forward
-
-``` swift
-case forward
-```
-
-## none
-
-``` swift
-case none
-```
-
 ## Initializers
 
 ## init(from:to:direction:)

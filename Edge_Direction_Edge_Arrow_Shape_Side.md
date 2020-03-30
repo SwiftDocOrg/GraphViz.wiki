@@ -12,20 +12,6 @@ public enum Side
 
 [`Edge.Direction.Edge.Arrow.Shape.Side.Port`](Edge_Direction_Edge_Arrow_Shape_Side_Port)
 
-## Enumeration Cases
-
-## left
-
-``` swift
-case left
-```
-
-## right
-
-``` swift
-case right
-```
-
 ## Properties
 
 ## open
@@ -34,14 +20,14 @@ case right
 var open: Bool?
 ```
 
-## shape
-
-``` swift
-var shape: Shape?
-```
-
 ## side
 
 ``` swift
 var side: Side?
+```
+
+## shape
+
+``` swift
+var shape: Shape?
 ```

@@ -20,29 +20,3 @@ public enum LabelScheme
 ## Nested Types
 
 [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder)
-
-## Enumeration Cases
-
-## default
-
-``` swift
-case default
-```
-
-## one
-
-``` swift
-case one
-```
-
-## three
-
-``` swift
-case three
-```
-
-## two
-
-``` swift
-case two
-```

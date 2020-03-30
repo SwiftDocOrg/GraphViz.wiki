@@ -10,347 +10,21 @@
 
 ## Nested Types
 
-[`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder.FontNamingConvention.Attributes`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder_FontNamingConvention_Attributes), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder.FontNamingConvention`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder_FontNamingConvention), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode), [`Graph.Graph.RankDirection.PageDirection.Orientation`](Graph_Graph_RankDirection_PageDirection_Orientation), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode), [`Graph.Graph.RankDirection.PageDirection`](Graph_Graph_RankDirection_PageDirection), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme), [`Graph.Graph.RankDirection`](Graph_Graph_RankDirection), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport)
-
-## Enumeration Cases
-
-## averageDist
-
-``` swift
-case averageDist
-```
-
-## bottomToTopLeftToRight
-
-``` swift
-case bottomToTopLeftToRight
-```
-
-## bottomToTopRightToLeft
-
-``` swift
-case bottomToTopRightToLeft
-```
-
-## breadthFirst
-
-``` swift
-case breadthFirst
-```
-
-## cluster
-
-``` swift
-case cluster
-```
-
-## curved
-
-``` swift
-case curved
-```
-
-## custom
-
-``` swift
-case custom(degrees: Double)
-```
-
-## default
-
-``` swift
-case default
-```
-
-## edgesFirst
-
-``` swift
-case edgesFirst
-```
-
-## fast
-
-``` swift
-case fast
-```
-
-## fontconfig
-
-``` swift
-case fontconfig
-```
-
-## global
-
-``` swift
-case global
-```
-
-## graph
-
-``` swift
-case graph
-```
-
-## graphDist
-
-``` swift
-case graphDist
-```
-
-## hier
-
-``` swift
-case hier
-```
-
-## ipsep
-
-``` swift
-case ipsep
-```
-
-## kk
-
-``` swift
-case kk
-```
-
-## landscape
-
-``` swift
-case landscape
-```
-
-## leftToRight
-
-``` swift
-case leftToRight
-```
-
-## leftToRightBottomToTop
-
-``` swift
-case leftToRightBottomToTop
-```
-
-## leftToRightTopToBottom
-
-``` swift
-case leftToRightTopToBottom
-```
-
-## line
-
-``` swift
-case line
-```
-
-## local
-
-``` swift
-case local
-```
-
-## major
-
-``` swift
-case major
-```
-
-## maxent
-
-``` swift
-case maxent
-```
-
-## node
-
-``` swift
-case node
-```
-
-## node
-
-``` swift
-case node(name: Node.ID)
-```
-
-## nodesFirst
-
-``` swift
-case nodesFirst
-```
-
-## none
-
-``` swift
-case none
-```
-
-## none
-
-``` swift
-case none
-```
-
-## none
-
-``` swift
-case none
-```
-
-## none
-
-``` swift
-case none
-```
-
-## normal
-
-``` swift
-case normal
-```
-
-## one
-
-``` swift
-case one
-```
-
-## orthogonal
-
-``` swift
-case orthogonal
-```
-
-## point
-
-``` swift
-case point(x: Double, y: Double)
-```
-
-## polyline
-
-``` swift
-case polyline
-```
-
-## portrait
-
-``` swift
-case portrait
-```
-
-## postScript
-
-``` swift
-case postScript
-```
-
-## powerDist
-
-``` swift
-case powerDist
-```
-
-## random
-
-``` swift
-case random(seed: Int? = nil)
-```
-
-## regular
-
-``` swift
-case regular
-```
-
-## rightToLeftBottomToTop
-
-``` swift
-case rightToLeftBottomToTop
-```
-
-## rightToLeftTopToBottom
-
-``` swift
-case rightToLeftTopToBottom
-```
-
-## rng
-
-``` swift
-case rng
-```
-
-## self
-
-``` swift
-case self
-```
-
-## spline
-
-``` swift
-case spline
-```
-
-## spring
-
-``` swift
-case spring
-```
-
-## spring
-
-``` swift
-case spring
-```
-
-## svg
-
-``` swift
-case svg
-```
-
-## three
-
-``` swift
-case three
-```
-
-## topToBottom
-
-``` swift
-case topToBottom
-```
-
-## topToBottomLeftToRight
-
-``` swift
-case topToBottomLeftToRight
-```
-
-## topToBottomRightToLeft
-
-``` swift
-case topToBottomRightToLeft
-```
-
-## triangle
-
-``` swift
-case triangle
-```
-
-## two
-
-``` swift
-case two
-```
+[`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder.FontNamingConvention.Attributes`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder_FontNamingConvention_Attributes), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport), [`Graph.Graph.RankDirection.PageDirection`](Graph_Graph_RankDirection_PageDirection), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline), [`Graph.Graph.RankDirection`](Graph_Graph_RankDirection), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme.OutputOrder.FontNamingConvention`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme_OutputOrder_FontNamingConvention), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy.LabelScheme`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy_LabelScheme), [`Graph.Graph.RankDirection.PageDirection.Orientation`](Graph_Graph_RankDirection_PageDirection_Orientation), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme.Smoothing.InitialNodeLayoutStrategy`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme_Smoothing_InitialNodeLayoutStrategy), [`Graph.Graph.RankDirection.PageDirection.Orientation.ClusterMode.PackingMode.Spline.Viewport.Center.Mode.QuadtreeScheme`](Graph_Graph_RankDirection_PageDirection_Orientation_ClusterMode_PackingMode_Spline_Viewport_Center_Mode_QuadtreeScheme)
 
 ## Initializers
+
+## init(directed:strict:\_:)
+
+``` swift
+public init(directed: Bool = false, strict: Bool = false, _ builder: () -> GraphMember)
+```
+
+## init(width:height:center:scale:)
+
+``` swift
+public init(width: Double, height: Double, center: Center, scale: Double = 1.0)
+```
 
 ## init(directed:strict:)
 
@@ -365,18 +39,6 @@ public init(directed: Bool = false, strict: Bool = false)
   - directed: Whether the graph is directed; `false by default`.
   - strict: Whether the graph is strict; `false` by default.
 
-## init(directed:strict:\_:)
-
-``` swift
-public init(directed: Bool = false, strict: Bool = false, _ builder: () -> GraphMember)
-```
-
-## init(width:height:center:scale:)
-
-``` swift
-public init(width: Double, height: Double, center: Center, scale: Double = 1.0)
-```
-
 ## init?(rawValue:)
 
 ``` swift
@@ -385,184 +47,18 @@ public init?(rawValue: Double)
 
 ## Properties
 
-## aspectRatio
-
-``` swift
-var aspectRatio: AspectRatio?
-```
-
-> Sets the aspect ratio (drawing height/drawing width) for the drawing. Note that this is adjusted before the size attribute constraints are enforced.
-
-If ratio is numeric, it is taken as the desired aspect ratio. Then, if the actual aspect ratio is less than the desired ratio, the drawing height is scaled up to achieve the desired ratio; if the actual ratio is greater than that desired ratio, the drawing width is scaled up.
-
-If ratio = "fill" and the size attribute is set, the drawing is scaled to achieve the aspect ratio implied by size. As size is set, when the drawing is later scaled to fit that rectangle, the resulting picture will fill the rectangle.
-
-If ratio = "compress" and the size attribute is set, dot attempts to compress the initial layout to fit in the given size. This achieves a tighter packing of nodes but reduces the balance and symmetry.
-
-## attributes
-
-``` swift
-var attributes: Attributes = Attributes()
-```
-
-## backgroundColor
-
-When attached to the root graph, this color is used as the background for entire canvas. When a cluster attribute, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
-
-``` swift
-var backgroundColor: Color?
-```
-
-If the value is a colorList, a gradient fill is used. By default, this is a linear fill; setting style=radial will cause a radial fill. At present, only two colors are used. If the second color (after a colon) is missing, the default color is used for it. See also the gradientangle attribute for setting the gradient angle.
-
-For certain output formats, such as PostScript, no fill is done for the root graph unless bgcolor is explicitly set. For bitmap formats, however, the bits need to be initialized to something, so the canvas is filled with white by default. This means that if the bitmap output is included in some other document, all of the bits within the bitmap's bounding box will be set, overwriting whatever color or graphics were already on the page. If this effect is not desired, and you only want to set bits explicitly assigned in drawing the graph, set bgcolor="transparent".
-
-## boundingBox
-
-Bounding box of drawing in points.
-bb    G    rect            write only
-
-``` swift
-var boundingBox: Rectangle?
-```
-
-## center
-
-If true, the drawing is centered in the output canvas.
-
-``` swift
-var center: Bool?
-```
-
-## center
-
-``` swift
-var center: Center
-```
-
-## clusterRank
-
-Mode used for handling clusters. If clusterrank is "local", a subgraph whose name begins with "cluster" is given special treatment. The subgraph is laid out separately, and then integrated as a unit into its parent graph, with a bounding rectangle drawn about it. If the cluster has a label parameter, this label is displayed within the rectangle. Note also that there can be clusters within clusters. At present, the modes "global" and "none" appear to be identical, both turning off the special cluster processing.
-
-``` swift
-var clusterRank: ClusterMode?
-```
-
-## comment
-
-Comments are inserted into output. Device-dependent
-
-``` swift
-var comment: String?
-```
-
-## compound
-
-// If true, allow edges between clusters. (See lhead and ltail below.)
-// \> compound    G    bool    false        dot only
-
-``` swift
-var compound: Bool?
-```
-
-## concentrate
-
-If true, use edge concentrators. This merges multiedges into a single edge and causes partially parallel edges to share part of their paths. The latter feature is not yet available outside of dot.
-
-``` swift
-var concentrate: Bool?
-```
-
-> concentrate    G    bool    false
-
-## damping
-
-Factor damping force motions. On each iteration, a nodes movement is limited to this factor of its potential motion. By being less than 1.0, the system tends to \`\`cool'', thereby preventing cycling.
-
-``` swift
-var damping: Double?
-```
-
-## defaultDistance
-
-\*\*
-
-``` swift
-var defaultDistance: Double?
-```
-
-## dictionaryValue
-
-``` swift
-var dictionaryValue: [String: Any]
-```
-
-## directed
-
-Whether the graph is directed.
-
-``` swift
-var directed: Bool
-```
-
-## edges
-
-Edges contained by the graph.
-
-``` swift
-var edges: [Edge] = []
-```
-
-## epsilon
-
-Terminating condition. If the length squared of all energy gradients are \< epsilon, the algorithm stops.
-
-``` swift
-var epsilon: Double?
-```
-
-> epsilon    G    double    .0001 \* \# nodes(mode == KK)
-> .0001(mode == major)        neato only
-
-## fontName
-
-``` swift
-var fontName: String?
-```
-
-> The name of the used font. (System dependend)
-> The font size for object labels.
-
-## fontNamingConvention
-
-Allows user control of how basic fontnames are represented in SVG output. If fontnames is undefined or "svg", the output will try to use known SVG fontnames. For example, the default font "Times-Roman" will be mapped to the basic SVG font "serif". This can be overridden by setting fontnames to "ps" or "gd". In the former case, known PostScript font names such as "Times-Roman" will be used in the output. In the latter case, the fontconfig font conventions are used. Thus, "Times-Roman" would be treated as "Nimbus Roman No9 L". These last two options are useful with SVG viewers that support these richer fontname spaces.
-
-``` swift
-var fontNamingConvention: FontNamingConvention?
-```
-
-> SVG only
-
-## fontPath
-
-Directory list used by libgd to search for bitmap fonts if Graphviz was not built with the fontconfig library. If fontpath is not set, the environment variable DOTFONTPATH is checked. If that is not set, GDFONTPATH is checked. If not set, libgd uses its compiled-in font path. Note that fontpath is an attribute of the root graph.
-
-``` swift
-var fontPath: URL?
-```
-
 ## fontSize
 
 ``` swift
 var fontSize: Double?
 ```
 
-## forceLabels
+## \`class\`
 
-If true, all xlabel attributes are placed, even if there is some overlap with nodes or other labels.
+Unofficial, but supported by certain output formats, like svg.
 
 ``` swift
-var forceLabels: Bool?
+var `class`: String?
 ```
 
 ## generateDirectedEdgeConstraints
@@ -575,86 +71,6 @@ var generateDirectedEdgeConstraints: Bool?
 
 > string
 > bool    false        neato only
-
-## guideBoxLocation
-
-showboxes
-Print guide boxes in PostScript at the beginning of routesplines if 1, or at the end if 2. (Debugging)
-
-``` swift
-var guideBoxLocation: Location?
-```
-
-> 
-> 
-> ``` 
-> ENG    int    0    0    dot only
-> ```
-
-## height
-
-``` swift
-var height: Double
-```
-
-## href
-
-``` swift
-var href: String?
-```
-
-## id
-
-The id of the graph, is any.
-
-``` swift
-var id: String? = nil
-```
-
-## imagePath
-
-Specifies a list of directories in which to look for image files as specified by the image attribute or using the IMG element in HTML-like labels. The string should be a list of (absolute or relative) pathnames, each separated by a semicolon (for Windows) or a colon (all other OS). The first directory in which a file of the given name is found will be used to load the image. If imagepath is not set, relative pathnames for the image file will be interpreted with respect to the current working directory.
-
-``` swift
-var imagePath: URL?
-```
-
-## initialNodeLayoutStrategy
-
-start
-Parameter used to determine the initial layout of nodes. If unset, the nodes are randomly placed in a unit square with the same seed is always used for the random number generator, so the initial placement is repeatable.
-
-``` swift
-var initialNodeLayoutStrategy: InitialNodeLayoutStrategy?
-```
-
-> start    G    startType    ""        fdp, neato only
-
-## inputScale
-
-inputscale
-For layout algorithms that support initial input positions (specified by the pos attribute), this attribute can be used to appropriately scale the values. By default, fdp and neato interpret the x and y values of pos as being in inches. (NOTE: neato -n(2) treats the coordinates as being in points, being the unit used by the layout algorithms for the pos attribute.) Thus, if the graph has pos attributes in points, one should set inputscale=72. This can also be set on the command line using the -s flag flag.
-If not set, no scaling is done and the units on input are treated as inches. A value of 0 is equivalent to inputscale=72.
-
-``` swift
-var inputScale: Double?
-```
-
-> G    double    <none>        fdp, neato only
-
-## isEmpty
-
-Returns whether the graph is empty.
-
-``` swift
-var isEmpty: Bool
-```
-
-A graph is considered to be empty if it
-has no subgraphs,
-has no edges,
-has no nodes with attributes, and
-has no attributes itself.
 
 ## label
 
@@ -670,162 +86,39 @@ The escape sequences "\\n", "\\l" and "\\r" divide the label into lines, centere
 
 Change the appearance of the labels with the attributes fontname, fontcolor and fontsize.
 
-## labelDimensionUnit
+## searchSize
 
-If quantum \> 0.0, node label dimensions will be rounded to integral multiples of the quantum.
-
-``` swift
-var labelDimensionUnit: Double?
-```
-
-> G    double    0.0    0.0
-
-## labelScheme
-
-label\_scheme
-The value indicates whether to treat a node whose name has the form |edgelabel|\* as a special node representing an edge label. The default (0) produces no effect. If the attribute is set to 1, sfdp uses a penalty-based method to make that kind of node close to the center of its neighbor. With a value of 2, sfdp uses a penalty-based method to make that kind of node close to the old center of its neighbor. Finally, a value of 3 invokes a two-step process of overlap removal and straightening.
+searchsize
+During network simplex, maximum number of edges with negative cut values to search when looking for one with minimum cut value.
 
 ``` swift
-var labelScheme: LabelScheme?
+var searchSize: Int?
 ```
 
 > 
 > 
 > ``` 
-> int    0    0    sfdp only
+> dot only
 > ```
 
-## layoutAlgorithm
+## preferredEdgelength
 
-Specifies the name of the layout algorithm to use, such as "dot" or "neato". Normally, graphs should be kept independent of a type of layout. In some cases, however, it can be convenient to embed the type of layout desired within the graph. For example, a graph containing position information from a layout might want to record what the associated layout algorithm was.
-
-``` swift
-var layoutAlgorithm: LayoutAlgorithm?
-```
-
-> This attribute takes precedence over the -K flag or the actual command name used.
-
-## layoutDimensions
-
-Set the number of dimensions used for the layout. The maximum value allowed is 10.
+len
+Preferred edge length, in inches.
 
 ``` swift
-var layoutDimensions: Int?
+var preferredEdgelength: Double?
 ```
 
-> dim     int    2    2    sfdp, fdp, neato only
+## numberOfLevels
 
-## levelConstraintStrictness
-
-Specifies strictness of level constraints in neato when mode="ipsep" or "hier". Larger positive values mean stricter constraints, which demand more separation between levels. On the other hand, negative values will relax the constraints by allowing some overlap between the levels.
+Number of levels allowed in the multilevel scheme.
 
 ``` swift
-var levelConstraintStrictness: Double?
+var numberOfLevels: Int?
 ```
 
-## margin
-
-Margin used around polygons for purposes of spline edge routing. The interpretation is the same as given for sep. This should normally be strictly less than sep.
-G    addDouble
-addPoint    +3        not dot
-
-``` swift
-var margin: Double?
-```
-
-> 
-
-## maximumNetworkSimplexIterationsForComputingNodeCoordinates
-
-nslimit
-nslimit1    G    double            dot only
-
-``` swift
-var maximumNetworkSimplexIterationsForComputingNodeCoordinates: Int?
-```
-
-nslimit ,
-nslimit1
-Used to set number of iterations in network simplex applications. nslimit is used in computing node x coordinates, nslimit1 for ranking nodes. If defined, \# iterations = nslimit(1) \* \# nodes; otherwise, \# iterations = MAXINT.
-
-## maximumNetworkSimplexIterationsForRankingNodes
-
-Used to set number of iterations in network simplex applications. nslimit is used in computing node x coordinates, nslimit1 for ranking nodes. If defined, \# iterations = nslimit(1) \* \# nodes; otherwise, \# iterations = MAXINT.
-
-``` swift
-var maximumNetworkSimplexIterationsForRankingNodes: Int?
-```
-
-## maximumNumberOfLayoutIterations
-
-maxiter
-Sets the number of iterations used.
-int    100 \* \# nodes(mode == KK)
-200(mode == major)
-600(fdp)        fdp, neato only
-
-``` swift
-var maximumNumberOfLayoutIterations: Int?
-```
-
-## minimumNodeSeparation
-
-mindist
-Specifies the minimum separation between all nodes.
-
-``` swift
-var minimumNodeSeparation: Double?
-```
-
-> G    double    1.0    0.0    circo only
-
-## minimumScaleFactor
-
-mclimit
-Multiplicative scale factor used to alter the MinQuit (default = 8) and MaxIter (default = 24) parameters used during crossing minimization. These correspond to the number of tries without improvement before quitting and the maximum number of iterations in each pass.
-
-``` swift
-var minimumScaleFactor: Double?
-```
-
-G    double    1.0        dot only
-
-## mode
-
-``` swift
-var mode: Mode?
-```
-
-## model
-
-model
-This value specifies how the distance matrix is computed for the input graph. The distance matrix specifies the ideal distance between every pair of nodes. neato attemps to find a layout which best achieves these distances. By default, it uses the length of the shortest path, where the length of each edge is given by its len attribute. If model is "circuit", neato uses the circuit resistance model to compute the distances. This tends to emphasize clusters. If model is "subset", neato uses the subset model. This sets the edge length to be the number of nodes that are neighbors of exactly one of the end points, and then calculates the shortest paths. This helps to separate nodes with high degree.
-For more control of distances, one can use model=mds. In this case, the len of an edge is used as the ideal distance between its vertices. A shortest path calculation is only used for pairs of nodes not connected by an edge. Thus, by supplying a complete graph, the input can specify all of the relevant distances.
-
-``` swift
-var model: String?
-```
-
-model    G    string    shortpath        neato only
-
-## noJustify
-
-By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
-
-``` swift
-var noJustify: Bool?
-```
-
-## noTranslate
-
-notranslate
-By default, the final layout is translated so that the lower-left corner of the bounding box is at the origin. This can be annoying if some nodes are pinned or if the user runs neato -n. To avoid this translation, set notranslate to true.
-
-``` swift
-var noTranslate: Bool?
-```
-
-> notranslate    G    bool    false        neato only
+> levels    G    int    MAXINT    0.0    sfdp only
 
 ## nodeSeparation
 
@@ -840,12 +133,496 @@ var nodeSeparation: Double?
     For other layouts, this affects the spacing between loops on a single node, or multiedges between a pair of nodes.
 ```
 
+## stylesheetURL
+
+A URL or pathname specifying an XML style sheet, used in SVG output.
+G    string    ""        svg only
+
+``` swift
+var stylesheetURL: URL?
+```
+
+## epsilon
+
+Terminating condition. If the length squared of all energy gradients are \< epsilon, the algorithm stops.
+
+``` swift
+var epsilon: Double?
+```
+
+> epsilon    G    double    .0001 \* \# nodes(mode == KK)
+> .0001(mode == major)        neato only
+
+## runCrossingMinimizationOnce
+
+If true and there are multiple clusters, run crossing minimization a second time.
+
+``` swift
+var runCrossingMinimizationOnce: Bool?
+```
+
+> remincross    G    bool    true        dot only
+
+## mode
+
+``` swift
+var mode: Mode?
+```
+
+## width
+
+``` swift
+var width: Double
+```
+
+## outputOrder
+
+outputorder    G    outputMode    breadthfirst
+
+``` swift
+var outputOrder: OutputOrder?
+```
+
+outputorder
+Specify order in which nodes and edges are drawn.
+
+## splines
+
+Controls how, and if, edges are represented. If true, edges are drawn as splines routed around nodes; if false, edges are drawn as line segments. If set to none or "", no edges are drawn at all.
+(1 March 2007) The values line and spline can be used as synonyms for false and true, respectively. In addition, the value polyline specifies that edges should be drawn as polylines.
+
+``` swift
+var splines: Spline?
+```
+
+(28 Sep 2010) The value ortho specifies edges should be routed as polylines of axis-aligned segments. Currently, the routing does not handle ports or, in dot, edge labels.
+
+(25 Sep 2012) The value curved specifies edges should be drawn as curved arcs.
+
+By default, the attribute is unset. How this is interpreted depends on the layout. For dot, the default is to draw edges as splines. For all other layouts, the default is to draw edges as line segments. Note that for these latter layouts, if splines="true", this requires non-overlapping nodes (cf. overlap). If fdp is used for layout and splines="compound", then the edges are drawn to avoid clusters as well as nodes.
+
+## noTranslate
+
+notranslate
+By default, the final layout is translated so that the lower-left corner of the bounding box is at the origin. This can be annoying if some nodes are pinned or if the user runs neato -n. To avoid this translation, set notranslate to true.
+
+``` swift
+var noTranslate: Bool?
+```
+
+> notranslate    G    bool    false        neato only
+
+## fontPath
+
+Directory list used by libgd to search for bitmap fonts if Graphviz was not built with the fontconfig library. If fontpath is not set, the environment variable DOTFONTPATH is checked. If that is not set, GDFONTPATH is checked. If not set, libgd uses its compiled-in font path. Note that fontpath is an attribute of the root graph.
+
+``` swift
+var fontPath: URL?
+```
+
+## smoothing
+
+smoothing
+Specifies a post-processing step used to smooth out an uneven distribution of nodes.
+
+``` swift
+var smoothing: Smoothing?
+```
+
+> 
+> 
+> ``` 
+> G    smoothType    "none"        sfdp only
+> ```
+
+## voronoiMargin
+
+Factor to scale up drawing to allow margin for expansion in Voronoi technique. dim' = (1+2\*margin)\*dim.
+
+``` swift
+var voronoiMargin: Double?
+```
+
+> voro\_margin    G    double    0.05    0.0    not dot
+
+## forceLabels
+
+If true, all xlabel attributes are placed, even if there is some overlap with nodes or other labels.
+
+``` swift
+var forceLabels: Bool?
+```
+
+## attributes
+
+``` swift
+var attributes: Attributes = Attributes()
+```
+
+## dictionaryValue
+
+``` swift
+var dictionaryValue: [String: Any]
+```
+
+## levelConstraintStrictness
+
+Specifies strictness of level constraints in neato when mode="ipsep" or "hier". Larger positive values mean stricter constraints, which demand more separation between levels. On the other hand, negative values will relax the constraints by allowing some overlap between the levels.
+
+``` swift
+var levelConstraintStrictness: Double?
+```
+
+## quadtreeScheme
+
+Quadtree scheme to use.
+A TRUE bool value corresponds to "normal"; a FALSE bool value corresponds to "none". As a slight exception to the normal interpretation of bool, a value of "2" corresponds to "fast".
+
+``` swift
+var quadtreeScheme: QuadtreeScheme?
+```
+
+G    quadType
+bool    normal        sfdp only
+
+## comment
+
+Comments are inserted into output. Device-dependent
+
+``` swift
+var comment: String?
+```
+
+## viewport
+
+Clipping window on final drawing. Note that this attribute supersedes any size attribute. The width and height of the viewport specify precisely the final size of the output.
+
+``` swift
+var viewport: Viewport?
+```
+
+## rankDirection
+
+Sets direction of graph layout. For example, if rankdir="LR", and barring cycles, an edge T -\> H; will go from left to right. By default, graphs are laid out from top to bottom.
+This attribute also has a side-effect in determining how record nodes are interpreted. See record shapes.
+
+``` swift
+var rankDirection: RankDirection?
+```
+
+> dot only
+
+## edges
+
+Edges contained by the graph.
+
+``` swift
+var edges: [Edge] = []
+```
+
+## height
+
+``` swift
+var height: Double
+```
+
+## useMOSEK
+
+mosek
+If Graphviz is built with MOSEK defined, mode=ipsep and mosek=true, the Mosek software (www.mosek.com) is use to solve the ipsep constraints.
+
+``` swift
+var useMOSEK: Bool?
+```
+
+mosek    G    bool    false        neato only
+
+## layoutDimensions
+
+Set the number of dimensions used for the layout. The maximum value allowed is 10.
+
+``` swift
+var layoutDimensions: Int?
+```
+
+> dim     int    2    2    sfdp, fdp, neato only
+
+## model
+
+model
+This value specifies how the distance matrix is computed for the input graph. The distance matrix specifies the ideal distance between every pair of nodes. neato attemps to find a layout which best achieves these distances. By default, it uses the length of the shortest path, where the length of each edge is given by its len attribute. If model is "circuit", neato uses the circuit resistance model to compute the distances. This tends to emphasize clusters. If model is "subset", neato uses the subset model. This sets the edge length to be the number of nodes that are neighbors of exactly one of the end points, and then calculates the shortest paths. This helps to separate nodes with high degree.
+For more control of distances, one can use model=mds. In this case, the len of an edge is used as the ideal distance between its vertices. A shortest path calculation is only used for pairs of nodes not connected by an edge. Thus, by supplying a complete graph, the input can specify all of the relevant distances.
+
+``` swift
+var model: String?
+```
+
+model    G    string    shortpath        neato only
+
+## aspectRatio
+
+``` swift
+var aspectRatio: AspectRatio?
+```
+
+> Sets the aspect ratio (drawing height/drawing width) for the drawing. Note that this is adjusted before the size attribute constraints are enforced.
+
+If ratio is numeric, it is taken as the desired aspect ratio. Then, if the actual aspect ratio is less than the desired ratio, the drawing height is scaled up to achieve the desired ratio; if the actual ratio is greater than that desired ratio, the drawing width is scaled up.
+
+If ratio = "fill" and the size attribute is set, the drawing is scaled to achieve the aspect ratio implied by size. As size is set, when the drawing is later scaled to fit that rectangle, the resulting picture will fill the rectangle.
+
+If ratio = "compress" and the size attribute is set, dot attempts to compress the initial layout to fit in the given size. This achieves a tighter packing of nodes but reduces the balance and symmetry.
+
+## rankSeparation
+
+In dot, this gives the desired rank separation, in inches. This is the minimum vertical distance between the bottom of the nodes in one rank and the tops of nodes in the next. If the value contains "equally", the centers of all ranks are spaced equally apart. Note that both settings are possible, e.g., ranksep = "1.2 equally".
+In twopi, this attribute specifies the radial separation of concentric circles. For twopi, ranksep can also be a list of doubles. The first double specifies the radius of the inner circle; the second double specifies the increase in radius from the first circle to the second; etc. If there are more circles than numbers, the last number is used as the increment for the remainder.
+
+``` swift
+var rankSeparation: Double?
+```
+
+> dot and twopi only
+
+## scale
+
+If set, after the initial layout, the layout is scaled by the given factors. If only a single number is given, this is used for both factors.
+
+``` swift
+var scale: Size?
+```
+
+> 
+> 
+> ``` 
+> not dot
+> ```
+
+## fontNamingConvention
+
+Allows user control of how basic fontnames are represented in SVG output. If fontnames is undefined or "svg", the output will try to use known SVG fontnames. For example, the default font "Times-Roman" will be mapped to the basic SVG font "serif". This can be overridden by setting fontnames to "ps" or "gd". In the former case, known PostScript font names such as "Times-Roman" will be used in the output. In the latter case, the fontconfig font conventions are used. Thus, "Times-Roman" would be treated as "Nimbus Roman No9 L". These last two options are useful with SVG viewers that support these richer fontname spaces.
+
+``` swift
+var fontNamingConvention: FontNamingConvention?
+```
+
+> SVG only
+
+## minimumScaleFactor
+
+mclimit
+Multiplicative scale factor used to alter the MinQuit (default = 8) and MaxIter (default = 24) parameters used during crossing minimization. These correspond to the number of tries without improvement before quitting and the maximum number of iterations in each pass.
+
+``` swift
+var minimumScaleFactor: Double?
+```
+
+G    double    1.0        dot only
+
+## textColor
+
+``` swift
+var textColor: Color?
+```
+
+> The font color for object labels.
+
+## defaultDistance
+
+\*\*
+
+``` swift
+var defaultDistance: Double?
+```
+
+## minimumNodeSeparation
+
+mindist
+Specifies the minimum separation between all nodes.
+
+``` swift
+var minimumNodeSeparation: Double?
+```
+
+> G    double    1.0    0.0    circo only
+
+## springConstant
+
+Spring constant used in virtual physical model. It roughly corresponds to an ideal edge length (in inches), in that increasing K tends to increase the distance between nodes. Note that the edge attribute len can be used to override this value for adjacent nodes.
+K    GC    double    0.3    0    sfdp, fdp only
+
+``` swift
+var springConstant: Double?
+```
+
+## layoutAlgorithm
+
+Specifies the name of the layout algorithm to use, such as "dot" or "neato". Normally, graphs should be kept independent of a type of layout. In some cases, however, it can be convenient to embed the type of layout desired within the graph. For example, a graph containing position information from a layout might want to record what the associated layout algorithm was.
+
+``` swift
+var layoutAlgorithm: LayoutAlgorithm?
+```
+
+> This attribute takes precedence over the -K flag or the actual command name used.
+
+## fontName
+
+``` swift
+var fontName: String?
+```
+
+> The name of the used font. (System dependend)
+> The font size for object labels.
+
+## href
+
+``` swift
+var href: String?
+```
+
+## isEmpty
+
+Returns whether the graph is empty.
+
+``` swift
+var isEmpty: Bool
+```
+
+A graph is considered to be empty if it
+has no subgraphs,
+has no edges,
+has no nodes with attributes, and
+has no attributes itself.
+
+## clusterRank
+
+Mode used for handling clusters. If clusterrank is "local", a subgraph whose name begins with "cluster" is given special treatment. The subgraph is laid out separately, and then integrated as a unit into its parent graph, with a bounding rectangle drawn about it. If the cluster has a label parameter, this label is displayed within the rectangle. Note also that there can be clusters within clusters. At present, the modes "global" and "none" appear to be identical, both turning off the special cluster processing.
+
+``` swift
+var clusterRank: ClusterMode?
+```
+
+## damping
+
+Factor damping force motions. On each iteration, a nodes movement is limited to this factor of its potential motion. By being less than 1.0, the system tends to \`\`cool'', thereby preventing cycling.
+
+``` swift
+var damping: Double?
+```
+
+## compound
+
+// If true, allow edges between clusters. (See lhead and ltail below.)
+// \> compound    G    bool    false        dot only
+
+``` swift
+var compound: Bool?
+```
+
+## url
+
+``` swift
+var url: URL?
+```
+
+## overlapShrink
+
+overlap\_shrink
+If true, the overlap removal algorithm will perform a compression pass to reduce the size of the layout.
+overlap\_shrink    G    bool    true        prism only
+
+``` swift
+var overlapShrink: Bool?
+```
+
+## concentrate
+
+If true, use edge concentrators. This merges multiedges into a single edge and causes partially parallel edges to share part of their paths. The latter feature is not yet available outside of dot.
+
+``` swift
+var concentrate: Bool?
+```
+
+> concentrate    G    bool    false
+
+## inputScale
+
+inputscale
+For layout algorithms that support initial input positions (specified by the pos attribute), this attribute can be used to appropriately scale the values. By default, fdp and neato interpret the x and y values of pos as being in inches. (NOTE: neato -n(2) treats the coordinates as being in points, being the unit used by the layout algorithms for the pos attribute.) Thus, if the graph has pos attributes in points, one should set inputscale=72. This can also be set on the command line using the -s flag flag.
+If not set, no scaling is done and the units on input are treated as inches. A value of 0 is equivalent to inputscale=72.
+
+``` swift
+var inputScale: Double?
+```
+
+> G    double    <none>        fdp, neato only
+
+## strict
+
+Whether the graph is strict.
+
+``` swift
+var strict: Bool
+```
+
+## margin
+
+Margin used around polygons for purposes of spline edge routing. The interpretation is the same as given for sep. This should normally be strictly less than sep.
+G    addDouble
+addPoint    +3        not dot
+
+``` swift
+var margin: Double?
+```
+
+> 
+
 ## nodes
 
 Nodes contained by the graph.
 
 ``` swift
 var nodes: [Node] = []
+```
+
+## rotation
+
+Causes the final layout to be rotated counter-clockwise by the specified number of degrees.
+G    int    0
+rotation    G    double    0        sfdp only
+
+``` swift
+var rotation: Double?
+```
+
+## center
+
+``` swift
+var center: Center
+```
+
+## renderingDimensions
+
+\*\*
+
+``` swift
+var renderingDimensions: Int?
+```
+
+## subgraphs
+
+Subgraphs contained by the graph.
+
+``` swift
+var subgraphs: [Subgraph] = []
+```
+
+## maximumNetworkSimplexIterationsForRankingNodes
+
+Used to set number of iterations in network simplex applications. nslimit is used in computing node x coordinates, nslimit1 for ranking nodes. If defined, \# iterations = nslimit(1) \* \# nodes; otherwise, \# iterations = MAXINT.
+
+``` swift
+var maximumNetworkSimplexIterationsForRankingNodes: Int?
 ```
 
 ## normalize
@@ -860,15 +637,92 @@ var normalize: Double?
 > G    double
 > bool    false        not dot
 
-## numberOfLevels
+## trueColor
 
-Number of levels allowed in the multilevel scheme.
+If set explicitly to true or false, the value determines whether or not internal bitmap rendering relies on a truecolor color model or uses a color palette. If the attribute is unset, truecolor is not used unless there is a shapefile property for some node in the graph. The output model will use the input model when possible.
+Use of color palettes results in less memory usage during creation of the bitmaps and smaller output files.
 
 ``` swift
-var numberOfLevels: Int?
+var trueColor: Bool?
 ```
 
-> levels    G    int    MAXINT    0.0    sfdp only
+Usually, the only time it is necessary to specify the truecolor model is if the graph uses more than 256 colors. However, if one uses bgcolor=transparent with a color palette, font antialiasing can show up as a fuzzy white area around characters. Using truecolor=true avoids this problem.
+
+> truecolor    G    bool            bitmap output only
+
+## sortValue
+
+If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+
+``` swift
+var sortValue: Int?
+```
+
+> GCN    int    0    0
+
+## rawValue
+
+``` swift
+var rawValue: Double
+```
+
+## useNewRankingAlgorithm
+
+newrank
+The original ranking algorithm in dot is recursive on clusters. This can produce fewer ranks and a more compact layout, but sometimes at the cost of a head node being place on a higher rank than the tail node. It also assumes that a node is not constrained in separate, incompatible subgraphs. For example, a node cannot be in a cluster and also be constrained by rank=same with a node not in the cluster.
+If newrank=true, the ranking algorithm does a single global ranking, ignoring clusters. This allows nodes to be subject to multiple constraints. Rank constraints will usually take precedence over edge constraints.
+
+``` swift
+var useNewRankingAlgorithm: Bool?
+```
+
+> 
+> 
+> ``` 
+> G    bool    false        dot only
+> ```
+
+## maximumNumberOfLayoutIterations
+
+maxiter
+Sets the number of iterations used.
+int    100 \* \# nodes(mode == KK)
+200(mode == major)
+600(fdp)        fdp, neato only
+
+``` swift
+var maximumNumberOfLayoutIterations: Int?
+```
+
+## initialNodeLayoutStrategy
+
+start
+Parameter used to determine the initial layout of nodes. If unset, the nodes are randomly placed in a unit square with the same seed is always used for the random number generator, so the initial placement is repeatable.
+
+``` swift
+var initialNodeLayoutStrategy: InitialNodeLayoutStrategy?
+```
+
+> start    G    startType    ""        fdp, neato only
+
+## pageSize
+
+Width and height of output pages, in inches. If only a single value is given, this is used for both the width and height.
+If this is set and is smaller than the size of the layout, a rectangular array of pages of the specified page size is overlaid on the layout, with origins aligned in the lower-left corner, thereby partitioning the layout into pages. The pages are then produced one at a time, in pagedir order.
+
+``` swift
+var pageSize: Size?
+```
+
+At present, this only works for PostScript output. For other types of output, one should use another tool to split the output into multiple output files. Or use the viewport to generate multiple files.
+
+## directed
+
+Whether the graph is directed.
+
+``` swift
+var directed: Bool
+```
 
 ## ordering
 
@@ -877,26 +731,6 @@ If the value of the attribute is "out", then the outedges of a node, that is, ed
 ``` swift
 var ordering: Ordering?
 ```
-
-## orientation
-
-If 90, set drawing orientation to landscape.
-rotate    G    int    0
-
-``` swift
-var orientation: Orientation?
-```
-
-## outputOrder
-
-outputorder    G    outputMode    breadthfirst
-
-``` swift
-var outputOrder: OutputOrder?
-```
-
-outputorder
-Specify order in which nodes and edges are drawn.
 
 ## overlap
 
@@ -928,101 +762,12 @@ Except for the Voronoi and prism methods, all of these transforms preserve the o
 overlap    G    string
 bool    true        not dot
 
-## overlapScaling
+## imagePath
 
-overlap\_scaling
-When overlap=prism, the layout is scaled by this factor, thereby removing a fair amount of node overlap, and making node overlap removal faster and better able to retain the graph's shape.
-If overlap\_scaling is negative, the layout is scaled by -1\*overlap\_scaling times the average label size. If overlap\_scaling is positive, the layout is scaled by overlap\_scaling. If overlap\_scaling is zero, no scaling is done.
-overlap\_scaling    G    double    -4    -1.0e10    prism only
+Specifies a list of directories in which to look for image files as specified by the image attribute or using the IMG element in HTML-like labels. The string should be a list of (absolute or relative) pathnames, each separated by a semicolon (for Windows) or a colon (all other OS). The first directory in which a file of the given name is found will be used to load the image. If imagepath is not set, relative pathnames for the image file will be interpreted with respect to the current working directory.
 
 ``` swift
-var overlapScaling: Double?
-```
-
-## overlapShrink
-
-overlap\_shrink
-If true, the overlap removal algorithm will perform a compression pass to reduce the size of the layout.
-overlap\_shrink    G    bool    true        prism only
-
-``` swift
-var overlapShrink: Bool?
-```
-
-## pageDirection
-
-If the page attribute is set and applicable, this attribute specifies the order in which the pages are emitted. This is limited to one of the 8 row or column major orders.
-
-``` swift
-var pageDirection: PageDirection?
-```
-
-## pageSize
-
-Width and height of output pages, in inches. If only a single value is given, this is used for both the width and height.
-If this is set and is smaller than the size of the layout, a rectangular array of pages of the specified page size is overlaid on the layout, with origins aligned in the lower-left corner, thereby partitioning the layout into pages. The pages are then produced one at a time, in pagedir order.
-
-``` swift
-var pageSize: Size?
-```
-
-At present, this only works for PostScript output. For other types of output, one should use another tool to split the output into multiple output files. Or use the viewport to generate multiple files.
-
-## preferredEdgelength
-
-len
-Preferred edge length, in inches.
-
-``` swift
-var preferredEdgelength: Double?
-```
-
-## quadtreeScheme
-
-Quadtree scheme to use.
-A TRUE bool value corresponds to "normal"; a FALSE bool value corresponds to "none". As a slight exception to the normal interpretation of bool, a value of "2" corresponds to "fast".
-
-``` swift
-var quadtreeScheme: QuadtreeScheme?
-```
-
-G    quadType
-bool    normal        sfdp only
-
-## rankDirection
-
-Sets direction of graph layout. For example, if rankdir="LR", and barring cycles, an edge T -\> H; will go from left to right. By default, graphs are laid out from top to bottom.
-This attribute also has a side-effect in determining how record nodes are interpreted. See record shapes.
-
-``` swift
-var rankDirection: RankDirection?
-```
-
-> dot only
-
-## rankSeparation
-
-In dot, this gives the desired rank separation, in inches. This is the minimum vertical distance between the bottom of the nodes in one rank and the tops of nodes in the next. If the value contains "equally", the centers of all ranks are spaced equally apart. Note that both settings are possible, e.g., ranksep = "1.2 equally".
-In twopi, this attribute specifies the radial separation of concentric circles. For twopi, ranksep can also be a list of doubles. The first double specifies the radius of the inner circle; the second double specifies the increase in radius from the first circle to the second; etc. If there are more circles than numbers, the last number is used as the increment for the remainder.
-
-``` swift
-var rankSeparation: Double?
-```
-
-> dot and twopi only
-
-## rawValue
-
-``` swift
-var rawValue: Double
-```
-
-## renderingDimensions
-
-\*\*
-
-``` swift
-var renderingDimensions: Int?
+var imagePath: URL?
 ```
 
 ## repulsiveForce
@@ -1040,39 +785,29 @@ var repulsiveForce: Double?
 > G    double    1.0    0.0    sfdp only
 > ```
 
-## rotation
+## guideBoxLocation
 
-Causes the final layout to be rotated counter-clockwise by the specified number of degrees.
-G    int    0
-rotation    G    double    0        sfdp only
-
-``` swift
-var rotation: Double?
-```
-
-## runCrossingMinimizationOnce
-
-If true and there are multiple clusters, run crossing minimization a second time.
+showboxes
+Print guide boxes in PostScript at the beginning of routesplines if 1, or at the end if 2. (Debugging)
 
 ``` swift
-var runCrossingMinimizationOnce: Bool?
-```
-
-> remincross    G    bool    true        dot only
-
-## scale
-
-If set, after the initial layout, the layout is scaled by the given factors. If only a single number is given, this is used for both factors.
-
-``` swift
-var scale: Size?
+var guideBoxLocation: Location?
 ```
 
 > 
 > 
 > ``` 
-> not dot
+> ENG    int    0    0    dot only
 > ```
+
+## orientation
+
+If 90, set drawing orientation to landscape.
+rotate    G    int    0
+
+``` swift
+var orientation: Orientation?
+```
 
 ## scale
 
@@ -1080,191 +815,114 @@ var scale: Size?
 var scale: Double
 ```
 
-## searchSize
+## boundingBox
 
-searchsize
-During network simplex, maximum number of edges with negative cut values to search when looking for one with minimum cut value.
+Bounding box of drawing in points.
+bb    G    rect            write only
 
 ``` swift
-var searchSize: Int?
+var boundingBox: Rectangle?
+```
+
+## overlapScaling
+
+overlap\_scaling
+When overlap=prism, the layout is scaled by this factor, thereby removing a fair amount of node overlap, and making node overlap removal faster and better able to retain the graph's shape.
+If overlap\_scaling is negative, the layout is scaled by -1\*overlap\_scaling times the average label size. If overlap\_scaling is positive, the layout is scaled by overlap\_scaling. If overlap\_scaling is zero, no scaling is done.
+overlap\_scaling    G    double    -4    -1.0e10    prism only
+
+``` swift
+var overlapScaling: Double?
+```
+
+## backgroundColor
+
+When attached to the root graph, this color is used as the background for entire canvas. When a cluster attribute, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
+
+``` swift
+var backgroundColor: Color?
+```
+
+If the value is a colorList, a gradient fill is used. By default, this is a linear fill; setting style=radial will cause a radial fill. At present, only two colors are used. If the second color (after a colon) is missing, the default color is used for it. See also the gradientangle attribute for setting the gradient angle.
+
+For certain output formats, such as PostScript, no fill is done for the root graph unless bgcolor is explicitly set. For bitmap formats, however, the bits need to be initialized to something, so the canvas is filled with white by default. This means that if the bitmap output is included in some other document, all of the bits within the bitmap's bounding box will be set, overwriting whatever color or graphics were already on the page. If this effect is not desired, and you only want to set bits explicitly assigned in drawing the graph, set bgcolor="transparent".
+
+## id
+
+The id of the graph, is any.
+
+``` swift
+var id: String? = nil
+```
+
+## pageDirection
+
+If the page attribute is set and applicable, this attribute specifies the order in which the pages are emitted. This is limited to one of the 8 row or column major orders.
+
+``` swift
+var pageDirection: PageDirection?
+```
+
+## labelScheme
+
+label\_scheme
+The value indicates whether to treat a node whose name has the form |edgelabel|\* as a special node representing an edge label. The default (0) produces no effect. If the attribute is set to 1, sfdp uses a penalty-based method to make that kind of node close to the center of its neighbor. With a value of 2, sfdp uses a penalty-based method to make that kind of node close to the old center of its neighbor. Finally, a value of 3 invokes a two-step process of overlap removal and straightening.
+
+``` swift
+var labelScheme: LabelScheme?
 ```
 
 > 
 > 
 > ``` 
-> dot only
+> int    0    0    sfdp only
 > ```
 
-## smoothing
+## center
 
-smoothing
-Specifies a post-processing step used to smooth out an uneven distribution of nodes.
-
-``` swift
-var smoothing: Smoothing?
-```
-
-> 
-> 
-> ``` 
-> G    smoothType    "none"        sfdp only
-> ```
-
-## sortValue
-
-If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+If true, the drawing is centered in the output canvas.
 
 ``` swift
-var sortValue: Int?
+var center: Bool?
 ```
 
-> GCN    int    0    0
+## labelDimensionUnit
 
-## splines
-
-Controls how, and if, edges are represented. If true, edges are drawn as splines routed around nodes; if false, edges are drawn as line segments. If set to none or "", no edges are drawn at all.
-(1 March 2007) The values line and spline can be used as synonyms for false and true, respectively. In addition, the value polyline specifies that edges should be drawn as polylines.
+If quantum \> 0.0, node label dimensions will be rounded to integral multiples of the quantum.
 
 ``` swift
-var splines: Spline?
+var labelDimensionUnit: Double?
 ```
 
-(28 Sep 2010) The value ortho specifies edges should be routed as polylines of axis-aligned segments. Currently, the routing does not handle ports or, in dot, edge labels.
+> G    double    0.0    0.0
 
-(25 Sep 2012) The value curved specifies edges should be drawn as curved arcs.
+## noJustify
 
-By default, the attribute is unset. How this is interpreted depends on the layout. For dot, the default is to draw edges as splines. For all other layouts, the default is to draw edges as line segments. Note that for these latter layouts, if splines="true", this requires non-overlapping nodes (cf. overlap). If fdp is used for layout and splines="compound", then the edges are drawn to avoid clusters as well as nodes.
-
-## springConstant
-
-Spring constant used in virtual physical model. It roughly corresponds to an ideal edge length (in inches), in that increasing K tends to increase the distance between nodes. Note that the edge attribute len can be used to override this value for adjacent nodes.
-K    GC    double    0.3    0    sfdp, fdp only
+By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
 
 ``` swift
-var springConstant: Double?
+var noJustify: Bool?
 ```
 
-## strict
+## maximumNetworkSimplexIterationsForComputingNodeCoordinates
 
-Whether the graph is strict.
+nslimit
+nslimit1    G    double            dot only
 
 ``` swift
-var strict: Bool
+var maximumNetworkSimplexIterationsForComputingNodeCoordinates: Int?
 ```
 
-## stylesheetURL
-
-A URL or pathname specifying an XML style sheet, used in SVG output.
-G    string    ""        svg only
-
-``` swift
-var stylesheetURL: URL?
-```
-
-## subgraphs
-
-Subgraphs contained by the graph.
-
-``` swift
-var subgraphs: [Subgraph] = []
-```
-
-## textColor
-
-``` swift
-var textColor: Color?
-```
-
-> The font color for object labels.
-
-## trueColor
-
-If set explicitly to true or false, the value determines whether or not internal bitmap rendering relies on a truecolor color model or uses a color palette. If the attribute is unset, truecolor is not used unless there is a shapefile property for some node in the graph. The output model will use the input model when possible.
-Use of color palettes results in less memory usage during creation of the bitmaps and smaller output files.
-
-``` swift
-var trueColor: Bool?
-```
-
-Usually, the only time it is necessary to specify the truecolor model is if the graph uses more than 256 colors. However, if one uses bgcolor=transparent with a color palette, font antialiasing can show up as a fuzzy white area around characters. Using truecolor=true avoids this problem.
-
-> truecolor    G    bool            bitmap output only
-
-## url
-
-``` swift
-var url: URL?
-```
-
-## useMOSEK
-
-mosek
-If Graphviz is built with MOSEK defined, mode=ipsep and mosek=true, the Mosek software (www.mosek.com) is use to solve the ipsep constraints.
-
-``` swift
-var useMOSEK: Bool?
-```
-
-mosek    G    bool    false        neato only
-
-## useNewRankingAlgorithm
-
-newrank
-The original ranking algorithm in dot is recursive on clusters. This can produce fewer ranks and a more compact layout, but sometimes at the cost of a head node being place on a higher rank than the tail node. It also assumes that a node is not constrained in separate, incompatible subgraphs. For example, a node cannot be in a cluster and also be constrained by rank=same with a node not in the cluster.
-If newrank=true, the ranking algorithm does a single global ranking, ignoring clusters. This allows nodes to be subject to multiple constraints. Rank constraints will usually take precedence over edge constraints.
-
-``` swift
-var useNewRankingAlgorithm: Bool?
-```
-
-> 
-> 
-> ``` 
-> G    bool    false        dot only
-> ```
-
-## viewport
-
-Clipping window on final drawing. Note that this attribute supersedes any size attribute. The width and height of the viewport specify precisely the final size of the output.
-
-``` swift
-var viewport: Viewport?
-```
-
-## voronoiMargin
-
-Factor to scale up drawing to allow margin for expansion in Voronoi technique. dim' = (1+2\*margin)\*dim.
-
-``` swift
-var voronoiMargin: Double?
-```
-
-> voro\_margin    G    double    0.05    0.0    not dot
-
-## width
-
-``` swift
-var width: Double
-```
+nslimit ,
+nslimit1
+Used to set number of iterations in network simplex applications. nslimit is used in computing node x coordinates, nslimit1 for ranking nodes. If defined, \# iterations = nslimit(1) \* \# nodes; otherwise, \# iterations = MAXINT.
 
 ## Methods
 
-## append(\_:)
+## append(contentsOf:)
 
 ``` swift
-public mutating func append(_ subgraph: Subgraph)
-```
-
-## append(\_:)
-
-``` swift
-public mutating func append(_ edge: Edge)
-```
-
-## append(\_:)
-
-``` swift
-public mutating func append(_ node: Node)
+public mutating func append<S>(contentsOf subgraphs: S) where S.Element == Subgraph, S: Sequence
 ```
 
 ## append(contentsOf:)
@@ -1273,20 +931,32 @@ public mutating func append(_ node: Node)
 public mutating func append<S>(contentsOf nodes: S) where S.Element == Node, S: Sequence
 ```
 
-## append(contentsOf:)
+## append(\_:)
 
 ``` swift
-public mutating func append<S>(contentsOf edges: S) where S.Element == Edge, S: Sequence
-```
-
-## append(contentsOf:)
-
-``` swift
-public mutating func append<S>(contentsOf subgraphs: S) where S.Element == Subgraph, S: Sequence
+public mutating func append(_ subgraph: Subgraph)
 ```
 
 ## render(using:to:)
 
 ``` swift
 public func render(using layout: LayoutAlgorithm, to format: Format) throws -> Data
+```
+
+## append(\_:)
+
+``` swift
+public mutating func append(_ edge: Edge)
+```
+
+## append(contentsOf:)
+
+``` swift
+public mutating func append<S>(contentsOf edges: S) where S.Element == Edge, S: Sequence
+```
+
+## append(\_:)
+
+``` swift
+public mutating func append(_ node: Node)
 ```

@@ -10,14 +10,14 @@ public enum Ordering
 
 ## Enumeration Cases
 
-## in
+## \`out\`
 
 ``` swift
-case in
+case `out`
 ```
 
-## out
+## \`in\`
 
 ``` swift
-case out
+case `in`
 ```

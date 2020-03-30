@@ -8,20 +8,6 @@ public enum Delimiter
 
 `String`
 
-## Enumeration Cases
-
-## comma
-
-``` swift
-case comma
-```
-
-## semicolon
-
-``` swift
-case semicolon
-```
-
 ## Initializers
 
 ## init()
@@ -34,14 +20,6 @@ public init()
 
 ## Properties
 
-## attributeDelimiter
-
-The delimiter used for attributes.
-
-``` swift
-var attributeDelimiter: Delimiter?
-```
-
 ## indentation
 
 The number of spaces used for indentation; `2` by default.
@@ -50,12 +28,12 @@ The number of spaces used for indentation; `2` by default.
 var indentation: Int = 2
 ```
 
-## omitEmptyNodes
+## attributeDelimiter
 
-Whether to omit node statements that comprise only an ID.
+The delimiter used for attributes.
 
 ``` swift
-var omitEmptyNodes: Bool = true
+var attributeDelimiter: Delimiter?
 ```
 
 ## statementDelimiter
@@ -66,6 +44,14 @@ The delimiter used for statements.
 var statementDelimiter: Delimiter?
 ```
 
+## omitEmptyNodes
+
+Whether to omit node statements that comprise only an ID.
+
+``` swift
+var omitEmptyNodes: Bool = true
+```
+
 ## Methods
 
 ## encode(\_:)
@@ -73,7 +59,7 @@ var statementDelimiter: Delimiter?
 Encode the specified graph in DOT language.
 
 ``` swift
-public func encode(_ graph: Graph) -> String
+public static func encode(_ graph: Graph) -> String
 ```
 
 ### Parameters
@@ -89,7 +75,7 @@ The DOT language representation.
 Encode the specified graph in DOT language.
 
 ``` swift
-public static func encode(_ graph: Graph) -> String
+public func encode(_ graph: Graph) -> String
 ```
 
 ### Parameters
