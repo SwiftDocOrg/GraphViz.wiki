@@ -21,6 +21,12 @@ If ratio = "auto", the page attribute is set and the graph cannot be drawn on a 
 
 ## Enumeration Cases
 
+## custom
+
+``` swift
+case custom(: Double)
+```
+
 ## auto
 
 ``` swift
@@ -31,12 +37,6 @@ case auto
 
 ``` swift
 case compress
-```
-
-## custom
-
-``` swift
-case custom(: Double)
 ```
 
 ## expand

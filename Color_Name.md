@@ -14,184 +14,310 @@ public enum Name
 
 ## Enumeration Cases
 
-## orange
+## blue1
 
 ``` swift
-case orange
+case blue1
 ```
 
-## chocolate3
+## darkseagreen
 
 ``` swift
-case chocolate3
+case darkseagreen
 ```
 
-## navajowhite2
+## slategray2
 
 ``` swift
-case navajowhite2
+case slategray2
 ```
 
-## deeppink2
+## gray27
 
 ``` swift
-case deeppink2
+case gray27
 ```
 
-## goldenrod
+## grey4
 
 ``` swift
-case goldenrod
+case grey4
 ```
 
-## grey55
+## blue2
 
 ``` swift
-case grey55
+case blue2
 ```
 
-## lightcyan1
+## tomato3
 
 ``` swift
-case lightcyan1
+case tomato3
 ```
 
-## mediumpurple4
+## gray87
 
 ``` swift
-case mediumpurple4
+case gray87
 ```
 
-## darkgoldenrod1
+## red4
 
 ``` swift
-case darkgoldenrod1
+case red4
 ```
 
-## lightgoldenrod1
+## brown
 
 ``` swift
-case lightgoldenrod1
+case brown
 ```
 
-## darkorange4
+## gray39
 
 ``` swift
-case darkorange4
+case gray39
 ```
 
-## lavenderblush3
+## lightpink2
 
 ``` swift
-case lavenderblush3
+case lightpink2
 ```
 
-## gray86
+## springgreen3
 
 ``` swift
-case gray86
+case springgreen3
 ```
 
-## antiquewhite2
+## mistyrose
 
 ``` swift
-case antiquewhite2
+case mistyrose
 ```
 
-## grey94
+## gray22
 
 ``` swift
-case grey94
+case gray22
 ```
 
-## lightslategrey
+## gray21
 
 ``` swift
-case lightslategrey
+case gray21
 ```
 
-## grey98
+## sandybrown
 
 ``` swift
-case grey98
+case sandybrown
 ```
 
-## orange1
+## seashell2
 
 ``` swift
-case orange1
+case seashell2
 ```
 
-## grey76
+## purple3
 
 ``` swift
-case grey76
+case purple3
 ```
 
-## gray13
+## wheat4
 
 ``` swift
-case gray13
+case wheat4
 ```
 
-## lightcyan3
+## grey8
 
 ``` swift
-case lightcyan3
+case grey8
 ```
 
-## magenta1
+## purple2
 
 ``` swift
-case magenta1
+case purple2
 ```
 
-## antiquewhite
+## lightcyan
 
 ``` swift
-case antiquewhite
+case lightcyan
 ```
 
-## brown1
+## grey80
 
 ``` swift
-case brown1
+case grey80
 ```
 
-## snow3
+## cornsilk4
 
 ``` swift
-case snow3
+case cornsilk4
 ```
 
-## lightyellow4
+## grey85
 
 ``` swift
-case lightyellow4
+case grey85
 ```
 
-## deeppink4
+## khaki3
 
 ``` swift
-case deeppink4
+case khaki3
 ```
 
-## magenta4
+## darkslategray3
 
 ``` swift
-case magenta4
+case darkslategray3
 ```
 
-## gray10
+## seagreen3
 
 ``` swift
-case gray10
+case seagreen3
 ```
 
-## darkslategrey
+## grey56
 
 ``` swift
-case darkslategrey
+case grey56
+```
+
+## grey60
+
+``` swift
+case grey60
+```
+
+## grey100
+
+``` swift
+case grey100
+```
+
+## gray9
+
+``` swift
+case gray9
+```
+
+## firebrick1
+
+``` swift
+case firebrick1
+```
+
+## oldlace
+
+``` swift
+case oldlace
+```
+
+## cornsilk1
+
+``` swift
+case cornsilk1
+```
+
+## sienna
+
+``` swift
+case sienna
+```
+
+## gray100
+
+``` swift
+case gray100
+```
+
+## gray44
+
+``` swift
+case gray44
+```
+
+## whitesmoke
+
+``` swift
+case whitesmoke
+```
+
+## orangered
+
+``` swift
+case orangered
+```
+
+## yellow
+
+``` swift
+case yellow
+```
+
+## slategray3
+
+``` swift
+case slategray3
+```
+
+## yellow3
+
+``` swift
+case yellow3
+```
+
+## thistle2
+
+``` swift
+case thistle2
+```
+
+## slategray4
+
+``` swift
+case slategray4
+```
+
+## hotpink2
+
+``` swift
+case hotpink2
+```
+
+## seagreen1
+
+``` swift
+case seagreen1
+```
+
+## pink
+
+``` swift
+case pink
+```
+
+## gray19
+
+``` swift
+case gray19
+```
+
+## mintcream
+
+``` swift
+case mintcream
 ```
 
 ## mediumorchid2
@@ -200,10 +326,1564 @@ case darkslategrey
 case mediumorchid2
 ```
 
-## gray61
+## grey92
 
 ``` swift
-case gray61
+case grey92
+```
+
+## deepskyblue2
+
+``` swift
+case deepskyblue2
+```
+
+## gray86
+
+``` swift
+case gray86
+```
+
+## yellow4
+
+``` swift
+case yellow4
+```
+
+## lightblue2
+
+``` swift
+case lightblue2
+```
+
+## burlywood3
+
+``` swift
+case burlywood3
+```
+
+## gray76
+
+``` swift
+case gray76
+```
+
+## grey9
+
+``` swift
+case grey9
+```
+
+## grey49
+
+``` swift
+case grey49
+```
+
+## goldenrod4
+
+``` swift
+case goldenrod4
+```
+
+## peru
+
+``` swift
+case peru
+```
+
+## gray46
+
+``` swift
+case gray46
+```
+
+## grey0
+
+``` swift
+case grey0
+```
+
+## violetred3
+
+``` swift
+case violetred3
+```
+
+## gray85
+
+``` swift
+case gray85
+```
+
+## azure3
+
+``` swift
+case azure3
+```
+
+## palevioletred2
+
+``` swift
+case palevioletred2
+```
+
+## gray84
+
+``` swift
+case gray84
+```
+
+## brown4
+
+``` swift
+case brown4
+```
+
+## grey33
+
+``` swift
+case grey33
+```
+
+## indianred4
+
+``` swift
+case indianred4
+```
+
+## grey57
+
+``` swift
+case grey57
+```
+
+## ivory3
+
+``` swift
+case ivory3
+```
+
+## coral4
+
+``` swift
+case coral4
+```
+
+## ivory1
+
+``` swift
+case ivory1
+```
+
+## khaki1
+
+``` swift
+case khaki1
+```
+
+## lightskyblue2
+
+``` swift
+case lightskyblue2
+```
+
+## green4
+
+``` swift
+case green4
+```
+
+## grey55
+
+``` swift
+case grey55
+```
+
+## darkkhaki
+
+``` swift
+case darkkhaki
+```
+
+## grey32
+
+``` swift
+case grey32
+```
+
+## goldenrod3
+
+``` swift
+case goldenrod3
+```
+
+## grey40
+
+``` swift
+case grey40
+```
+
+## paleturquoise3
+
+``` swift
+case paleturquoise3
+```
+
+## blue4
+
+``` swift
+case blue4
+```
+
+## grey29
+
+``` swift
+case grey29
+```
+
+## grey99
+
+``` swift
+case grey99
+```
+
+## lemonchiffon2
+
+``` swift
+case lemonchiffon2
+```
+
+## lightpink3
+
+``` swift
+case lightpink3
+```
+
+## maroon
+
+``` swift
+case maroon
+```
+
+## grey61
+
+``` swift
+case grey61
+```
+
+## cornsilk
+
+``` swift
+case cornsilk
+```
+
+## deepskyblue1
+
+``` swift
+case deepskyblue1
+```
+
+## gray13
+
+``` swift
+case gray13
+```
+
+## plum1
+
+``` swift
+case plum1
+```
+
+## grey82
+
+``` swift
+case grey82
+```
+
+## tan4
+
+``` swift
+case tan4
+```
+
+## mediumpurple2
+
+``` swift
+case mediumpurple2
+```
+
+## blueviolet
+
+``` swift
+case blueviolet
+```
+
+## magenta1
+
+``` swift
+case magenta1
+```
+
+## turquoise1
+
+``` swift
+case turquoise1
+```
+
+## white
+
+``` swift
+case white
+```
+
+## grey64
+
+``` swift
+case grey64
+```
+
+## mediumpurple4
+
+``` swift
+case mediumpurple4
+```
+
+## seashell3
+
+``` swift
+case seashell3
+```
+
+## rosybrown1
+
+``` swift
+case rosybrown1
+```
+
+## grey16
+
+``` swift
+case grey16
+```
+
+## grey44
+
+``` swift
+case grey44
+```
+
+## grey98
+
+``` swift
+case grey98
+```
+
+## grey23
+
+``` swift
+case grey23
+```
+
+## salmon2
+
+``` swift
+case salmon2
+```
+
+## limegreen
+
+``` swift
+case limegreen
+```
+
+## papayawhip
+
+``` swift
+case papayawhip
+```
+
+## peachpuff1
+
+``` swift
+case peachpuff1
+```
+
+## steelblue3
+
+``` swift
+case steelblue3
+```
+
+## darkslategrey
+
+``` swift
+case darkslategrey
+```
+
+## honeydew2
+
+``` swift
+case honeydew2
+```
+
+## salmon1
+
+``` swift
+case salmon1
+```
+
+## cadetblue2
+
+``` swift
+case cadetblue2
+```
+
+## thistle1
+
+``` swift
+case thistle1
+```
+
+## gray10
+
+``` swift
+case gray10
+```
+
+## deepskyblue
+
+``` swift
+case deepskyblue
+```
+
+## sienna2
+
+``` swift
+case sienna2
+```
+
+## pink1
+
+``` swift
+case pink1
+```
+
+## palegreen1
+
+``` swift
+case palegreen1
+```
+
+## darkviolet
+
+``` swift
+case darkviolet
+```
+
+## gray45
+
+``` swift
+case gray45
+```
+
+## grey95
+
+``` swift
+case grey95
+```
+
+## gray58
+
+``` swift
+case gray58
+```
+
+## pink3
+
+``` swift
+case pink3
+```
+
+## yellowgreen
+
+``` swift
+case yellowgreen
+```
+
+## magenta2
+
+``` swift
+case magenta2
+```
+
+## rosybrown3
+
+``` swift
+case rosybrown3
+```
+
+## grey19
+
+``` swift
+case grey19
+```
+
+## slategray
+
+``` swift
+case slategray
+```
+
+## thistle4
+
+``` swift
+case thistle4
+```
+
+## grey41
+
+``` swift
+case grey41
+```
+
+## springgreen1
+
+``` swift
+case springgreen1
+```
+
+## gray88
+
+``` swift
+case gray88
+```
+
+## darkorchid4
+
+``` swift
+case darkorchid4
+```
+
+## burlywood1
+
+``` swift
+case burlywood1
+```
+
+## grey84
+
+``` swift
+case grey84
+```
+
+## burlywood4
+
+``` swift
+case burlywood4
+```
+
+## hotpink
+
+``` swift
+case hotpink
+```
+
+## seagreen4
+
+``` swift
+case seagreen4
+```
+
+## lightpink4
+
+``` swift
+case lightpink4
+```
+
+## olivedrab1
+
+``` swift
+case olivedrab1
+```
+
+## lavenderblush1
+
+``` swift
+case lavenderblush1
+```
+
+## navy
+
+``` swift
+case navy
+```
+
+## grey35
+
+``` swift
+case grey35
+```
+
+## gold4
+
+``` swift
+case gold4
+```
+
+## darksalmon
+
+``` swift
+case darksalmon
+```
+
+## grey20
+
+``` swift
+case grey20
+```
+
+## aquamarine1
+
+``` swift
+case aquamarine1
+```
+
+## grey7
+
+``` swift
+case grey7
+```
+
+## cornsilk3
+
+``` swift
+case cornsilk3
+```
+
+## paleturquoise4
+
+``` swift
+case paleturquoise4
+```
+
+## gray67
+
+``` swift
+case gray67
+```
+
+## darkolivegreen
+
+``` swift
+case darkolivegreen
+```
+
+## burlywood
+
+``` swift
+case burlywood
+```
+
+## chartreuse
+
+``` swift
+case chartreuse
+```
+
+## lavenderblush2
+
+``` swift
+case lavenderblush2
+```
+
+## wheat3
+
+``` swift
+case wheat3
+```
+
+## goldenrod1
+
+``` swift
+case goldenrod1
+```
+
+## grey66
+
+``` swift
+case grey66
+```
+
+## lightblue
+
+``` swift
+case lightblue
+```
+
+## lightblue4
+
+``` swift
+case lightblue4
+```
+
+## antiquewhite4
+
+``` swift
+case antiquewhite4
+```
+
+## lightyellow3
+
+``` swift
+case lightyellow3
+```
+
+## gold2
+
+``` swift
+case gold2
+```
+
+## gray40
+
+``` swift
+case gray40
+```
+
+## palegreen2
+
+``` swift
+case palegreen2
+```
+
+## rosybrown
+
+``` swift
+case rosybrown
+```
+
+## firebrick4
+
+``` swift
+case firebrick4
+```
+
+## forestgreen
+
+``` swift
+case forestgreen
+```
+
+## gray
+
+``` swift
+case gray
+```
+
+## gray74
+
+``` swift
+case gray74
+```
+
+## navyblue
+
+``` swift
+case navyblue
+```
+
+## rosybrown4
+
+``` swift
+case rosybrown4
+```
+
+## cadetblue1
+
+``` swift
+case cadetblue1
+```
+
+## chocolate3
+
+``` swift
+case chocolate3
+```
+
+## ivory
+
+``` swift
+case ivory
+```
+
+## plum3
+
+``` swift
+case plum3
+```
+
+## skyblue1
+
+``` swift
+case skyblue1
+```
+
+## lightyellow
+
+``` swift
+case lightyellow
+```
+
+## gray17
+
+``` swift
+case gray17
+```
+
+## gray52
+
+``` swift
+case gray52
+```
+
+## grey34
+
+``` swift
+case grey34
+```
+
+## gray4
+
+``` swift
+case gray4
+```
+
+## gray38
+
+``` swift
+case gray38
+```
+
+## gray95
+
+``` swift
+case gray95
+```
+
+## grey91
+
+``` swift
+case grey91
+```
+
+## salmon
+
+``` swift
+case salmon
+```
+
+## palegoldenrod
+
+``` swift
+case palegoldenrod
+```
+
+## coral2
+
+``` swift
+case coral2
+```
+
+## gray83
+
+``` swift
+case gray83
+```
+
+## firebrick
+
+``` swift
+case firebrick
+```
+
+## azure1
+
+``` swift
+case azure1
+```
+
+## lightskyblue3
+
+``` swift
+case lightskyblue3
+```
+
+## plum2
+
+``` swift
+case plum2
+```
+
+## mediumspringgreen
+
+``` swift
+case mediumspringgreen
+```
+
+## slateblue2
+
+``` swift
+case slateblue2
+```
+
+## darkolivegreen3
+
+``` swift
+case darkolivegreen3
+```
+
+## grey75
+
+``` swift
+case grey75
+```
+
+## cornsilk2
+
+``` swift
+case cornsilk2
+```
+
+## grey10
+
+``` swift
+case grey10
+```
+
+## seashell1
+
+``` swift
+case seashell1
+```
+
+## gray81
+
+``` swift
+case gray81
+```
+
+## red2
+
+``` swift
+case red2
+```
+
+## lemonchiffon1
+
+``` swift
+case lemonchiffon1
+```
+
+## antiquewhite
+
+``` swift
+case antiquewhite
+```
+
+## darkorange1
+
+``` swift
+case darkorange1
+```
+
+## grey14
+
+``` swift
+case grey14
+```
+
+## grey48
+
+``` swift
+case grey48
+```
+
+## lightsteelblue3
+
+``` swift
+case lightsteelblue3
+```
+
+## gray82
+
+``` swift
+case gray82
+```
+
+## beige
+
+``` swift
+case beige
+```
+
+## gray28
+
+``` swift
+case gray28
+```
+
+## darkolivegreen4
+
+``` swift
+case darkolivegreen4
+```
+
+## peachpuff3
+
+``` swift
+case peachpuff3
+```
+
+## greenyellow
+
+``` swift
+case greenyellow
+```
+
+## grey93
+
+``` swift
+case grey93
+```
+
+## dodgerblue4
+
+``` swift
+case dodgerblue4
+```
+
+## gray69
+
+``` swift
+case gray69
+```
+
+## ghostwhite
+
+``` swift
+case ghostwhite
+```
+
+## deeppink3
+
+``` swift
+case deeppink3
+```
+
+## grey24
+
+``` swift
+case grey24
+```
+
+## gray29
+
+``` swift
+case gray29
+```
+
+## grey26
+
+``` swift
+case grey26
+```
+
+## grey68
+
+``` swift
+case grey68
+```
+
+## indianred3
+
+``` swift
+case indianred3
+```
+
+## seashell4
+
+``` swift
+case seashell4
+```
+
+## gray3
+
+``` swift
+case gray3
+```
+
+## gray20
+
+``` swift
+case gray20
+```
+
+## tan2
+
+``` swift
+case tan2
+```
+
+## darkorange
+
+``` swift
+case darkorange
+```
+
+## darkorange4
+
+``` swift
+case darkorange4
+```
+
+## moccasin
+
+``` swift
+case moccasin
+```
+
+## paleturquoise2
+
+``` swift
+case paleturquoise2
+```
+
+## gray12
+
+``` swift
+case gray12
+```
+
+## grey62
+
+``` swift
+case grey62
+```
+
+## mediumorchid4
+
+``` swift
+case mediumorchid4
+```
+
+## palevioletred4
+
+``` swift
+case palevioletred4
+```
+
+## gray72
+
+``` swift
+case gray72
+```
+
+## green1
+
+``` swift
+case green1
+```
+
+## orange3
+
+``` swift
+case orange3
+```
+
+## antiquewhite2
+
+``` swift
+case antiquewhite2
+```
+
+## grey67
+
+``` swift
+case grey67
+```
+
+## cyan1
+
+``` swift
+case cyan1
+```
+
+## lightsteelblue1
+
+``` swift
+case lightsteelblue1
+```
+
+## cadetblue4
+
+``` swift
+case cadetblue4
+```
+
+## grey77
+
+``` swift
+case grey77
+```
+
+## gray73
+
+``` swift
+case gray73
+```
+
+## navajowhite3
+
+``` swift
+case navajowhite3
+```
+
+## gray54
+
+``` swift
+case gray54
+```
+
+## gray91
+
+``` swift
+case gray91
+```
+
+## grey58
+
+``` swift
+case grey58
+```
+
+## mediumblue
+
+``` swift
+case mediumblue
+```
+
+## wheat2
+
+``` swift
+case wheat2
+```
+
+## goldenrod
+
+``` swift
+case goldenrod
+```
+
+## gray55
+
+``` swift
+case gray55
+```
+
+## lightgrey
+
+``` swift
+case lightgrey
+```
+
+## brown2
+
+``` swift
+case brown2
+```
+
+## green
+
+``` swift
+case green
+```
+
+## dodgerblue2
+
+``` swift
+case dodgerblue2
+```
+
+## gray7
+
+``` swift
+case gray7
+```
+
+## lightcyan2
+
+``` swift
+case lightcyan2
+```
+
+## turquoise
+
+``` swift
+case turquoise
+```
+
+## lightpink1
+
+``` swift
+case lightpink1
+```
+
+## chartreuse4
+
+``` swift
+case chartreuse4
+```
+
+## navajowhite2
+
+``` swift
+case navajowhite2
+```
+
+## lightskyblue4
+
+``` swift
+case lightskyblue4
+```
+
+## indianred1
+
+``` swift
+case indianred1
+```
+
+## olivedrab3
+
+``` swift
+case olivedrab3
+```
+
+## deeppink
+
+``` swift
+case deeppink
+```
+
+## saddlebrown
+
+``` swift
+case saddlebrown
+```
+
+## orange2
+
+``` swift
+case orange2
+```
+
+## gray8
+
+``` swift
+case gray8
+```
+
+## grey30
+
+``` swift
+case grey30
+```
+
+## steelblue1
+
+``` swift
+case steelblue1
+```
+
+## antiquewhite1
+
+``` swift
+case antiquewhite1
+```
+
+## lemonchiffon4
+
+``` swift
+case lemonchiffon4
+```
+
+## coral1
+
+``` swift
+case coral1
+```
+
+## tomato2
+
+``` swift
+case tomato2
+```
+
+## gray93
+
+``` swift
+case gray93
+```
+
+## grey83
+
+``` swift
+case grey83
+```
+
+## lightslategray
+
+``` swift
+case lightslategray
+```
+
+## grey90
+
+``` swift
+case grey90
+```
+
+## mediumseagreen
+
+``` swift
+case mediumseagreen
+```
+
+## darkgoldenrod2
+
+``` swift
+case darkgoldenrod2
+```
+
+## midnightblue
+
+``` swift
+case midnightblue
+```
+
+## snow4
+
+``` swift
+case snow4
+```
+
+## sienna1
+
+``` swift
+case sienna1
+```
+
+## gainsboro
+
+``` swift
+case gainsboro
+```
+
+## gray47
+
+``` swift
+case gray47
+```
+
+## azure2
+
+``` swift
+case azure2
+```
+
+## grey45
+
+``` swift
+case grey45
+```
+
+## deeppink1
+
+``` swift
+case deeppink1
+```
+
+## gray32
+
+``` swift
+case gray32
+```
+
+## gray75
+
+``` swift
+case gray75
+```
+
+## navajowhite1
+
+``` swift
+case navajowhite1
+```
+
+## honeydew
+
+``` swift
+case honeydew
+```
+
+## maroon1
+
+``` swift
+case maroon1
+```
+
+## peachpuff
+
+``` swift
+case peachpuff
+```
+
+## plum
+
+``` swift
+case plum
+```
+
+## grey37
+
+``` swift
+case grey37
+```
+
+## darkseagreen3
+
+``` swift
+case darkseagreen3
+```
+
+## grey63
+
+``` swift
+case grey63
+```
+
+## seagreen2
+
+``` swift
+case seagreen2
+```
+
+## gray41
+
+``` swift
+case gray41
 ```
 
 ## darkgoldenrod3
@@ -212,10 +1892,940 @@ case gray61
 case darkgoldenrod3
 ```
 
-## lemonchiffon4
+## orchid
 
 ``` swift
-case lemonchiffon4
+case orchid
+```
+
+## peachpuff2
+
+``` swift
+case peachpuff2
+```
+
+## peachpuff4
+
+``` swift
+case peachpuff4
+```
+
+## lavender
+
+``` swift
+case lavender
+```
+
+## lightcyan3
+
+``` swift
+case lightcyan3
+```
+
+## dodgerblue3
+
+``` swift
+case dodgerblue3
+```
+
+## grey18
+
+``` swift
+case grey18
+```
+
+## gray42
+
+``` swift
+case gray42
+```
+
+## grey81
+
+``` swift
+case grey81
+```
+
+## cornflowerblue
+
+``` swift
+case cornflowerblue
+```
+
+## lightgoldenrod1
+
+``` swift
+case lightgoldenrod1
+```
+
+## slategray1
+
+``` swift
+case slategray1
+```
+
+## darkorchid3
+
+``` swift
+case darkorchid3
+```
+
+## palegreen4
+
+``` swift
+case palegreen4
+```
+
+## sienna3
+
+``` swift
+case sienna3
+```
+
+## snow
+
+``` swift
+case snow
+```
+
+## darkslategray2
+
+``` swift
+case darkslategray2
+```
+
+## darkslategray1
+
+``` swift
+case darkslategray1
+```
+
+## magenta
+
+``` swift
+case magenta
+```
+
+## aquamarine
+
+``` swift
+case aquamarine
+```
+
+## rosybrown2
+
+``` swift
+case rosybrown2
+```
+
+## cyan2
+
+``` swift
+case cyan2
+```
+
+## azure4
+
+``` swift
+case azure4
+```
+
+## gray77
+
+``` swift
+case gray77
+```
+
+## grey74
+
+``` swift
+case grey74
+```
+
+## gray31
+
+``` swift
+case gray31
+```
+
+## lightsteelblue2
+
+``` swift
+case lightsteelblue2
+```
+
+## steelblue4
+
+``` swift
+case steelblue4
+```
+
+## grey86
+
+``` swift
+case grey86
+```
+
+## cadetblue
+
+``` swift
+case cadetblue
+```
+
+## orangered4
+
+``` swift
+case orangered4
+```
+
+## hotpink3
+
+``` swift
+case hotpink3
+```
+
+## grey73
+
+``` swift
+case grey73
+```
+
+## chocolate
+
+``` swift
+case chocolate
+```
+
+## dimgray
+
+``` swift
+case dimgray
+```
+
+## lightblue1
+
+``` swift
+case lightblue1
+```
+
+## blanchedalmond
+
+``` swift
+case blanchedalmond
+```
+
+## grey39
+
+``` swift
+case grey39
+```
+
+## gray89
+
+``` swift
+case gray89
+```
+
+## slateblue4
+
+``` swift
+case slateblue4
+```
+
+## orangered3
+
+``` swift
+case orangered3
+```
+
+## goldenrod2
+
+``` swift
+case goldenrod2
+```
+
+## palegreen
+
+``` swift
+case palegreen
+```
+
+## tan3
+
+``` swift
+case tan3
+```
+
+## ivory4
+
+``` swift
+case ivory4
+```
+
+## olivedrab4
+
+``` swift
+case olivedrab4
+```
+
+## gray68
+
+``` swift
+case gray68
+```
+
+## dimgrey
+
+``` swift
+case dimgrey
+```
+
+## bisque4
+
+``` swift
+case bisque4
+```
+
+## royalblue3
+
+``` swift
+case royalblue3
+```
+
+## lightsalmon2
+
+``` swift
+case lightsalmon2
+```
+
+## thistle
+
+``` swift
+case thistle
+```
+
+## olivedrab
+
+``` swift
+case olivedrab
+```
+
+## palevioletred1
+
+``` swift
+case palevioletred1
+```
+
+## gray97
+
+``` swift
+case gray97
+```
+
+## gray64
+
+``` swift
+case gray64
+```
+
+## grey97
+
+``` swift
+case grey97
+```
+
+## lightgoldenrod2
+
+``` swift
+case lightgoldenrod2
+```
+
+## floralwhite
+
+``` swift
+case floralwhite
+```
+
+## grey36
+
+``` swift
+case grey36
+```
+
+## grey70
+
+``` swift
+case grey70
+```
+
+## mediumpurple1
+
+``` swift
+case mediumpurple1
+```
+
+## bisque1
+
+``` swift
+case bisque1
+```
+
+## darkolivegreen2
+
+``` swift
+case darkolivegreen2
+```
+
+## grey6
+
+``` swift
+case grey6
+```
+
+## hotpink4
+
+``` swift
+case hotpink4
+```
+
+## turquoise3
+
+``` swift
+case turquoise3
+```
+
+## darkorange3
+
+``` swift
+case darkorange3
+```
+
+## mistyrose2
+
+``` swift
+case mistyrose2
+```
+
+## orchid1
+
+``` swift
+case orchid1
+```
+
+## snow3
+
+``` swift
+case snow3
+```
+
+## grey43
+
+``` swift
+case grey43
+```
+
+## grey53
+
+``` swift
+case grey53
+```
+
+## turquoise2
+
+``` swift
+case turquoise2
+```
+
+## honeydew1
+
+``` swift
+case honeydew1
+```
+
+## grey65
+
+``` swift
+case grey65
+```
+
+## khaki2
+
+``` swift
+case khaki2
+```
+
+## grey47
+
+``` swift
+case grey47
+```
+
+## gray5
+
+``` swift
+case gray5
+```
+
+## gray60
+
+``` swift
+case gray60
+```
+
+## gray24
+
+``` swift
+case gray24
+```
+
+## gray50
+
+``` swift
+case gray50
+```
+
+## orchid4
+
+``` swift
+case orchid4
+```
+
+## magenta4
+
+``` swift
+case magenta4
+```
+
+## aliceblue
+
+``` swift
+case aliceblue
+```
+
+## pink2
+
+``` swift
+case pink2
+```
+
+## powderblue
+
+``` swift
+case powderblue
+```
+
+## salmon3
+
+``` swift
+case salmon3
+```
+
+## slateblue1
+
+``` swift
+case slateblue1
+```
+
+## lightgray
+
+``` swift
+case lightgray
+```
+
+## red1
+
+``` swift
+case red1
+```
+
+## lightcyan4
+
+``` swift
+case lightcyan4
+```
+
+## royalblue2
+
+``` swift
+case royalblue2
+```
+
+## sienna4
+
+``` swift
+case sienna4
+```
+
+## skyblue2
+
+``` swift
+case skyblue2
+```
+
+## darkgoldenrod1
+
+``` swift
+case darkgoldenrod1
+```
+
+## steelblue
+
+``` swift
+case steelblue
+```
+
+## grey46
+
+``` swift
+case grey46
+```
+
+## grey72
+
+``` swift
+case grey72
+```
+
+## lightgoldenrod3
+
+``` swift
+case lightgoldenrod3
+```
+
+## burlywood2
+
+``` swift
+case burlywood2
+```
+
+## cyan3
+
+``` swift
+case cyan3
+```
+
+## darkseagreen4
+
+``` swift
+case darkseagreen4
+```
+
+## chartreuse2
+
+``` swift
+case chartreuse2
+```
+
+## brown1
+
+``` swift
+case brown1
+```
+
+## dodgerblue1
+
+``` swift
+case dodgerblue1
+```
+
+## indianred
+
+``` swift
+case indianred
+```
+
+## lightslategrey
+
+``` swift
+case lightslategrey
+```
+
+## gray34
+
+``` swift
+case gray34
+```
+
+## darkgreen
+
+``` swift
+case darkgreen
+```
+
+## grey54
+
+``` swift
+case grey54
+```
+
+## navajowhite4
+
+``` swift
+case navajowhite4
+```
+
+## gray90
+
+``` swift
+case gray90
+```
+
+## grey94
+
+``` swift
+case grey94
+```
+
+## springgreen4
+
+``` swift
+case springgreen4
+```
+
+## lightsteelblue
+
+``` swift
+case lightsteelblue
+```
+
+## brown3
+
+``` swift
+case brown3
+```
+
+## olivedrab2
+
+``` swift
+case olivedrab2
+```
+
+## purple
+
+``` swift
+case purple
+```
+
+## gray65
+
+``` swift
+case gray65
+```
+
+## grey51
+
+``` swift
+case grey51
+```
+
+## slateblue
+
+``` swift
+case slateblue
+```
+
+## mediumaquamarine
+
+``` swift
+case mediumaquamarine
+```
+
+## gray56
+
+``` swift
+case gray56
+```
+
+## orange1
+
+``` swift
+case orange1
+```
+
+## dodgerblue
+
+``` swift
+case dodgerblue
+```
+
+## mediumpurple
+
+``` swift
+case mediumpurple
+```
+
+## grey96
+
+``` swift
+case grey96
+```
+
+## deepskyblue4
+
+``` swift
+case deepskyblue4
+```
+
+## gray2
+
+``` swift
+case gray2
+```
+
+## gray99
+
+``` swift
+case gray99
+```
+
+## maroon2
+
+``` swift
+case maroon2
+```
+
+## lightsalmon3
+
+``` swift
+case lightsalmon3
+```
+
+## mediumslateblue
+
+``` swift
+case mediumslateblue
+```
+
+## lightgoldenrod
+
+``` swift
+case lightgoldenrod
+```
+
+## slategrey
+
+``` swift
+case slategrey
+```
+
+## gray63
+
+``` swift
+case gray63
+```
+
+## green2
+
+``` swift
+case green2
+```
+
+## none
+
+``` swift
+case none
+```
+
+## azure
+
+``` swift
+case azure
+```
+
+## darkorange2
+
+``` swift
+case darkorange2
+```
+
+## grey17
+
+``` swift
+case grey17
+```
+
+## grey79
+
+``` swift
+case grey79
+```
+
+## gray92
+
+``` swift
+case gray92
+```
+
+## darkslateblue
+
+``` swift
+case darkslateblue
+```
+
+## darkgoldenrod
+
+``` swift
+case darkgoldenrod
+```
+
+## plum4
+
+``` swift
+case plum4
+```
+
+## hotpink1
+
+``` swift
+case hotpink1
+```
+
+## orangered1
+
+``` swift
+case orangered1
+```
+
+## orangered2
+
+``` swift
+case orangered2
+```
+
+## lightsteelblue4
+
+``` swift
+case lightsteelblue4
+```
+
+## violetred
+
+``` swift
+case violetred
+```
+
+## gray25
+
+``` swift
+case gray25
+```
+
+## violetred4
+
+``` swift
+case violetred4
+```
+
+## aquamarine4
+
+``` swift
+case aquamarine4
+```
+
+## darkslategray4
+
+``` swift
+case darkslategray4
 ```
 
 ## bisque2
@@ -230,3220 +2840,10 @@ case bisque2
 case gray66
 ```
 
-## gray69
-
-``` swift
-case gray69
-```
-
-## lightskyblue
-
-``` swift
-case lightskyblue
-```
-
-## limegreen
-
-``` swift
-case limegreen
-```
-
-## maroon1
-
-``` swift
-case maroon1
-```
-
-## darkgoldenrod4
-
-``` swift
-case darkgoldenrod4
-```
-
-## gold3
-
-``` swift
-case gold3
-```
-
-## dodgerblue2
-
-``` swift
-case dodgerblue2
-```
-
-## mediumaquamarine
-
-``` swift
-case mediumaquamarine
-```
-
-## grey2
-
-``` swift
-case grey2
-```
-
-## tan3
-
-``` swift
-case tan3
-```
-
-## gray89
-
-``` swift
-case gray89
-```
-
-## turquoise4
-
-``` swift
-case turquoise4
-```
-
-## green3
-
-``` swift
-case green3
-```
-
-## slateblue
-
-``` swift
-case slateblue
-```
-
-## violetred3
-
-``` swift
-case violetred3
-```
-
-## brown3
-
-``` swift
-case brown3
-```
-
-## grey58
-
-``` swift
-case grey58
-```
-
-## grey48
-
-``` swift
-case grey48
-```
-
-## bisque4
-
-``` swift
-case bisque4
-```
-
-## indianred1
-
-``` swift
-case indianred1
-```
-
-## invis
-
-``` swift
-case invis
-```
-
-## gray29
-
-``` swift
-case gray29
-```
-
-## snow4
-
-``` swift
-case snow4
-```
-
-## grey100
-
-``` swift
-case grey100
-```
-
-## grey70
-
-``` swift
-case grey70
-```
-
-## darkorchid4
-
-``` swift
-case darkorchid4
-```
-
-## gray88
-
-``` swift
-case gray88
-```
-
-## aquamarine2
-
-``` swift
-case aquamarine2
-```
-
-## cyan
-
-``` swift
-case cyan
-```
-
-## darkkhaki
-
-``` swift
-case darkkhaki
-```
-
-## chocolate
-
-``` swift
-case chocolate
-```
-
-## cadetblue
-
-``` swift
-case cadetblue
-```
-
-## grey4
-
-``` swift
-case grey4
-```
-
-## gray26
-
-``` swift
-case gray26
-```
-
-## grey63
-
-``` swift
-case grey63
-```
-
-## lightskyblue4
-
-``` swift
-case lightskyblue4
-```
-
-## lavenderblush1
-
-``` swift
-case lavenderblush1
-```
-
-## gray34
-
-``` swift
-case gray34
-```
-
-## lightcoral
-
-``` swift
-case lightcoral
-```
-
-## skyblue4
-
-``` swift
-case skyblue4
-```
-
-## darkolivegreen4
-
-``` swift
-case darkolivegreen4
-```
-
-## gray41
-
-``` swift
-case gray41
-```
-
-## grey91
-
-``` swift
-case grey91
-```
-
-## gold
-
-``` swift
-case gold
-```
-
-## crimson
-
-``` swift
-case crimson
-```
-
-## gray47
-
-``` swift
-case gray47
-```
-
-## grey39
-
-``` swift
-case grey39
-```
-
-## lightpink4
-
-``` swift
-case lightpink4
-```
-
-## coral3
-
-``` swift
-case coral3
-```
-
-## seashell4
-
-``` swift
-case seashell4
-```
-
-## sienna1
-
-``` swift
-case sienna1
-```
-
-## grey75
-
-``` swift
-case grey75
-```
-
-## cornsilk4
-
-``` swift
-case cornsilk4
-```
-
-## gray22
-
-``` swift
-case gray22
-```
-
 ## lawngreen
 
 ``` swift
 case lawngreen
-```
-
-## tomato3
-
-``` swift
-case tomato3
-```
-
-## grey32
-
-``` swift
-case grey32
-```
-
-## slategray1
-
-``` swift
-case slategray1
-```
-
-## azure
-
-``` swift
-case azure
-```
-
-## grey80
-
-``` swift
-case grey80
-```
-
-## gray44
-
-``` swift
-case gray44
-```
-
-## khaki
-
-``` swift
-case khaki
-```
-
-## lightsalmon
-
-``` swift
-case lightsalmon
-```
-
-## grey86
-
-``` swift
-case grey86
-```
-
-## green4
-
-``` swift
-case green4
-```
-
-## lightpink
-
-``` swift
-case lightpink
-```
-
-## seagreen4
-
-``` swift
-case seagreen4
-```
-
-## rosybrown4
-
-``` swift
-case rosybrown4
-```
-
-## darkolivegreen3
-
-``` swift
-case darkolivegreen3
-```
-
-## grey42
-
-``` swift
-case grey42
-```
-
-## grey82
-
-``` swift
-case grey82
-```
-
-## bisque3
-
-``` swift
-case bisque3
-```
-
-## sienna3
-
-``` swift
-case sienna3
-```
-
-## wheat2
-
-``` swift
-case wheat2
-```
-
-## grey16
-
-``` swift
-case grey16
-```
-
-## royalblue
-
-``` swift
-case royalblue
-```
-
-## plum
-
-``` swift
-case plum
-```
-
-## lightsalmon4
-
-``` swift
-case lightsalmon4
-```
-
-## lightsteelblue4
-
-``` swift
-case lightsteelblue4
-```
-
-## moccasin
-
-``` swift
-case moccasin
-```
-
-## thistle4
-
-``` swift
-case thistle4
-```
-
-## slategray3
-
-``` swift
-case slategray3
-```
-
-## gray85
-
-``` swift
-case gray85
-```
-
-## gray52
-
-``` swift
-case gray52
-```
-
-## gray55
-
-``` swift
-case gray55
-```
-
-## bisque1
-
-``` swift
-case bisque1
-```
-
-## peachpuff1
-
-``` swift
-case peachpuff1
-```
-
-## lightgoldenrodyellow
-
-``` swift
-case lightgoldenrodyellow
-```
-
-## orangered
-
-``` swift
-case orangered
-```
-
-## cadetblue3
-
-``` swift
-case cadetblue3
-```
-
-## plum1
-
-``` swift
-case plum1
-```
-
-## navajowhite3
-
-``` swift
-case navajowhite3
-```
-
-## pink1
-
-``` swift
-case pink1
-```
-
-## mediumpurple1
-
-``` swift
-case mediumpurple1
-```
-
-## gray37
-
-``` swift
-case gray37
-```
-
-## grey29
-
-``` swift
-case grey29
-```
-
-## seagreen3
-
-``` swift
-case seagreen3
-```
-
-## dodgerblue4
-
-``` swift
-case dodgerblue4
-```
-
-## gainsboro
-
-``` swift
-case gainsboro
-```
-
-## lightpink3
-
-``` swift
-case lightpink3
-```
-
-## salmon4
-
-``` swift
-case salmon4
-```
-
-## grey9
-
-``` swift
-case grey9
-```
-
-## gray49
-
-``` swift
-case gray49
-```
-
-## lavender
-
-``` swift
-case lavender
-```
-
-## lightgoldenrod2
-
-``` swift
-case lightgoldenrod2
-```
-
-## slategrey
-
-``` swift
-case slategrey
-```
-
-## gray92
-
-``` swift
-case gray92
-```
-
-## plum3
-
-``` swift
-case plum3
-```
-
-## grey
-
-``` swift
-case grey
-```
-
-## navy
-
-``` swift
-case navy
-```
-
-## gray96
-
-``` swift
-case gray96
-```
-
-## springgreen4
-
-``` swift
-case springgreen4
-```
-
-## chartreuse2
-
-``` swift
-case chartreuse2
-```
-
-## snow
-
-``` swift
-case snow
-```
-
-## grey12
-
-``` swift
-case grey12
-```
-
-## lightblue2
-
-``` swift
-case lightblue2
-```
-
-## grey24
-
-``` swift
-case grey24
-```
-
-## steelblue
-
-``` swift
-case steelblue
-```
-
-## grey43
-
-``` swift
-case grey43
-```
-
-## deeppink1
-
-``` swift
-case deeppink1
-```
-
-## firebrick1
-
-``` swift
-case firebrick1
-```
-
-## grey92
-
-``` swift
-case grey92
-```
-
-## grey97
-
-``` swift
-case grey97
-```
-
-## coral1
-
-``` swift
-case coral1
-```
-
-## gray83
-
-``` swift
-case gray83
-```
-
-## gray35
-
-``` swift
-case gray35
-```
-
-## lemonchiffon2
-
-``` swift
-case lemonchiffon2
-```
-
-## grey26
-
-``` swift
-case grey26
-```
-
-## darkslateblue
-
-``` swift
-case darkslateblue
-```
-
-## paleturquoise3
-
-``` swift
-case paleturquoise3
-```
-
-## gray3
-
-``` swift
-case gray3
-```
-
-## palevioletred2
-
-``` swift
-case palevioletred2
-```
-
-## blue
-
-``` swift
-case blue
-```
-
-## lightblue3
-
-``` swift
-case lightblue3
-```
-
-## mediumorchid1
-
-``` swift
-case mediumorchid1
-```
-
-## firebrick3
-
-``` swift
-case firebrick3
-```
-
-## steelblue1
-
-``` swift
-case steelblue1
-```
-
-## lightgrey
-
-``` swift
-case lightgrey
-```
-
-## dodgerblue3
-
-``` swift
-case dodgerblue3
-```
-
-## grey45
-
-``` swift
-case grey45
-```
-
-## skyblue3
-
-``` swift
-case skyblue3
-```
-
-## deepskyblue
-
-``` swift
-case deepskyblue
-```
-
-## hotpink1
-
-``` swift
-case hotpink1
-```
-
-## paleturquoise1
-
-``` swift
-case paleturquoise1
-```
-
-## gray33
-
-``` swift
-case gray33
-```
-
-## palegreen3
-
-``` swift
-case palegreen3
-```
-
-## brown
-
-``` swift
-case brown
-```
-
-## dodgerblue
-
-``` swift
-case dodgerblue
-```
-
-## orchid1
-
-``` swift
-case orchid1
-```
-
-## green
-
-``` swift
-case green
-```
-
-## grey33
-
-``` swift
-case grey33
-```
-
-## gray51
-
-``` swift
-case gray51
-```
-
-## gray97
-
-``` swift
-case gray97
-```
-
-## snow2
-
-``` swift
-case snow2
-```
-
-## mintcream
-
-``` swift
-case mintcream
-```
-
-## grey78
-
-``` swift
-case grey78
-```
-
-## gray100
-
-``` swift
-case gray100
-```
-
-## gray65
-
-``` swift
-case gray65
-```
-
-## grey7
-
-``` swift
-case grey7
-```
-
-## lavenderblush2
-
-``` swift
-case lavenderblush2
-```
-
-## grey30
-
-``` swift
-case grey30
-```
-
-## lightsteelblue
-
-``` swift
-case lightsteelblue
-```
-
-## navajowhite1
-
-``` swift
-case navajowhite1
-```
-
-## grey93
-
-``` swift
-case grey93
-```
-
-## palevioletred1
-
-``` swift
-case palevioletred1
-```
-
-## gray80
-
-``` swift
-case gray80
-```
-
-## steelblue3
-
-``` swift
-case steelblue3
-```
-
-## gray59
-
-``` swift
-case gray59
-```
-
-## grey51
-
-``` swift
-case grey51
-```
-
-## darkorange1
-
-``` swift
-case darkorange1
-```
-
-## gray64
-
-``` swift
-case gray64
-```
-
-## gray21
-
-``` swift
-case gray21
-```
-
-## turquoise3
-
-``` swift
-case turquoise3
-```
-
-## gray16
-
-``` swift
-case gray16
-```
-
-## indianred3
-
-``` swift
-case indianred3
-```
-
-## thistle3
-
-``` swift
-case thistle3
-```
-
-## white
-
-``` swift
-case white
-```
-
-## lightsteelblue3
-
-``` swift
-case lightsteelblue3
-```
-
-## gray12
-
-``` swift
-case gray12
-```
-
-## rosybrown1
-
-``` swift
-case rosybrown1
-```
-
-## burlywood2
-
-``` swift
-case burlywood2
-```
-
-## gray53
-
-``` swift
-case gray53
-```
-
-## gray75
-
-``` swift
-case gray75
-```
-
-## gray45
-
-``` swift
-case gray45
-```
-
-## mistyrose
-
-``` swift
-case mistyrose
-```
-
-## lightseagreen
-
-``` swift
-case lightseagreen
-```
-
-## maroon
-
-``` swift
-case maroon
-```
-
-## antiquewhite3
-
-``` swift
-case antiquewhite3
-```
-
-## gray17
-
-``` swift
-case gray17
-```
-
-## cadetblue2
-
-``` swift
-case cadetblue2
-```
-
-## darkgoldenrod2
-
-``` swift
-case darkgoldenrod2
-```
-
-## olivedrab4
-
-``` swift
-case olivedrab4
-```
-
-## chartreuse
-
-``` swift
-case chartreuse
-```
-
-## royalblue2
-
-``` swift
-case royalblue2
-```
-
-## darkseagreen
-
-``` swift
-case darkseagreen
-```
-
-## grey18
-
-``` swift
-case grey18
-```
-
-## wheat4
-
-``` swift
-case wheat4
-```
-
-## cornsilk
-
-``` swift
-case cornsilk
-```
-
-## honeydew2
-
-``` swift
-case honeydew2
-```
-
-## purple1
-
-``` swift
-case purple1
-```
-
-## lightpink1
-
-``` swift
-case lightpink1
-```
-
-## gray28
-
-``` swift
-case gray28
-```
-
-## cornsilk2
-
-``` swift
-case cornsilk2
-```
-
-## mediumpurple2
-
-``` swift
-case mediumpurple2
-```
-
-## goldenrod2
-
-``` swift
-case goldenrod2
-```
-
-## orange3
-
-``` swift
-case orange3
-```
-
-## purple2
-
-``` swift
-case purple2
-```
-
-## hotpink4
-
-``` swift
-case hotpink4
-```
-
-## turquoise1
-
-``` swift
-case turquoise1
-```
-
-## olivedrab1
-
-``` swift
-case olivedrab1
-```
-
-## gray57
-
-``` swift
-case gray57
-```
-
-## lightcyan4
-
-``` swift
-case lightcyan4
-```
-
-## coral4
-
-``` swift
-case coral4
-```
-
-## orangered2
-
-``` swift
-case orangered2
-```
-
-## grey53
-
-``` swift
-case grey53
-```
-
-## grey11
-
-``` swift
-case grey11
-```
-
-## gray43
-
-``` swift
-case gray43
-```
-
-## grey57
-
-``` swift
-case grey57
-```
-
-## navajowhite
-
-``` swift
-case navajowhite
-```
-
-## lightskyblue2
-
-``` swift
-case lightskyblue2
-```
-
-## grey77
-
-``` swift
-case grey77
-```
-
-## ivory2
-
-``` swift
-case ivory2
-```
-
-## cyan2
-
-``` swift
-case cyan2
-```
-
-## gray4
-
-``` swift
-case gray4
-```
-
-## deepskyblue2
-
-``` swift
-case deepskyblue2
-```
-
-## deepskyblue3
-
-``` swift
-case deepskyblue3
-```
-
-## grey47
-
-``` swift
-case grey47
-```
-
-## grey50
-
-``` swift
-case grey50
-```
-
-## grey56
-
-``` swift
-case grey56
-```
-
-## grey89
-
-``` swift
-case grey89
-```
-
-## grey88
-
-``` swift
-case grey88
-```
-
-## grey46
-
-``` swift
-case grey46
-```
-
-## firebrick2
-
-``` swift
-case firebrick2
-```
-
-## lightcyan
-
-``` swift
-case lightcyan
-```
-
-## lightgoldenrod4
-
-``` swift
-case lightgoldenrod4
-```
-
-## navajowhite4
-
-``` swift
-case navajowhite4
-```
-
-## darkorange3
-
-``` swift
-case darkorange3
-```
-
-## slategray
-
-``` swift
-case slategray
-```
-
-## tan1
-
-``` swift
-case tan1
-```
-
-## aquamarine3
-
-``` swift
-case aquamarine3
-```
-
-## tan4
-
-``` swift
-case tan4
-```
-
-## slateblue1
-
-``` swift
-case slateblue1
-```
-
-## gray40
-
-``` swift
-case gray40
-```
-
-## grey28
-
-``` swift
-case grey28
-```
-
-## ivory1
-
-``` swift
-case ivory1
-```
-
-## steelblue2
-
-``` swift
-case steelblue2
-```
-
-## gray68
-
-``` swift
-case gray68
-```
-
-## gray15
-
-``` swift
-case gray15
-```
-
-## grey31
-
-``` swift
-case grey31
-```
-
-## whitesmoke
-
-``` swift
-case whitesmoke
-```
-
-## palevioletred3
-
-``` swift
-case palevioletred3
-```
-
-## gray6
-
-``` swift
-case gray6
-```
-
-## steelblue4
-
-``` swift
-case steelblue4
-```
-
-## salmon3
-
-``` swift
-case salmon3
-```
-
-## grey21
-
-``` swift
-case grey21
-```
-
-## lemonchiffon
-
-``` swift
-case lemonchiffon
-```
-
-## seagreen
-
-``` swift
-case seagreen
-```
-
-## ivory4
-
-``` swift
-case ivory4
-```
-
-## grey62
-
-``` swift
-case grey62
-```
-
-## mediumpurple3
-
-``` swift
-case mediumpurple3
-```
-
-## skyblue1
-
-``` swift
-case skyblue1
-```
-
-## grey40
-
-``` swift
-case grey40
-```
-
-## springgreen1
-
-``` swift
-case springgreen1
-```
-
-## grey25
-
-``` swift
-case grey25
-```
-
-## gray50
-
-``` swift
-case gray50
-```
-
-## gray38
-
-``` swift
-case gray38
-```
-
-## gray63
-
-``` swift
-case gray63
-```
-
-## gray87
-
-``` swift
-case gray87
-```
-
-## indianred4
-
-``` swift
-case indianred4
-```
-
-## blue4
-
-``` swift
-case blue4
-```
-
-## gray78
-
-``` swift
-case gray78
-```
-
-## red
-
-``` swift
-case red
-```
-
-## dodgerblue1
-
-``` swift
-case dodgerblue1
-```
-
-## grey67
-
-``` swift
-case grey67
-```
-
-## indianred2
-
-``` swift
-case indianred2
-```
-
-## orangered3
-
-``` swift
-case orangered3
-```
-
-## darkslategray1
-
-``` swift
-case darkslategray1
-```
-
-## ivory3
-
-``` swift
-case ivory3
-```
-
-## grey60
-
-``` swift
-case grey60
-```
-
-## red3
-
-``` swift
-case red3
-```
-
-## yellow3
-
-``` swift
-case yellow3
-```
-
-## grey0
-
-``` swift
-case grey0
-```
-
-## purple4
-
-``` swift
-case purple4
-```
-
-## maroon2
-
-``` swift
-case maroon2
-```
-
-## pink
-
-``` swift
-case pink
-```
-
-## papayawhip
-
-``` swift
-case papayawhip
-```
-
-## maroon3
-
-``` swift
-case maroon3
-```
-
-## grey65
-
-``` swift
-case grey65
-```
-
-## violetred2
-
-``` swift
-case violetred2
-```
-
-## rosybrown3
-
-``` swift
-case rosybrown3
-```
-
-## seashell2
-
-``` swift
-case seashell2
-```
-
-## lightpink2
-
-``` swift
-case lightpink2
-```
-
-## gray67
-
-``` swift
-case gray67
-```
-
-## peachpuff2
-
-``` swift
-case peachpuff2
-```
-
-## lightblue1
-
-``` swift
-case lightblue1
-```
-
-## hotpink
-
-``` swift
-case hotpink
-```
-
-## cyan4
-
-``` swift
-case cyan4
-```
-
-## aliceblue
-
-``` swift
-case aliceblue
-```
-
-## coral
-
-``` swift
-case coral
-```
-
-## mistyrose4
-
-``` swift
-case mistyrose4
-```
-
-## saddlebrown
-
-``` swift
-case saddlebrown
-```
-
-## grey71
-
-``` swift
-case grey71
-```
-
-## sienna2
-
-``` swift
-case sienna2
-```
-
-## snow1
-
-``` swift
-case snow1
-```
-
-## skyblue
-
-``` swift
-case skyblue
-```
-
-## gold2
-
-``` swift
-case gold2
-```
-
-## gray2
-
-``` swift
-case gray2
-```
-
-## royalblue1
-
-``` swift
-case royalblue1
-```
-
-## paleturquoise
-
-``` swift
-case paleturquoise
-```
-
-## gray98
-
-``` swift
-case gray98
-```
-
-## springgreen
-
-``` swift
-case springgreen
-```
-
-## plum2
-
-``` swift
-case plum2
-```
-
-## purple3
-
-``` swift
-case purple3
-```
-
-## sandybrown
-
-``` swift
-case sandybrown
-```
-
-## grey73
-
-``` swift
-case grey73
-```
-
-## honeydew4
-
-``` swift
-case honeydew4
-```
-
-## chocolate4
-
-``` swift
-case chocolate4
-```
-
-## paleturquoise4
-
-``` swift
-case paleturquoise4
-```
-
-## grey27
-
-``` swift
-case grey27
-```
-
-## ivory
-
-``` swift
-case ivory
-```
-
-## gray60
-
-``` swift
-case gray60
-```
-
-## olivedrab
-
-``` swift
-case olivedrab
-```
-
-## firebrick4
-
-``` swift
-case firebrick4
-```
-
-## burlywood4
-
-``` swift
-case burlywood4
-```
-
-## lightyellow
-
-``` swift
-case lightyellow
-```
-
-## lightsteelblue1
-
-``` swift
-case lightsteelblue1
-```
-
-## orange2
-
-``` swift
-case orange2
-```
-
-## darkgoldenrod
-
-``` swift
-case darkgoldenrod
-```
-
-## lightyellow2
-
-``` swift
-case lightyellow2
-```
-
-## gray7
-
-``` swift
-case gray7
-```
-
-## grey13
-
-``` swift
-case grey13
-```
-
-## maroon4
-
-``` swift
-case maroon4
-```
-
-## royalblue4
-
-``` swift
-case royalblue4
-```
-
-## pink3
-
-``` swift
-case pink3
-```
-
-## wheat3
-
-``` swift
-case wheat3
-```
-
-## peachpuff3
-
-``` swift
-case peachpuff3
-```
-
-## grey6
-
-``` swift
-case grey6
-```
-
-## lightslateblue
-
-``` swift
-case lightslateblue
-```
-
-## palegreen2
-
-``` swift
-case palegreen2
-```
-
-## peru
-
-``` swift
-case peru
-```
-
-## magenta
-
-``` swift
-case magenta
-```
-
-## gray9
-
-``` swift
-case gray9
-```
-
-## violetred1
-
-``` swift
-case violetred1
-```
-
-## red1
-
-``` swift
-case red1
-```
-
-## chocolate2
-
-``` swift
-case chocolate2
-```
-
-## lightsalmon1
-
-``` swift
-case lightsalmon1
-```
-
-## aquamarine1
-
-``` swift
-case aquamarine1
-```
-
-## seagreen1
-
-``` swift
-case seagreen1
-```
-
-## palegreen
-
-``` swift
-case palegreen
-```
-
-## gray77
-
-``` swift
-case gray77
-```
-
-## antiquewhite4
-
-``` swift
-case antiquewhite4
-```
-
-## grey64
-
-``` swift
-case grey64
-```
-
-## darkolivegreen1
-
-``` swift
-case darkolivegreen1
-```
-
-## gray71
-
-``` swift
-case gray71
-```
-
-## lightgoldenrod3
-
-``` swift
-case lightgoldenrod3
-```
-
-## blue1
-
-``` swift
-case blue1
-```
-
-## grey52
-
-``` swift
-case grey52
-```
-
-## gray93
-
-``` swift
-case gray93
-```
-
-## slateblue3
-
-``` swift
-case slateblue3
-```
-
-## black
-
-``` swift
-case black
-```
-
-## gray73
-
-``` swift
-case gray73
-```
-
-## grey15
-
-``` swift
-case grey15
-```
-
-## magenta3
-
-``` swift
-case magenta3
-```
-
-## cyan1
-
-``` swift
-case cyan1
-```
-
-## gray42
-
-``` swift
-case gray42
-```
-
-## grey96
-
-``` swift
-case grey96
-```
-
-## grey54
-
-``` swift
-case grey54
-```
-
-## lightskyblue3
-
-``` swift
-case lightskyblue3
-```
-
-## thistle2
-
-``` swift
-case thistle2
-```
-
-## lightyellow1
-
-``` swift
-case lightyellow1
-```
-
-## grey87
-
-``` swift
-case grey87
-```
-
-## tan2
-
-``` swift
-case tan2
-```
-
-## mediumorchid
-
-``` swift
-case mediumorchid
-```
-
-## tomato
-
-``` swift
-case tomato
-```
-
-## seagreen2
-
-``` swift
-case seagreen2
-```
-
-## grey1
-
-``` swift
-case grey1
-```
-
-## olivedrab3
-
-``` swift
-case olivedrab3
-```
-
-## midnightblue
-
-``` swift
-case midnightblue
-```
-
-## gray62
-
-``` swift
-case gray62
-```
-
-## darkolivegreen
-
-``` swift
-case darkolivegreen
-```
-
-## slateblue2
-
-``` swift
-case slateblue2
-```
-
-## darkolivegreen2
-
-``` swift
-case darkolivegreen2
-```
-
-## gray18
-
-``` swift
-case gray18
-```
-
-## goldenrod1
-
-``` swift
-case goldenrod1
-```
-
-## lightblue4
-
-``` swift
-case lightblue4
-```
-
-## springgreen3
-
-``` swift
-case springgreen3
-```
-
-## darkslategray2
-
-``` swift
-case darkslategray2
-```
-
-## mistyrose1
-
-``` swift
-case mistyrose1
-```
-
-## lightcyan2
-
-``` swift
-case lightcyan2
-```
-
-## gray39
-
-``` swift
-case gray39
-```
-
-## cyan3
-
-``` swift
-case cyan3
-```
-
-## grey17
-
-``` swift
-case grey17
-```
-
-## bisque
-
-``` swift
-case bisque
-```
-
-## grey66
-
-``` swift
-case grey66
-```
-
-## lemonchiffon1
-
-``` swift
-case lemonchiffon1
-```
-
-## orchid2
-
-``` swift
-case orchid2
-```
-
-## orchid4
-
-``` swift
-case orchid4
-```
-
-## rosybrown
-
-``` swift
-case rosybrown
-```
-
-## wheat1
-
-``` swift
-case wheat1
-```
-
-## gray95
-
-``` swift
-case gray95
-```
-
-## slategray2
-
-``` swift
-case slategray2
-```
-
-## grey20
-
-``` swift
-case grey20
-```
-
-## gray81
-
-``` swift
-case gray81
-```
-
-## gray20
-
-``` swift
-case gray20
-```
-
-## gray48
-
-``` swift
-case gray48
-```
-
-## orchid
-
-``` swift
-case orchid
-```
-
-## slateblue4
-
-``` swift
-case slateblue4
-```
-
-## indigo
-
-``` swift
-case indigo
-```
-
-## springgreen2
-
-``` swift
-case springgreen2
-```
-
-## plum4
-
-``` swift
-case plum4
-```
-
-## blueviolet
-
-``` swift
-case blueviolet
-```
-
-## azure3
-
-``` swift
-case azure3
-```
-
-## salmon
-
-``` swift
-case salmon
-```
-
-## grey59
-
-``` swift
-case grey59
-```
-
-## grey81
-
-``` swift
-case grey81
-```
-
-## grey90
-
-``` swift
-case grey90
-```
-
-## hotpink2
-
-``` swift
-case hotpink2
-```
-
-## gray0
-
-``` swift
-case gray0
-```
-
-## khaki3
-
-``` swift
-case khaki3
-```
-
-## yellow1
-
-``` swift
-case yellow1
-```
-
-## grey19
-
-``` swift
-case grey19
-```
-
-## grey83
-
-``` swift
-case grey83
-```
-
-## mediumseagreen
-
-``` swift
-case mediumseagreen
-```
-
-## grey49
-
-``` swift
-case grey49
-```
-
-## yellowgreen
-
-``` swift
-case yellowgreen
-```
-
-## red2
-
-``` swift
-case red2
-```
-
-## gold4
-
-``` swift
-case gold4
-```
-
-## goldenrod3
-
-``` swift
-case goldenrod3
-```
-
-## gray46
-
-``` swift
-case gray46
-```
-
-## dimgray
-
-``` swift
-case dimgray
-```
-
-## oldlace
-
-``` swift
-case oldlace
-```
-
-## tomato1
-
-``` swift
-case tomato1
-```
-
-## gray74
-
-``` swift
-case gray74
-```
-
-## palevioletred4
-
-``` swift
-case palevioletred4
-```
-
-## chartreuse4
-
-``` swift
-case chartreuse4
-```
-
-## antiquewhite1
-
-``` swift
-case antiquewhite1
-```
-
-## cadetblue4
-
-``` swift
-case cadetblue4
-```
-
-## paleturquoise2
-
-``` swift
-case paleturquoise2
-```
-
-## gray23
-
-``` swift
-case gray23
-```
-
-## lightskyblue1
-
-``` swift
-case lightskyblue1
-```
-
-## blue3
-
-``` swift
-case blue3
-```
-
-## grey72
-
-``` swift
-case grey72
-```
-
-## grey61
-
-``` swift
-case grey61
-```
-
-## lightblue
-
-``` swift
-case lightblue
-```
-
-## gray90
-
-``` swift
-case gray90
-```
-
-## darkgreen
-
-``` swift
-case darkgreen
-```
-
-## indianred
-
-``` swift
-case indianred
-```
-
-## darkviolet
-
-``` swift
-case darkviolet
-```
-
-## deeppink3
-
-``` swift
-case deeppink3
-```
-
-## darkseagreen2
-
-``` swift
-case darkseagreen2
-```
-
-## linen
-
-``` swift
-case linen
-```
-
-## mediumorchid4
-
-``` swift
-case mediumorchid4
-```
-
-## deeppink
-
-``` swift
-case deeppink
-```
-
-## green1
-
-``` swift
-case green1
-```
-
-## honeydew3
-
-``` swift
-case honeydew3
-```
-
-## grey99
-
-``` swift
-case grey99
-```
-
-## palegoldenrod
-
-``` swift
-case palegoldenrod
-```
-
-## gray82
-
-``` swift
-case gray82
-```
-
-## cadetblue1
-
-``` swift
-case cadetblue1
-```
-
-## burlywood3
-
-``` swift
-case burlywood3
-```
-
-## goldenrod4
-
-``` swift
-case goldenrod4
-```
-
-## orangered4
-
-``` swift
-case orangered4
-```
-
-## sienna4
-
-``` swift
-case sienna4
-```
-
-## blanchedalmond
-
-``` swift
-case blanchedalmond
-```
-
-## grey22
-
-``` swift
-case grey22
-```
-
-## turquoise
-
-``` swift
-case turquoise
-```
-
-## grey79
-
-``` swift
-case grey79
-```
-
-## gray11
-
-``` swift
-case gray11
-```
-
-## greenyellow
-
-``` swift
-case greenyellow
-```
-
-## grey3
-
-``` swift
-case grey3
-```
-
-## azure1
-
-``` swift
-case azure1
-```
-
-## grey68
-
-``` swift
-case grey68
-```
-
-## lightsteelblue2
-
-``` swift
-case lightsteelblue2
-```
-
-## grey44
-
-``` swift
-case grey44
-```
-
-## gray24
-
-``` swift
-case gray24
-```
-
-## peachpuff
-
-``` swift
-case peachpuff
-```
-
-## chocolate1
-
-``` swift
-case chocolate1
-```
-
-## brown2
-
-``` swift
-case brown2
-```
-
-## rosybrown2
-
-``` swift
-case rosybrown2
-```
-
-## grey36
-
-``` swift
-case grey36
-```
-
-## seashell3
-
-``` swift
-case seashell3
-```
-
-## grey14
-
-``` swift
-case grey14
-```
-
-## darkorchid1
-
-``` swift
-case darkorchid1
-```
-
-## darkorchid
-
-``` swift
-case darkorchid
-```
-
-## azure2
-
-``` swift
-case azure2
-```
-
-## gray84
-
-``` swift
-case gray84
-```
-
-## purple
-
-``` swift
-case purple
-```
-
-## grey10
-
-``` swift
-case grey10
-```
-
-## gray91
-
-``` swift
-case gray91
-```
-
-## tomato2
-
-``` swift
-case tomato2
-```
-
-## khaki2
-
-``` swift
-case khaki2
-```
-
-## orangered1
-
-``` swift
-case orangered1
-```
-
-## deepskyblue1
-
-``` swift
-case deepskyblue1
-```
-
-## skyblue2
-
-``` swift
-case skyblue2
-```
-
-## khaki4
-
-``` swift
-case khaki4
-```
-
-## azure4
-
-``` swift
-case azure4
-```
-
-## darksalmon
-
-``` swift
-case darksalmon
-```
-
-## beige
-
-``` swift
-case beige
-```
-
-## lightyellow3
-
-``` swift
-case lightyellow3
-```
-
-## grey23
-
-``` swift
-case grey23
-```
-
-## grey95
-
-``` swift
-case grey95
-```
-
-## darkseagreen1
-
-``` swift
-case darkseagreen1
-```
-
-## cornflowerblue
-
-``` swift
-case cornflowerblue
-```
-
-## aquamarine4
-
-``` swift
-case aquamarine4
-```
-
-## pink4
-
-``` swift
-case pink4
-```
-
-## gray14
-
-``` swift
-case gray14
-```
-
-## violetred
-
-``` swift
-case violetred
-```
-
-## grey34
-
-``` swift
-case grey34
-```
-
-## violet
-
-``` swift
-case violet
-```
-
-## darkorange2
-
-``` swift
-case darkorange2
-```
-
-## dimgrey
-
-``` swift
-case dimgrey
-```
-
-## darkslategray3
-
-``` swift
-case darkslategray3
-```
-
-## darkturquoise
-
-``` swift
-case darkturquoise
-```
-
-## lavenderblush
-
-``` swift
-case lavenderblush
-```
-
-## darkorange
-
-``` swift
-case darkorange
-```
-
-## mediumvioletred
-
-``` swift
-case mediumvioletred
-```
-
-## lightgray
-
-``` swift
-case lightgray
-```
-
-## red4
-
-``` swift
-case red4
-```
-
-## tan
-
-``` swift
-case tan
-```
-
-## chartreuse1
-
-``` swift
-case chartreuse1
-```
-
-## gray
-
-``` swift
-case gray
-```
-
-## darkslategray4
-
-``` swift
-case darkslategray4
-```
-
-## grey37
-
-``` swift
-case grey37
-```
-
-## turquoise2
-
-``` swift
-case turquoise2
-```
-
-## grey84
-
-``` swift
-case grey84
-```
-
-## forestgreen
-
-``` swift
-case forestgreen
-```
-
-## chartreuse3
-
-``` swift
-case chartreuse3
-```
-
-## gray56
-
-``` swift
-case gray56
-```
-
-## honeydew1
-
-``` swift
-case honeydew1
-```
-
-## mistyrose3
-
-``` swift
-case mistyrose3
-```
-
-## gray27
-
-``` swift
-case gray27
-```
-
-## none
-
-``` swift
-case none
-```
-
-## grey69
-
-``` swift
-case grey69
-```
-
-## gray54
-
-``` swift
-case gray54
-```
-
-## grey5
-
-``` swift
-case grey5
-```
-
-## lemonchiffon3
-
-``` swift
-case lemonchiffon3
 ```
 
 ## gray94
@@ -3452,160 +2852,88 @@ case lemonchiffon3
 case gray94
 ```
 
-## lightgoldenrod
+## mistyrose3
 
 ``` swift
-case lightgoldenrod
+case mistyrose3
 ```
 
-## gray79
+## lightskyblue
 
 ``` swift
-case gray79
+case lightskyblue
 ```
 
-## gray58
+## chartreuse3
 
 ``` swift
-case gray58
+case chartreuse3
 ```
 
-## lightslategray
+## grey11
 
 ``` swift
-case lightslategray
+case grey11
 ```
 
-## grey35
+## grey3
 
 ``` swift
-case grey35
+case grey3
 ```
 
-## orange4
+## grey87
 
 ``` swift
-case orange4
+case grey87
 ```
 
-## darkseagreen3
+## ivory2
 
 ``` swift
-case darkseagreen3
+case ivory2
 ```
 
-## aquamarine
+## lavenderblush
 
 ``` swift
-case aquamarine
+case lavenderblush
 ```
 
-## gray32
+## lightsalmon1
 
 ``` swift
-case gray32
+case lightsalmon1
 ```
 
-## gray36
+## lightseagreen
 
 ``` swift
-case gray36
+case lightseagreen
 ```
 
-## cornsilk1
+## palevioletred3
 
 ``` swift
-case cornsilk1
+case palevioletred3
 ```
 
-## gray99
+## skyblue3
 
 ``` swift
-case gray99
+case skyblue3
 ```
 
-## sienna
+## linen
 
 ``` swift
-case sienna
+case linen
 ```
 
-## thistle
+## yellow1
 
 ``` swift
-case thistle
-```
-
-## cornsilk3
-
-``` swift
-case cornsilk3
-```
-
-## slategray4
-
-``` swift
-case slategray4
-```
-
-## darkorchid3
-
-``` swift
-case darkorchid3
-```
-
-## pink2
-
-``` swift
-case pink2
-```
-
-## seashell1
-
-``` swift
-case seashell1
-```
-
-## mediumblue
-
-``` swift
-case mediumblue
-```
-
-## darkslategray
-
-``` swift
-case darkslategray
-```
-
-## palegreen1
-
-``` swift
-case palegreen1
-```
-
-## palegreen4
-
-``` swift
-case palegreen4
-```
-
-## gray25
-
-``` swift
-case gray25
-```
-
-## gray1
-
-``` swift
-case gray1
-```
-
-## khaki1
-
-``` swift
-case khaki1
+case yellow1
 ```
 
 ## lavenderblush4
@@ -3614,238 +2942,106 @@ case khaki1
 case lavenderblush4
 ```
 
-## royalblue3
+## grey69
 
 ``` swift
-case royalblue3
+case grey69
 ```
 
-## burlywood
+## tomato1
 
 ``` swift
-case burlywood
+case tomato1
 ```
 
-## gray76
+## chocolate2
 
 ``` swift
-case gray76
+case chocolate2
 ```
 
-## gray72
+## mediumorchid
 
 ``` swift
-case gray72
+case mediumorchid
 ```
 
-## lightsalmon3
+## skyblue
 
 ``` swift
-case lightsalmon3
+case skyblue
 ```
 
-## salmon1
+## lightcoral
 
 ``` swift
-case salmon1
+case lightcoral
 ```
 
-## gray19
+## tomato
 
 ``` swift
-case gray19
+case tomato
 ```
 
-## violetred4
+## grey76
 
 ``` swift
-case violetred4
+case grey76
 ```
 
-## orchid3
+## gray23
 
 ``` swift
-case orchid3
+case gray23
 ```
 
-## grey85
+## grey22
 
 ``` swift
-case grey85
+case grey22
 ```
 
-## wheat
+## violetred1
 
 ``` swift
-case wheat
+case violetred1
 ```
 
-## gray70
+## grey21
 
 ``` swift
-case gray70
+case grey21
 ```
 
-## deepskyblue4
+## black
 
 ``` swift
-case deepskyblue4
+case black
 ```
 
-## gray30
+## grey71
 
 ``` swift
-case gray30
+case grey71
 ```
 
-## powderblue
+## mediumorchid1
 
 ``` swift
-case powderblue
+case mediumorchid1
 ```
 
-## grey41
+## seagreen
 
 ``` swift
-case grey41
+case seagreen
 ```
 
-## yellow4
+## blue3
 
 ``` swift
-case yellow4
-```
-
-## honeydew
-
-``` swift
-case honeydew
-```
-
-## magenta2
-
-``` swift
-case magenta2
-```
-
-## hotpink3
-
-``` swift
-case hotpink3
-```
-
-## mistyrose2
-
-``` swift
-case mistyrose2
-```
-
-## ghostwhite
-
-``` swift
-case ghostwhite
-```
-
-## mediumspringgreen
-
-``` swift
-case mediumspringgreen
-```
-
-## salmon2
-
-``` swift
-case salmon2
-```
-
-## gold1
-
-``` swift
-case gold1
-```
-
-## firebrick
-
-``` swift
-case firebrick
-```
-
-## mediumpurple
-
-``` swift
-case mediumpurple
-```
-
-## navyblue
-
-``` swift
-case navyblue
-```
-
-## lightsalmon2
-
-``` swift
-case lightsalmon2
-```
-
-## olivedrab2
-
-``` swift
-case olivedrab2
-```
-
-## palevioletred
-
-``` swift
-case palevioletred
-```
-
-## yellow2
-
-``` swift
-case yellow2
-```
-
-## tomato4
-
-``` swift
-case tomato4
-```
-
-## peachpuff4
-
-``` swift
-case peachpuff4
-```
-
-## gray31
-
-``` swift
-case gray31
-```
-
-## burlywood1
-
-``` swift
-case burlywood1
-```
-
-## coral2
-
-``` swift
-case coral2
-```
-
-## grey8
-
-``` swift
-case grey8
-```
-
-## seashell
-
-``` swift
-case seashell
+case blue3
 ```
 
 ## darkorchid2
@@ -3854,22 +3050,184 @@ case seashell
 case darkorchid2
 ```
 
-## green2
+## royalblue1
 
 ``` swift
-case green2
+case royalblue1
 ```
 
-## gray8
+## grey27
 
 ``` swift
-case gray8
+case grey27
 ```
 
-## mediumturquoise
+## grey5
 
 ``` swift
-case mediumturquoise
+case grey5
+```
+
+## gray79
+
+``` swift
+case gray79
+```
+
+## snow1
+
+``` swift
+case snow1
+```
+
+## gray36
+
+``` swift
+case gray36
+```
+
+## grey15
+
+``` swift
+case grey15
+```
+
+## tan1
+
+``` swift
+case tan1
+```
+
+## gray80
+
+``` swift
+case gray80
+```
+
+## violet
+
+``` swift
+case violet
+```
+
+## orchid2
+
+``` swift
+case orchid2
+```
+
+## lightgoldenrod4
+
+``` swift
+case lightgoldenrod4
+```
+
+## pink4
+
+``` swift
+case pink4
+```
+
+## gray15
+
+``` swift
+case gray15
+```
+
+## invis
+
+``` swift
+case invis
+```
+
+## darkseagreen1
+
+``` swift
+case darkseagreen1
+```
+
+## lightyellow1
+
+``` swift
+case lightyellow1
+```
+
+## gray30
+
+``` swift
+case gray30
+```
+
+## grey78
+
+``` swift
+case grey78
+```
+
+## bisque
+
+``` swift
+case bisque
+```
+
+## lightsalmon
+
+``` swift
+case lightsalmon
+```
+
+## chocolate1
+
+``` swift
+case chocolate1
+```
+
+## purple4
+
+``` swift
+case purple4
+```
+
+## gray16
+
+``` swift
+case gray16
+```
+
+## bisque3
+
+``` swift
+case bisque3
+```
+
+## gray26
+
+``` swift
+case gray26
+```
+
+## gray48
+
+``` swift
+case gray48
+```
+
+## lightcyan1
+
+``` swift
+case lightcyan1
+```
+
+## cadetblue3
+
+``` swift
+case cadetblue3
+```
+
+## aquamarine2
+
+``` swift
+case aquamarine2
 ```
 
 ## grey38
@@ -3878,62 +3236,704 @@ case mediumturquoise
 case grey38
 ```
 
+## indianred2
+
+``` swift
+case indianred2
+```
+
+## lightyellow2
+
+``` swift
+case lightyellow2
+```
+
+## paleturquoise1
+
+``` swift
+case paleturquoise1
+```
+
+## royalblue4
+
+``` swift
+case royalblue4
+```
+
+## khaki4
+
+``` swift
+case khaki4
+```
+
+## skyblue4
+
+``` swift
+case skyblue4
+```
+
+## aquamarine3
+
+``` swift
+case aquamarine3
+```
+
+## gray96
+
+``` swift
+case gray96
+```
+
+## springgreen
+
+``` swift
+case springgreen
+```
+
+## firebrick2
+
+``` swift
+case firebrick2
+```
+
+## darkturquoise
+
+``` swift
+case darkturquoise
+```
+
+## chocolate4
+
+``` swift
+case chocolate4
+```
+
+## gray61
+
+``` swift
+case gray61
+```
+
+## grey89
+
+``` swift
+case grey89
+```
+
+## gray1
+
+``` swift
+case gray1
+```
+
+## honeydew3
+
+``` swift
+case honeydew3
+```
+
+## lightpink
+
+``` swift
+case lightpink
+```
+
+## slateblue3
+
+``` swift
+case slateblue3
+```
+
+## coral3
+
+``` swift
+case coral3
+```
+
+## grey59
+
+``` swift
+case grey59
+```
+
+## honeydew4
+
+``` swift
+case honeydew4
+```
+
+## maroon4
+
+``` swift
+case maroon4
+```
+
+## tomato4
+
+``` swift
+case tomato4
+```
+
+## lemonchiffon
+
+``` swift
+case lemonchiffon
+```
+
+## green3
+
+``` swift
+case green3
+```
+
+## purple1
+
+``` swift
+case purple1
+```
+
+## grey25
+
+``` swift
+case grey25
+```
+
+## grey28
+
+``` swift
+case grey28
+```
+
+## red
+
+``` swift
+case red
+```
+
+## wheat1
+
+``` swift
+case wheat1
+```
+
+## grey88
+
+``` swift
+case grey88
+```
+
+## magenta3
+
+``` swift
+case magenta3
+```
+
+## mediumturquoise
+
+``` swift
+case mediumturquoise
+```
+
+## firebrick3
+
+``` swift
+case firebrick3
+```
+
+## grey
+
+``` swift
+case grey
+```
+
+## indigo
+
+``` swift
+case indigo
+```
+
+## darkorchid
+
+``` swift
+case darkorchid
+```
+
+## khaki
+
+``` swift
+case khaki
+```
+
+## lightsalmon4
+
+``` swift
+case lightsalmon4
+```
+
+## snow2
+
+``` swift
+case snow2
+```
+
+## violetred2
+
+``` swift
+case violetred2
+```
+
+## darkolivegreen1
+
+``` swift
+case darkolivegreen1
+```
+
+## yellow2
+
+``` swift
+case yellow2
+```
+
+## palevioletred
+
+``` swift
+case palevioletred
+```
+
+## gray18
+
+``` swift
+case gray18
+```
+
+## darkgoldenrod4
+
+``` swift
+case darkgoldenrod4
+```
+
+## gray70
+
+``` swift
+case gray70
+```
+
+## grey50
+
+``` swift
+case grey50
+```
+
+## mediumvioletred
+
+``` swift
+case mediumvioletred
+```
+
+## grey12
+
+``` swift
+case grey12
+```
+
+## lavenderblush3
+
+``` swift
+case lavenderblush3
+```
+
+## tan
+
+``` swift
+case tan
+```
+
+## grey13
+
+``` swift
+case grey13
+```
+
+## lightskyblue1
+
+``` swift
+case lightskyblue1
+```
+
+## grey52
+
+``` swift
+case grey52
+```
+
+## paleturquoise
+
+``` swift
+case paleturquoise
+```
+
+## darkslategray
+
+``` swift
+case darkslategray
+```
+
+## gray49
+
+``` swift
+case gray49
+```
+
+## royalblue
+
+``` swift
+case royalblue
+```
+
+## gray78
+
+``` swift
+case gray78
+```
+
+## grey31
+
+``` swift
+case grey31
+```
+
+## darkorchid1
+
+``` swift
+case darkorchid1
+```
+
+## cyan
+
+``` swift
+case cyan
+```
+
+## mistyrose1
+
+``` swift
+case mistyrose1
+```
+
+## seashell
+
+``` swift
+case seashell
+```
+
+## turquoise4
+
+``` swift
+case turquoise4
+```
+
+## deeppink2
+
+``` swift
+case deeppink2
+```
+
+## mistyrose4
+
+``` swift
+case mistyrose4
+```
+
+## gray43
+
+``` swift
+case gray43
+```
+
+## gray57
+
+``` swift
+case gray57
+```
+
+## wheat
+
+``` swift
+case wheat
+```
+
+## thistle3
+
+``` swift
+case thistle3
+```
+
+## antiquewhite3
+
+``` swift
+case antiquewhite3
+```
+
+## orange
+
+``` swift
+case orange
+```
+
+## orange4
+
+``` swift
+case orange4
+```
+
+## lightgoldenrodyellow
+
+``` swift
+case lightgoldenrodyellow
+```
+
+## mediumpurple3
+
+``` swift
+case mediumpurple3
+```
+
+## gray71
+
+``` swift
+case gray71
+```
+
+## gold1
+
+``` swift
+case gold1
+```
+
+## cyan4
+
+``` swift
+case cyan4
+```
+
+## gray98
+
+``` swift
+case gray98
+```
+
+## lightslateblue
+
+``` swift
+case lightslateblue
+```
+
+## gray0
+
+``` swift
+case gray0
+```
+
+## gray14
+
+``` swift
+case gray14
+```
+
+## orchid3
+
+``` swift
+case orchid3
+```
+
+## darkseagreen2
+
+``` swift
+case darkseagreen2
+```
+
+## salmon4
+
+``` swift
+case salmon4
+```
+
+## lemonchiffon3
+
+``` swift
+case lemonchiffon3
+```
+
+## grey42
+
+``` swift
+case grey42
+```
+
+## steelblue2
+
+``` swift
+case steelblue2
+```
+
 ## mediumorchid3
 
 ``` swift
 case mediumorchid3
 ```
 
-## blue2
+## lightblue3
 
 ``` swift
-case blue2
+case lightblue3
 ```
 
-## mediumslateblue
+## crimson
 
 ``` swift
-case mediumslateblue
+case crimson
 ```
 
-## darkseagreen4
+## red3
 
 ``` swift
-case darkseagreen4
+case red3
 ```
 
-## floralwhite
+## gray6
 
 ``` swift
-case floralwhite
+case gray6
 ```
 
-## brown4
+## gray59
 
 ``` swift
-case brown4
+case gray59
 ```
 
-## yellow
+## grey1
 
 ``` swift
-case yellow
+case grey1
 ```
 
-## thistle1
+## gray37
 
 ``` swift
-case thistle1
+case gray37
 ```
 
-## gray5
+## gray62
 
 ``` swift
-case gray5
+case gray62
 ```
 
-## grey74
+## navajowhite
 
 ``` swift
-case grey74
+case navajowhite
+```
+
+## gray33
+
+``` swift
+case gray33
+```
+
+## chartreuse1
+
+``` swift
+case chartreuse1
+```
+
+## blue
+
+``` swift
+case blue
+```
+
+## coral
+
+``` swift
+case coral
+```
+
+## grey2
+
+``` swift
+case grey2
+```
+
+## gray53
+
+``` swift
+case gray53
+```
+
+## springgreen2
+
+``` swift
+case springgreen2
+```
+
+## gold
+
+``` swift
+case gold
+```
+
+## gray11
+
+``` swift
+case gray11
+```
+
+## gray35
+
+``` swift
+case gray35
+```
+
+## maroon3
+
+``` swift
+case maroon3
+```
+
+## gray51
+
+``` swift
+case gray51
+```
+
+## palegreen3
+
+``` swift
+case palegreen3
+```
+
+## deeppink4
+
+``` swift
+case deeppink4
+```
+
+## gold3
+
+``` swift
+case gold3
+```
+
+## deepskyblue3
+
+``` swift
+case deepskyblue3
+```
+
+## lightyellow4
+
+``` swift
+case lightyellow4
 ```

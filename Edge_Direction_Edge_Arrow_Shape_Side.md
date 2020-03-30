@@ -14,10 +14,10 @@ public enum Side
 
 ## Properties
 
-## shape
+## side
 
 ``` swift
-var shape: Shape?
+var side: Side?
 ```
 
 ## open
@@ -26,8 +26,8 @@ var shape: Shape?
 var open: Bool?
 ```
 
-## side
+## shape
 
 ``` swift
-var side: Side?
+var shape: Shape?
 ```

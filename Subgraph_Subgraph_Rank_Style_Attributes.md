@@ -10,24 +10,65 @@ public struct Attributes: Hashable
 
 ## Properties
 
-## ordering
-
-If the value of the attribute is "out", then the outedges of a node, that is, edges with the node as its tail node, must appear left-to-right in the same order in which they are defined in the input. If the value of the attribute is "in", then the inedges of a node must appear left-to-right in the same order in which they are defined in the input. If defined as a graph or subgraph attribute, the value is applied to all nodes in the graph or subgraph. Note that the graph attribute takes precedence over the node attribute.
+## href
 
 ``` swift
-var ordering: Ordering?
-```
-
-## url
-
-``` swift
-var url: URL?
+var href: String?
 ```
 
 ## dictionaryValue
 
 ``` swift
 var dictionaryValue: [String: Any]
+```
+
+## fontName
+
+``` swift
+var fontName: String?
+```
+
+> The name of the used font. (System dependend)
+> The font size for object labels.
+
+## fontSize
+
+``` swift
+var fontSize: Double?
+```
+
+## style
+
+``` swift
+var style: Style?
+```
+
+> Defines the graphic style on an object.
+
+## sortValue
+
+If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+
+``` swift
+var sortValue: Int?
+```
+
+> GCN    int    0    0
+
+## size
+
+The node size set by height and width is kept fixed and not expanded to contain the text label.
+
+``` swift
+var size: Size?
+```
+
+## noJustify
+
+By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
+
+``` swift
+var noJustify: Bool?
 ```
 
 ## shape
@@ -46,56 +87,13 @@ var rank: Rank?
 
 > dot only
 
-## sortValue
+## area
 
-If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
-
-``` swift
-var sortValue: Int?
-```
-
-> GCN    int    0    0
-
-## fillColor
+Indicates the preferred area for a node or empty cluster when laid out by patchwork.
+1.0    \>0    patchwork only
 
 ``` swift
-var fillColor: Color?
-```
-
-> Important: Setting fillColor sets `style` to .filled; setting `nil` fillColor sets `style` to `nil`
-
-## noJustify
-
-By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
-
-``` swift
-var noJustify: Bool?
-```
-
-## fontSize
-
-``` swift
-var fontSize: Double?
-```
-
-## borderColor
-
-``` swift
-var borderColor: Color?
-```
-
-> Basic drawing color for graphics.
-> penColor
-> Color used to draw the bounding box around a cluster. If pencolor is not defined, color is used. If this is not defined, bgcolor is used. If this is not defined, the default is used.
-> Note that a cluster inherits the root graph's attributes if defined. Thus, if the root graph has defined a pencolor, this will override a color or bgcolor attribute set for the cluster.
-
-## borderWidth
-
-penwidth
-Specifies the width of the pen, in points, used to draw lines and curves, including the boundaries of edges and clusters. The value is inherited by subclusters. It has no effect on text.
-
-``` swift
-var borderWidth: Double?
+var area: Double?
 ```
 
 ## \`class\`
@@ -115,19 +113,33 @@ var backgroundColor: Color?
 > The shape of a node.
 > When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
 
-## size
-
-The node size set by height and width is kept fixed and not expanded to contain the text label.
+## fillColor
 
 ``` swift
-var size: Size?
+var fillColor: Color?
 ```
 
-## href
+> Important: Setting fillColor sets `style` to .filled; setting `nil` fillColor sets `style` to `nil`
+
+## borderWidth
+
+penwidth
+Specifies the width of the pen, in points, used to draw lines and curves, including the boundaries of edges and clusters. The value is inherited by subclusters. It has no effect on text.
 
 ``` swift
-var href: String?
+var borderWidth: Double?
 ```
+
+## borderColor
+
+``` swift
+var borderColor: Color?
+```
+
+> Basic drawing color for graphics.
+> penColor
+> Color used to draw the bounding box around a cluster. If pencolor is not defined, color is used. If this is not defined, bgcolor is used. If this is not defined, the default is used.
+> Note that a cluster inherits the root graph's attributes if defined. Thus, if the root graph has defined a pencolor, this will override a color or bgcolor attribute set for the cluster.
 
 ## textColor
 
@@ -137,28 +149,16 @@ var textColor: Color?
 
 > The font color for object labels.
 
-## area
-
-Indicates the preferred area for a node or empty cluster when laid out by patchwork.
-1.0    \>0    patchwork only
+## url
 
 ``` swift
-var area: Double?
+var url: URL?
 ```
 
-## style
+## ordering
+
+If the value of the attribute is "out", then the outedges of a node, that is, edges with the node as its tail node, must appear left-to-right in the same order in which they are defined in the input. If the value of the attribute is "in", then the inedges of a node must appear left-to-right in the same order in which they are defined in the input. If defined as a graph or subgraph attribute, the value is applied to all nodes in the graph or subgraph. Note that the graph attribute takes precedence over the node attribute.
 
 ``` swift
-var style: Style?
+var ordering: Ordering?
 ```
-
-> Defines the graphic style on an object.
-
-## fontName
-
-``` swift
-var fontName: String?
-```
-
-> The name of the used font. (System dependend)
-> The font size for object labels.

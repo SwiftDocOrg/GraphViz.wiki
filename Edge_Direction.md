@@ -17,16 +17,22 @@ public enum Direction
 ## init(from:to:direction:)
 
 ``` swift
-public init(from: Node, to: Node, direction: Direction? = nil)
+public init(from: Node.ID, to: Node.ID, direction: Direction? = nil)
 ```
 
 ## init(from:to:direction:)
 
 ``` swift
-public init(from: Node.ID, to: Node.ID, direction: Direction? = nil)
+public init(from: Node, to: Node, direction: Direction? = nil)
 ```
 
 ## Properties
+
+## attributes
+
+``` swift
+var attributes: Attributes = .init()
+```
 
 ## direction
 
@@ -35,9 +41,3 @@ var direction: Direction?
 ```
 
 > Sets the edge type for drawing arrowheads (not for ranking purposes).
-
-## attributes
-
-``` swift
-var attributes: Attributes = .init()
-```

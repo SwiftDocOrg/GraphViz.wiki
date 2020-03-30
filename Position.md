@@ -10,6 +10,15 @@ public enum Position
 
 ## Enumeration Cases
 
+## point
+
+"%f,%f('\!')?" representing the point (x,y). The optional '\!' indicates the node position should not change (input-only).
+If dim is 3, point may also have the format "%f,%f,%f('\!')?" to represent the point (x,y,z).
+
+``` swift
+case point(point: Point)
+```
+
 ## spline
 
 spline ( ';' spline )\*
@@ -21,13 +30,4 @@ If a spline has points p1 p2 p3 ... pn, (n = 1 (mod 3)), the points correspond t
 
 ``` swift
 case spline(points: [Point])
-```
-
-## point
-
-"%f,%f('\!')?" representing the point (x,y). The optional '\!' indicates the node position should not change (input-only).
-If dim is 3, point may also have the format "%f,%f,%f('\!')?" to represent the point (x,y,z).
-
-``` swift
-case point(point: Point)
 ```
