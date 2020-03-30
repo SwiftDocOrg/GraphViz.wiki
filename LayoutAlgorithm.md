@@ -10,12 +10,37 @@ public enum LayoutAlgorithm
 
 ## Enumeration Cases
 
+## dot
+
+dot draws directed graphs. It works well on DAGs and other graphs that can be drawn as hierarchies.
+
+``` swift
+case dot
+```
+
+## neato
+
+neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, Information Processing Letters 31:1, April 1989).
+
+``` swift
+case neato
+```
+
 ## twopi
 
 twopi draws graphs using a radial layout (see G. Wills, Symposium on Graph Drawing GD'97, September, 1997). Basically, one node is chosen as the center and put at the origin. The remaining nodes are placed on a sequence of concentric circles centered about the origin, each a fixed radial distance from the previous circle. All nodes distance 1 from the center are placed on the first circle; all nodes distance 1 from a node on the first circle are placed on the second circle; and so forth.
 
 ``` swift
 case twopi
+```
+
+## circo
+
+circo draws graphs using a circular layout (see Six and Tollis, GD '99 and ALENEX '99, and Kaufmann and Wiese, GD '02.) The tool identifies biconnected components and draws the nodes of the component on a circle. The block‐cutpoint tree is then laid out using a recursive radial algorithm. Edge crossings within a circle are minimized by placing as many edges on the circle's perimeter as possible. In particular, if the component is outerplanar, the component will have a planar layout.
+If a node belongs to multiple non‐trivial biconnected components, the layout puts the node in one of them. By default, this is the first non‐trivial component found in the search from the root component.
+
+``` swift
+case circo
 ```
 
 ## patchwork
@@ -32,31 +57,6 @@ sfdp also draws undirected graphs using the \`\`spring'' model described above, 
 
 ``` swift
 case sfdp
-```
-
-## circo
-
-circo draws graphs using a circular layout (see Six and Tollis, GD '99 and ALENEX '99, and Kaufmann and Wiese, GD '02.) The tool identifies biconnected components and draws the nodes of the component on a circle. The block‐cutpoint tree is then laid out using a recursive radial algorithm. Edge crossings within a circle are minimized by placing as many edges on the circle's perimeter as possible. In particular, if the component is outerplanar, the component will have a planar layout.
-If a node belongs to multiple non‐trivial biconnected components, the layout puts the node in one of them. By default, this is the first non‐trivial component found in the search from the root component.
-
-``` swift
-case circo
-```
-
-## neato
-
-neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, Information Processing Letters 31:1, April 1989).
-
-``` swift
-case neato
-```
-
-## dot
-
-dot draws directed graphs. It works well on DAGs and other graphs that can be drawn as hierarchies.
-
-``` swift
-case dot
 ```
 
 ## fdp

@@ -17,13 +17,13 @@ public enum Direction
 ## init(from:to:direction:)
 
 ``` swift
-public init(from: Node, to: Node, direction: Direction? = nil)
+public init(from: Node.ID, to: Node.ID, direction: Direction? = nil)
 ```
 
 ## init(from:to:direction:)
 
 ``` swift
-public init(from: Node.ID, to: Node.ID, direction: Direction? = nil)
+public init(from: Node, to: Node, direction: Direction? = nil)
 ```
 
 ## Properties

@@ -12,20 +12,12 @@ public enum AspectRatio
 
 ## Enumeration Cases
 
-## expand
+## numeric
 
-If ratio = "expand", the size attribute is set, and both the width and the height of the graph are less than the value in size, node positions are scaled uniformly until at least one dimension fits size exactly. Note that this is distinct from using size as the desired size, as here the drawing is expanded before edges are generated and all node and text sizes remain unchanged.
-
-``` swift
-case expand
-```
-
-## auto
-
-If ratio = "auto", the page attribute is set and the graph cannot be drawn on a single page, then size is set to an \`\`ideal'' value. In particular, the size in a given dimension will be the smallest integral multiple of the page size in that dimension which is at least half the current size. The two dimensions are then scaled independently to the new size. This feature only works in dot.
+If ratio is numeric, it is taken as the desired aspect ratio. Then, if the actual aspect ratio is less than the desired ratio, the drawing height is scaled up to achieve the desired ratio; if the actual ratio is greater than that desired ratio, the drawing width is scaled up.
 
 ``` swift
-case auto
+case numeric(: Double)
 ```
 
 ## compress
@@ -44,15 +36,29 @@ If ratio = "fill" and the size attribute is set, node positions are scaled, sepa
 case fill
 ```
 
-## numeric
+## expand
 
-If ratio is numeric, it is taken as the desired aspect ratio. Then, if the actual aspect ratio is less than the desired ratio, the drawing height is scaled up to achieve the desired ratio; if the actual ratio is greater than that desired ratio, the drawing width is scaled up.
+If ratio = "expand", the size attribute is set, and both the width and the height of the graph are less than the value in size, node positions are scaled uniformly until at least one dimension fits size exactly. Note that this is distinct from using size as the desired size, as here the drawing is expanded before edges are generated and all node and text sizes remain unchanged.
 
 ``` swift
-case numeric(: Double)
+case expand
+```
+
+## auto
+
+If ratio = "auto", the page attribute is set and the graph cannot be drawn on a single page, then size is set to an \`\`ideal'' value. In particular, the size in a given dimension will be the smallest integral multiple of the page size in that dimension which is at least half the current size. The two dimensions are then scaled independently to the new size. This feature only works in dot.
+
+``` swift
+case auto
 ```
 
 ## Initializers
+
+## init(integerLiteral:)
+
+``` swift
+public init(integerLiteral value: IntegerLiteralType)
+```
 
 ## init(floatLiteral:)
 

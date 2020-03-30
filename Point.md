@@ -24,12 +24,6 @@ public init(x: Double, y: Double, z: Double? = nil)
 var z: Double?
 ```
 
-## x
-
-``` swift
-var x: Double
-```
-
 ## fixed
 
 ``` swift
@@ -40,4 +34,10 @@ var fixed: Bool = false
 
 ``` swift
 var y: Double
+```
+
+## x
+
+``` swift
+var x: Double
 ```
