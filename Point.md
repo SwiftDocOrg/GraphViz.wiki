@@ -18,16 +18,16 @@ public init(x: Double, y: Double, z: Double? = nil)
 
 ## Properties
 
+## z
+
+``` swift
+var z: Double?
+```
+
 ## x
 
 ``` swift
 var x: Double
-```
-
-## fixed
-
-``` swift
-var fixed: Bool = false
 ```
 
 ## y
@@ -36,8 +36,8 @@ var fixed: Bool = false
 var y: Double
 ```
 
-## z
+## fixed
 
 ``` swift
-var z: Double?
+var fixed: Bool = false
 ```

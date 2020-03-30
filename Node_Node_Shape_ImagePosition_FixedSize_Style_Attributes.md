@@ -18,13 +18,69 @@ public init(stringLiteral value: String)
 
 ## Properties
 
-## shape
+## width
+
+Width of node, in inches. This is taken as the initial, minimum width of the node. If fixedsize is true, this will be the final width of the node. Otherwise, if the node label requires more width to fit, the node's width will be increased to contain the label. Note also that, if the output format is dot, the value given to width will be the final value.
 
 ``` swift
-var shape: Shape?
+var width: Double?
 ```
 
-> The shape of a node.
+If the node shape is regular, the width and height are made identical. In this case, if either the width or the height is set explicitly, that value is used. In this case, if both the width or the height are set explicitly, the maximum of the two values is used. If neither is set explicitly, the minimum of the two default values is used.
+
+## \`class\`
+
+Unofficial, but supported by certain output formats, like svg.
+
+``` swift
+var `class`: String?
+```
+
+## backgroundColor
+
+``` swift
+var backgroundColor: Color?
+```
+
+> When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
+
+## exteriorLabelPosition
+
+Position of an exterior label, in points. The position indicates the center of the label.
+
+``` swift
+var exteriorLabelPosition: Point?
+```
+
+## imageURL
+
+Gives the name of a file containing an image to be displayed inside a node. The image file must be in one of the recognized formats, typically JPEG, PNG, GIF, BMP, SVG or Postscript, and be able to be converted into the desired output format.
+The file must contain the image size information. This is usually trivially true for the bitmap formats. For PostScript, the file must contain a line starting with %%BoundingBox: followed by four integers specifying the lower left x and y coordinates and the upper right x and y coordinates of the bounding box for the image, the coordinates being in points. An SVG image file must contain width and height attributes, typically as part of the svg element. The values for these should have the form of a floating point number, followed by optional units, e.g., width="76pt". Recognized units are in, px, pc, pt, cm and mm for inches, pixels, picas, points, centimeters and millimeters, respectively. The default unit is points.
+
+``` swift
+var imageURL: URL?
+```
+
+Unlike with the shapefile attribute, the image is treated as node content rather than the entire node. In particular, an image can be contained in a node of any shape, not just a rectangle.
+
+## position
+
+Position of node, or spline control points. For nodes, the position indicates the center of the node. On output, the coordinates are in points.
+In neato and fdp, pos can be used to set the initial position of a node. By default, the coordinates are assumed to be in inches. However, the -s command line flag can be used to specify different units. As the output coordinates are in points, feeding the output of a graph laid out by a Graphviz program into neato or fdp will almost always require the -s flag.
+
+``` swift
+var position: Position?
+```
+
+When the -n command line flag is used with neato, it is assumed the positions have been set by one of the layout programs, and are therefore in points. Thus, neato -n can accept input correctly without requiring a -s flag and, in fact, ignores any such flag.
+
+## textColor
+
+``` swift
+var textColor: Color?
+```
+
+> The font color for object labels.
 
 ## height
 
@@ -35,6 +91,12 @@ var height: Double?
 ```
 
 If the node shape is regular, the width and height are made identical. In this case, if either the width or the height is set explicitly, that value is used. In this case, if both the width or the height are set explicitly, the maximum of the two values is used. If neither is set explicitly, the minimum of the two default values is used.
+
+## dictionaryValue
+
+``` swift
+var dictionaryValue: [String: Any]
+```
 
 ## pin
 
@@ -57,13 +119,63 @@ By default, the justification of multi-line labels is done within the largest co
 var noJustify: Bool?
 ```
 
-## fillColor
+## area
+
+Indicates the preferred area for a node or empty cluster when laid out by patchwork.
+1.0    \>0    patchwork only
 
 ``` swift
-var fillColor: Color?
+var area: Double?
 ```
 
-> Important: Setting fillColor sets `style` to .filled; setting `nil` fillColor sets `style` to `nil`
+## label
+
+``` swift
+var label: String?
+```
+
+## style
+
+``` swift
+var style: Style?
+```
+
+> Defines the graphic style on an object.
+
+## fontName
+
+``` swift
+var fontName: String?
+```
+
+> The name of the used font. (System dependend)
+> The font size for object labels.
+
+## exteriorLabel
+
+External label for a node or edge. For nodes, the label will be placed outside of the node but near it. For edges, the label will be placed near the center of the edge. This can be useful in dot to avoid the occasional problem when the use of edge labels distorts the layout. For other layouts, the xlabel attribute can be viewed as a synonym for the label attribute.
+These labels are added after all nodes and edges have been placed. The labels will be placed so that they do not overlap any node or label. This means it may not be possible to place all of them. To force placing all of them, use the forcelabels attribute.
+
+``` swift
+var exteriorLabel: String?
+```
+
+## samplePoints
+
+If the input graph defines the vertices attribute, and output is dot or xdot, this gives the number of points used for a node whose shape is a circle or ellipse. It plays the same role in neato, when adjusting the layout to avoid overlapping nodes, and in image maps.
+
+``` swift
+var samplePoints: Int?
+```
+
+> samplepoints    N    int    8(output)
+> 20(overlap and image maps)
+
+## href
+
+``` swift
+var href: String?
+```
 
 ## fixedSize
 
@@ -78,97 +190,6 @@ If false, the size of a node is determined by smallest width and height needed t
 If true, the node size is specified by the values of the width and height attributes only and is not expanded to contain the text label. There will be a warning if the label (with margin) cannot fit within these limits.
 
 If the fixedsize attribute is set to shape, the width and height attributes also determine the size of the node shape, but the label can be much larger. Both the label and shape sizes are used when avoiding node overlap, but all edges to the node ignore the label and only contact the node shape. No warning is given if the label is too larg
-
-## dictionaryValue
-
-``` swift
-var dictionaryValue: [String: Any]
-```
-
-## url
-
-``` swift
-var url: URL?
-```
-
-## sortValue
-
-If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
-
-``` swift
-var sortValue: Int?
-```
-
-> GCN    int    0    0
-
-## href
-
-``` swift
-var href: String?
-```
-
-## style
-
-``` swift
-var style: Style?
-```
-
-> Defines the graphic style on an object.
-
-## position
-
-Position of node, or spline control points. For nodes, the position indicates the center of the node. On output, the coordinates are in points.
-In neato and fdp, pos can be used to set the initial position of a node. By default, the coordinates are assumed to be in inches. However, the -s command line flag can be used to specify different units. As the output coordinates are in points, feeding the output of a graph laid out by a Graphviz program into neato or fdp will almost always require the -s flag.
-
-``` swift
-var position: Position?
-```
-
-When the -n command line flag is used with neato, it is assumed the positions have been set by one of the layout programs, and are therefore in points. Thus, neato -n can accept input correctly without requiring a -s flag and, in fact, ignores any such flag.
-
-## width
-
-Width of node, in inches. This is taken as the initial, minimum width of the node. If fixedsize is true, this will be the final width of the node. Otherwise, if the node label requires more width to fit, the node's width will be increased to contain the label. Note also that, if the output format is dot, the value given to width will be the final value.
-
-``` swift
-var width: Double?
-```
-
-If the node shape is regular, the width and height are made identical. In this case, if either the width or the height is set explicitly, that value is used. In this case, if both the width or the height are set explicitly, the maximum of the two values is used. If neither is set explicitly, the minimum of the two default values is used.
-
-## imageURL
-
-Gives the name of a file containing an image to be displayed inside a node. The image file must be in one of the recognized formats, typically JPEG, PNG, GIF, BMP, SVG or Postscript, and be able to be converted into the desired output format.
-The file must contain the image size information. This is usually trivially true for the bitmap formats. For PostScript, the file must contain a line starting with %%BoundingBox: followed by four integers specifying the lower left x and y coordinates and the upper right x and y coordinates of the bounding box for the image, the coordinates being in points. An SVG image file must contain width and height attributes, typically as part of the svg element. The values for these should have the form of a floating point number, followed by optional units, e.g., width="76pt". Recognized units are in, px, pc, pt, cm and mm for inches, pixels, picas, points, centimeters and millimeters, respectively. The default unit is points.
-
-``` swift
-var imageURL: URL?
-```
-
-Unlike with the shapefile attribute, the image is treated as node content rather than the entire node. In particular, an image can be contained in a node of any shape, not just a rectangle.
-
-## exteriorLabelPosition
-
-Position of an exterior label, in points. The position indicates the center of the label.
-
-``` swift
-var exteriorLabelPosition: Point?
-```
-
-## root
-
-This specifies nodes to be used as the center of the layout and the root of the generated spanning tree. As a graph attribute, this gives the name of the node. As a node attribute, it specifies that the node should be used as a central node. In twopi, this will actually be the central node. In circo, the block containing the node will be central in the drawing of its connected component. If not defined, twopi will pick a most central node, and circo will pick a random node.
-If the root attribute is defined as the empty string, twopi will reset it to name of the node picked as the root node.
-
-``` swift
-var root: Bool?
-```
-
-For twopi, it is possible to have multiple roots, presumably one for each component. If more than one node in a component is marked as the root, twopi will pick one.
-
-> root    GN    string
-> bool    <none>(graphs)
-> false(nodes)        circo, twopi only
 
 ## guideBoxLocation
 
@@ -185,127 +206,6 @@ var guideBoxLocation: Location?
 > ENG    int    0    0    dot only
 > ```
 
-## group
-
-If the end points of an edge belong to the same group, i.e., have the same group attribute, parameters are set to avoid crossings and keep the edges straight.
-
-``` swift
-var group: String?
-```
-
-> 
-> 
-> ``` 
-> N    string    ""        dot only
-> ```
-
-## exteriorLabel
-
-External label for a node or edge. For nodes, the label will be placed outside of the node but near it. For edges, the label will be placed near the center of the edge. This can be useful in dot to avoid the occasional problem when the use of edge labels distorts the layout. For other layouts, the xlabel attribute can be viewed as a synonym for the label attribute.
-These labels are added after all nodes and edges have been placed. The labels will be placed so that they do not overlap any node or label. This means it may not be possible to place all of them. To force placing all of them, use the forcelabels attribute.
-
-``` swift
-var exteriorLabel: String?
-```
-
-## strokeColor
-
-``` swift
-var strokeColor: Color?
-```
-
-> Basic drawing color for graphics.
-
-## label
-
-``` swift
-var label: String?
-```
-
-## samplePoints
-
-If the input graph defines the vertices attribute, and output is dot or xdot, this gives the number of points used for a node whose shape is a circle or ellipse. It plays the same role in neato, when adjusting the layout to avoid overlapping nodes, and in image maps.
-
-``` swift
-var samplePoints: Int?
-```
-
-> samplepoints    N    int    8(output)
-> 20(overlap and image maps)
-
-## area
-
-Indicates the preferred area for a node or empty cluster when laid out by patchwork.
-1.0    \>0    patchwork only
-
-``` swift
-var area: Double?
-```
-
-## fontSize
-
-``` swift
-var fontSize: Double?
-```
-
-## textColor
-
-``` swift
-var textColor: Color?
-```
-
-> The font color for object labels.
-
-## ordering
-
-If the value of the attribute is "out", then the outedges of a node, that is, edges with the node as its tail node, must appear left-to-right in the same order in which they are defined in the input. If the value of the attribute is "in", then the inedges of a node must appear left-to-right in the same order in which they are defined in the input. If defined as a graph or subgraph attribute, the value is applied to all nodes in the graph or subgraph. Note that the graph attribute takes precedence over the node attribute.
-
-``` swift
-var ordering: Ordering?
-```
-
-## comment
-
-Comments are inserted into output. Device-dependent
-
-``` swift
-var comment: String?
-```
-
-## backgroundColor
-
-``` swift
-var backgroundColor: Color?
-```
-
-> When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
-
-## \`class\`
-
-Unofficial, but supported by certain output formats, like svg.
-
-``` swift
-var `class`: String?
-```
-
-## fontName
-
-``` swift
-var fontName: String?
-```
-
-> The name of the used font. (System dependend)
-> The font size for object labels.
-
-## strokeWidth
-
-penwidth
-Specifies the width of the pen, in points, used to draw lines and curves, including the boundaries of edges and clusters. The value is inherited by subclusters. It has no effect on text.
-
-``` swift
-var strokeWidth: Double?
-```
-
 ## imagePosition
 
 Attribute controlling how an image is positioned within its containing node. This only has an effect when the image is smaller than the containing node. The default is to be centered both horizontally and vertically. Valid values:
@@ -321,4 +221,104 @@ br    Bottom Right
 
 ``` swift
 var imagePosition: ImagePosition?
+```
+
+## sortValue
+
+If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+
+``` swift
+var sortValue: Int?
+```
+
+> GCN    int    0    0
+
+## ordering
+
+If the value of the attribute is "out", then the outedges of a node, that is, edges with the node as its tail node, must appear left-to-right in the same order in which they are defined in the input. If the value of the attribute is "in", then the inedges of a node must appear left-to-right in the same order in which they are defined in the input. If defined as a graph or subgraph attribute, the value is applied to all nodes in the graph or subgraph. Note that the graph attribute takes precedence over the node attribute.
+
+``` swift
+var ordering: Ordering?
+```
+
+## strokeColor
+
+``` swift
+var strokeColor: Color?
+```
+
+> Basic drawing color for graphics.
+
+## strokeWidth
+
+penwidth
+Specifies the width of the pen, in points, used to draw lines and curves, including the boundaries of edges and clusters. The value is inherited by subclusters. It has no effect on text.
+
+``` swift
+var strokeWidth: Double?
+```
+
+## url
+
+``` swift
+var url: URL?
+```
+
+## comment
+
+Comments are inserted into output. Device-dependent
+
+``` swift
+var comment: String?
+```
+
+## fillColor
+
+``` swift
+var fillColor: Color?
+```
+
+> Important: Setting fillColor sets `style` to .filled; setting `nil` fillColor sets `style` to `nil`
+
+## root
+
+This specifies nodes to be used as the center of the layout and the root of the generated spanning tree. As a graph attribute, this gives the name of the node. As a node attribute, it specifies that the node should be used as a central node. In twopi, this will actually be the central node. In circo, the block containing the node will be central in the drawing of its connected component. If not defined, twopi will pick a most central node, and circo will pick a random node.
+If the root attribute is defined as the empty string, twopi will reset it to name of the node picked as the root node.
+
+``` swift
+var root: Bool?
+```
+
+For twopi, it is possible to have multiple roots, presumably one for each component. If more than one node in a component is marked as the root, twopi will pick one.
+
+> root    GN    string
+> bool    <none>(graphs)
+> false(nodes)        circo, twopi only
+
+## group
+
+If the end points of an edge belong to the same group, i.e., have the same group attribute, parameters are set to avoid crossings and keep the edges straight.
+
+``` swift
+var group: String?
+```
+
+> 
+> 
+> ``` 
+> N    string    ""        dot only
+> ```
+
+## shape
+
+``` swift
+var shape: Shape?
+```
+
+> The shape of a node.
+
+## fontSize
+
+``` swift
+var fontSize: Double?
 ```

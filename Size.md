@@ -18,14 +18,14 @@ public init(width: Double, height: Double)
 
 ## Properties
 
-## height
-
-``` swift
-var height: Double
-```
-
 ## width
 
 ``` swift
 var width: Double
+```
+
+## height
+
+``` swift
+var height: Double
 ```

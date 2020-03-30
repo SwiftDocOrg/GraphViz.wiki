@@ -10,20 +10,12 @@ public enum LayoutAlgorithm
 
 ## Enumeration Cases
 
-## neato
+## twopi
 
-neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, Information Processing Letters 31:1, April 1989).
-
-``` swift
-case neato
-```
-
-## fdp
-
-fdp draws undirected graphs using a \`\`spring'' model. It relies on a force‐directed approach in the spirit of Fruchterman and Reingold (cf. Software‐Practice & Experience 21(11), 1991, pp. 1129‐1164).
+twopi draws graphs using a radial layout (see G. Wills, Symposium on Graph Drawing GD'97, September, 1997). Basically, one node is chosen as the center and put at the origin. The remaining nodes are placed on a sequence of concentric circles centered about the origin, each a fixed radial distance from the previous circle. All nodes distance 1 from the center are placed on the first circle; all nodes distance 1 from a node on the first circle are placed on the second circle; and so forth.
 
 ``` swift
-case fdp
+case twopi
 ```
 
 ## circo
@@ -43,6 +35,14 @@ dot draws directed graphs. It works well on DAGs and other graphs that can be dr
 case dot
 ```
 
+## neato
+
+neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, Information Processing Letters 31:1, April 1989).
+
+``` swift
+case neato
+```
+
 ## patchwork
 
 patchwork draws the graph as a squarified treemap (see M. Bruls et al., "Squarified treemaps", Proc. Joint Eurographics and IEEE TCVG Symp. on Visualization, 2000, pp. 33-42). The clusters of the graph are used to specify the tree.
@@ -51,18 +51,18 @@ patchwork draws the graph as a squarified treemap (see M. Bruls et al., "Squarif
 case patchwork
 ```
 
+## fdp
+
+fdp draws undirected graphs using a \`\`spring'' model. It relies on a force‐directed approach in the spirit of Fruchterman and Reingold (cf. Software‐Practice & Experience 21(11), 1991, pp. 1129‐1164).
+
+``` swift
+case fdp
+```
+
 ## sfdp
 
 sfdp also draws undirected graphs using the \`\`spring'' model described above, but it uses a multi-scale approach to produce layouts of large graphs in a reasonably short time.
 
 ``` swift
 case sfdp
-```
-
-## twopi
-
-twopi draws graphs using a radial layout (see G. Wills, Symposium on Graph Drawing GD'97, September, 1997). Basically, one node is chosen as the center and put at the origin. The remaining nodes are placed on a sequence of concentric circles centered about the origin, each a fixed radial distance from the previous circle. All nodes distance 1 from the center are placed on the first circle; all nodes distance 1 from a node on the first circle are placed on the second circle; and so forth.
-
-``` swift
-case twopi
 ```

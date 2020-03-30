@@ -10,148 +10,12 @@ public enum Format
 
 ## Enumeration Cases
 
-## jp2
+## sgi
 
-JPEG 2000
-
-``` swift
-case jp2
-```
-
-## tk
-
-TK graphics
+SGI
 
 ``` swift
-case tk
-```
-
-## fig
-
-FIG
-
-``` swift
-case fig
-```
-
-## pct
-
-PICT
-
-``` swift
-case pct
-```
-
-## jpg
-
-JPEG
-
-``` swift
-case jpg
-```
-
-## pdf
-
-Portable Document Format (PDF)
-
-``` swift
-case pdf
-```
-
-## ps2
-
-PostScript for PDF
-
-``` swift
-case ps2
-```
-
-## psd
-
-PSD
-
-``` swift
-case psd
-```
-
-## gv
-
-DOT
-
-``` swift
-case gv
-```
-
-## tga
-
-Truevision TGA
-
-``` swift
-case tga
-```
-
-## plain
-
-Text
-
-``` swift
-case plain
-```
-
-## jpeg
-
-JPEG
-
-``` swift
-case jpeg
-```
-
-## xlib
-
-Xlib canvas
-
-``` swift
-case xlib
-```
-
-## dot
-
-DOT
-
-``` swift
-case dot
-```
-
-## gd
-
-GD
-
-``` swift
-case gd
-```
-
-## vrml
-
-VRML
-
-``` swift
-case vrml
-```
-
-## tiff
-
-TIFF (Tag Image File Format)
-
-``` swift
-case tiff
-```
-
-## xdot\_json
-
-Dot graph represented in JSON format
-
-``` swift
-case xdot_json
+case sgi
 ```
 
 ## vml
@@ -162,44 +26,12 @@ Vector Markup Language (VML)
 case vml
 ```
 
-## ico
+## vmlz
 
-Icon Image File Format
-
-``` swift
-case ico
-```
-
-## bmp
-
-Windows Bitmap Format
+Vector Markup Language (VML)
 
 ``` swift
-case bmp
-```
-
-## sgi
-
-SGI
-
-``` swift
-case sgi
-```
-
-## dot\_json
-
-Dot graph represented in JSON format
-
-``` swift
-case dot_json
-```
-
-## svgz
-
-Scalable Vector Graphics (Compressed)
-
-``` swift
-case svgz
+case vmlz
 ```
 
 ## svg
@@ -210,12 +42,84 @@ Scalable Vector Graphics
 case svg
 ```
 
-## exr
+## wbmp
 
-OpenEXR
+Wireless BitMap format
 
 ``` swift
-case exr
+case wbmp
+```
+
+## svgz
+
+Scalable Vector Graphics (Compressed)
+
+``` swift
+case svgz
+```
+
+## xdot
+
+DOT
+
+``` swift
+case xdot
+```
+
+## pic
+
+Kernighan's PIC graphics language
+
+``` swift
+case pic
+```
+
+## png
+
+Portable Network Graphics format
+
+``` swift
+case png
+```
+
+## jp2
+
+JPEG 2000
+
+``` swift
+case jp2
+```
+
+## cgimage
+
+CGImage bitmap format
+
+``` swift
+case cgimage
+```
+
+## json0
+
+Dot graph represented in JSON format
+
+``` swift
+case json0
+```
+
+## fig
+
+FIG
+
+``` swift
+case fig
+```
+
+## bmp
+
+Windows Bitmap Format
+
+``` swift
+case bmp
 ```
 
 ## cmapx
@@ -226,6 +130,38 @@ Server-side and client-side imagemaps
 case cmapx
 ```
 
+## jpg
+
+JPEG
+
+``` swift
+case jpg
+```
+
+## xdot1\_2
+
+DOT
+
+``` swift
+case xdot1_2
+```
+
+## pct
+
+PICT
+
+``` swift
+case pct
+```
+
+## pdf
+
+Portable Document Format (PDF)
+
+``` swift
+case pdf
+```
+
 ## imap
 
 Server-side and client-side imagemaps
@@ -234,12 +170,260 @@ Server-side and client-side imagemaps
 case imap
 ```
 
-## cgimage
+## tif
 
-CGImage bitmap format
+TIFF (Tag Image File Format)
 
 ``` swift
-case cgimage
+case tif
+```
+
+## psd
+
+PSD
+
+``` swift
+case psd
+```
+
+## pict
+
+PICT
+
+``` swift
+case pict
+```
+
+## dot\_json
+
+Dot graph represented in JSON format
+
+``` swift
+case dot_json
+```
+
+## exr
+
+OpenEXR
+
+``` swift
+case exr
+```
+
+## ps
+
+PostScript
+
+``` swift
+case ps
+```
+
+## tk
+
+TK graphics
+
+``` swift
+case tk
+```
+
+## x11
+
+Xlib canvas
+
+``` swift
+case x11
+```
+
+## jpeg
+
+JPEG
+
+``` swift
+case jpeg
+```
+
+## gif
+
+GIF
+
+``` swift
+case gif
+```
+
+## gv
+
+DOT
+
+``` swift
+case gv
+```
+
+## jpe
+
+JPEG
+
+``` swift
+case jpe
+```
+
+## xdot1\_4
+
+DOT
+
+``` swift
+case xdot1_4
+```
+
+## gd
+
+GD
+
+``` swift
+case gd
+```
+
+## plain\_ext
+
+Simple text format
+
+``` swift
+case plain_ext
+```
+
+## cmapx\_np
+
+Server-side and client-side imagemaps
+
+``` swift
+case cmapx_np
+```
+
+## xlib
+
+Xlib canvas
+
+``` swift
+case xlib
+```
+
+## webp
+
+Image format for the Web
+
+``` swift
+case webp
+```
+
+## ico
+
+Icon Image File Format
+
+``` swift
+case ico
+```
+
+## ismap
+
+Server-side imagemap (deprecated)
+
+``` swift
+case ismap
+```
+
+## canon
+
+Canon Image File Format (CIFF)
+
+``` swift
+case canon
+```
+
+## ps2
+
+PostScript for PDF
+
+``` swift
+case ps2
+```
+
+## pov
+
+POV-Ray markup language (prototype)
+
+``` swift
+case pov
+```
+
+## vrml
+
+VRML
+
+``` swift
+case vrml
+```
+
+## xdot\_json
+
+Dot graph represented in JSON format
+
+``` swift
+case xdot_json
+```
+
+## tga
+
+Truevision TGA
+
+``` swift
+case tga
+```
+
+## dot
+
+DOT
+
+``` swift
+case dot
+```
+
+## cmap
+
+Client-side imagemap (deprecated)
+
+``` swift
+case cmap
+```
+
+## imap\_np
+
+Server-side and client-side imagemaps
+
+``` swift
+case imap_np
+```
+
+## gd2
+
+GD2
+
+``` swift
+case gd2
+```
+
+## json
+
+Dot graph represented in JSON format
+
+``` swift
+case json
+```
+
+## plain
+
+Text
+
+``` swift
+case plain
 ```
 
 ## eps
@@ -258,194 +442,10 @@ GTK canvas
 case gtk
 ```
 
-## pict
-
-PICT
-
-``` swift
-case pict
-```
-
-## ismap
-
-Server-side imagemap (deprecated)
-
-``` swift
-case ismap
-```
-
-## xdot1\_4
-
-DOT
-
-``` swift
-case xdot1_4
-```
-
-## vmlz
-
-Vector Markup Language (VML)
-
-``` swift
-case vmlz
-```
-
-## xdot1\_2
-
-DOT
-
-``` swift
-case xdot1_2
-```
-
-## cmap
-
-Client-side imagemap (deprecated)
-
-``` swift
-case cmap
-```
-
-## json
-
-Dot graph represented in JSON format
-
-``` swift
-case json
-```
-
-## ps
-
-PostScript
-
-``` swift
-case ps
-```
-
-## plain\_ext
-
-Simple text format
-
-``` swift
-case plain_ext
-```
-
-## xdot
-
-DOT
-
-``` swift
-case xdot
-```
-
-## canon
-
-Canon Image File Format (CIFF)
-
-``` swift
-case canon
-```
-
-## pov
-
-POV-Ray markup language (prototype)
-
-``` swift
-case pov
-```
-
-## gd2
-
-GD2
-
-``` swift
-case gd2
-```
-
-## png
-
-Portable Network Graphics format
-
-``` swift
-case png
-```
-
-## pic
-
-Kernighan's PIC graphics language
-
-``` swift
-case pic
-```
-
-## gif
-
-GIF
-
-``` swift
-case gif
-```
-
-## webp
-
-Image format for the Web
-
-``` swift
-case webp
-```
-
-## x11
-
-Xlib canvas
-
-``` swift
-case x11
-```
-
-## json0
-
-Dot graph represented in JSON format
-
-``` swift
-case json0
-```
-
-## cmapx\_np
-
-Server-side and client-side imagemaps
-
-``` swift
-case cmapx_np
-```
-
-## wbmp
-
-Wireless BitMap format
-
-``` swift
-case wbmp
-```
-
-## tif
+## tiff
 
 TIFF (Tag Image File Format)
 
 ``` swift
-case tif
-```
-
-## jpe
-
-JPEG
-
-``` swift
-case jpe
-```
-
-## imap\_np
-
-Server-side and client-side imagemaps
-
-``` swift
-case imap_np
+case tiff
 ```
