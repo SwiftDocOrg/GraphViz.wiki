@@ -10,16 +10,10 @@ public enum GradientStyle
 
 ## Enumeration Cases
 
-## named
+## rgba
 
 ``` swift
-case named(: Name)
-```
-
-## transparent
-
-``` swift
-case transparent
+case rgba(red: UInt8, green: UInt8, blue: UInt8, alpha: UInt8)
 ```
 
 ## rgb
@@ -28,16 +22,10 @@ case transparent
 case rgb(red: UInt8, green: UInt8, blue: UInt8)
 ```
 
-## radial
+## transparent
 
 ``` swift
-case radial
-```
-
-## hsv
-
-``` swift
-case hsv(hue: Double, saturation: Double, value: Double)
+case transparent
 ```
 
 ## custom
@@ -46,16 +34,28 @@ case hsv(hue: Double, saturation: Double, value: Double)
 case custom(: String)
 ```
 
-## rgba
+## hsv
 
 ``` swift
-case rgba(red: UInt8, green: UInt8, blue: UInt8, alpha: UInt8)
+case hsv(hue: Double, saturation: Double, value: Double)
 ```
 
 ## linear
 
 ``` swift
 case linear
+```
+
+## named
+
+``` swift
+case named(: Name)
+```
+
+## radial
+
+``` swift
+case radial
 ```
 
 ## Initializers

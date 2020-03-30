@@ -20,14 +20,14 @@ public init(origin: Point, size: Size)
 
 ## Properties
 
-## size
-
-``` swift
-var size: Size
-```
-
 ## origin
 
 ``` swift
 var origin: Point
+```
+
+## size
+
+``` swift
+var size: Size
 ```

@@ -12,14 +12,14 @@ public enum Location
 
 ## Enumeration Cases
 
-## beginning
-
-``` swift
-case beginning
-```
-
 ## end
 
 ``` swift
 case end
+```
+
+## beginning
+
+``` swift
+case beginning
 ```

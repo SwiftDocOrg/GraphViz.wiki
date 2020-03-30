@@ -10,13 +10,31 @@ public struct Attributes: Hashable
 
 ## Properties
 
-## style
+## ordering
+
+If the value of the attribute is "out", then the outedges of a node, that is, edges with the node as its tail node, must appear left-to-right in the same order in which they are defined in the input. If the value of the attribute is "in", then the inedges of a node must appear left-to-right in the same order in which they are defined in the input. If defined as a graph or subgraph attribute, the value is applied to all nodes in the graph or subgraph. Note that the graph attribute takes precedence over the node attribute.
 
 ``` swift
-var style: Style?
+var ordering: Ordering?
 ```
 
-> Defines the graphic style on an object.
+## url
+
+``` swift
+var url: URL?
+```
+
+## dictionaryValue
+
+``` swift
+var dictionaryValue: [String: Any]
+```
+
+## shape
+
+``` swift
+var shape: Node.Shape?
+```
 
 ## rank
 
@@ -27,6 +45,16 @@ var rank: Rank?
 ```
 
 > dot only
+
+## sortValue
+
+If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+
+``` swift
+var sortValue: Int?
+```
+
+> GCN    int    0    0
 
 ## fillColor
 
@@ -44,6 +72,12 @@ By default, the justification of multi-line labels is done within the largest co
 var noJustify: Bool?
 ```
 
+## fontSize
+
+``` swift
+var fontSize: Double?
+```
+
 ## borderColor
 
 ``` swift
@@ -55,36 +89,6 @@ var borderColor: Color?
 > Color used to draw the bounding box around a cluster. If pencolor is not defined, color is used. If this is not defined, bgcolor is used. If this is not defined, the default is used.
 > Note that a cluster inherits the root graph's attributes if defined. Thus, if the root graph has defined a pencolor, this will override a color or bgcolor attribute set for the cluster.
 
-## fontSize
-
-``` swift
-var fontSize: Double?
-```
-
-## fontName
-
-``` swift
-var fontName: String?
-```
-
-> The name of the used font. (System dependend)
-> The font size for object labels.
-
-## backgroundColor
-
-``` swift
-var backgroundColor: Color?
-```
-
-> The shape of a node.
-> When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
-
-## dictionaryValue
-
-``` swift
-var dictionaryValue: [String: Any]
-```
-
 ## borderWidth
 
 penwidth
@@ -92,37 +96,6 @@ Specifies the width of the pen, in points, used to draw lines and curves, includ
 
 ``` swift
 var borderWidth: Double?
-```
-
-## area
-
-Indicates the preferred area for a node or empty cluster when laid out by patchwork.
-1.0    \>0    patchwork only
-
-``` swift
-var area: Double?
-```
-
-## textColor
-
-``` swift
-var textColor: Color?
-```
-
-> The font color for object labels.
-
-## href
-
-``` swift
-var href: String?
-```
-
-## size
-
-The node size set by height and width is kept fixed and not expanded to contain the text label.
-
-``` swift
-var size: Size?
 ```
 
 ## \`class\`
@@ -133,32 +106,59 @@ Unofficial, but supported by certain output formats, like svg.
 var `class`: String?
 ```
 
-## shape
+## backgroundColor
 
 ``` swift
-var shape: Node.Shape?
+var backgroundColor: Color?
 ```
 
-## ordering
+> The shape of a node.
+> When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
 
-If the value of the attribute is "out", then the outedges of a node, that is, edges with the node as its tail node, must appear left-to-right in the same order in which they are defined in the input. If the value of the attribute is "in", then the inedges of a node must appear left-to-right in the same order in which they are defined in the input. If defined as a graph or subgraph attribute, the value is applied to all nodes in the graph or subgraph. Note that the graph attribute takes precedence over the node attribute.
+## size
+
+The node size set by height and width is kept fixed and not expanded to contain the text label.
 
 ``` swift
-var ordering: Ordering?
+var size: Size?
 ```
 
-## sortValue
-
-If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+## href
 
 ``` swift
-var sortValue: Int?
+var href: String?
 ```
 
-> GCN    int    0    0
-
-## url
+## textColor
 
 ``` swift
-var url: URL?
+var textColor: Color?
 ```
+
+> The font color for object labels.
+
+## area
+
+Indicates the preferred area for a node or empty cluster when laid out by patchwork.
+1.0    \>0    patchwork only
+
+``` swift
+var area: Double?
+```
+
+## style
+
+``` swift
+var style: Style?
+```
+
+> Defines the graphic style on an object.
+
+## fontName
+
+``` swift
+var fontName: String?
+```
+
+> The name of the used font. (System dependend)
+> The font size for object labels.

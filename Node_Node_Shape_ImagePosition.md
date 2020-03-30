@@ -10,4 +10,4 @@ public enum ImagePosition
 
 ## Nested Types
 
-[`Node.Node.Shape.ImagePosition.Size`](Node_Node_Shape_ImagePosition_Size)
+[`Node.Node.Shape.ImagePosition.FixedSize`](Node_Node_Shape_ImagePosition_FixedSize)
