@@ -10,15 +10,9 @@
 
 ## Nested Types
 
-[`GraphMember.Subgraph.Node.Edge.GraphBuilder`](GraphMember_Subgraph_Node_Edge_GraphBuilder), [`Subgraph.Subgraph.Rank`](Subgraph_Subgraph_Rank), [`Subgraph.Subgraph.Rank.Style.Attributes`](Subgraph_Subgraph_Rank_Style_Attributes), [`Subgraph.Subgraph.Rank.Style`](Subgraph_Subgraph_Rank_Style)
+[`Subgraph.Subgraph.Rank`](Subgraph_Subgraph_Rank), [`Subgraph.Subgraph.Rank.Style.Attributes`](Subgraph_Subgraph_Rank_Style_Attributes), [`GraphMember.Subgraph.Node.Edge.GraphBuilder`](GraphMember_Subgraph_Node_Edge_GraphBuilder), [`Subgraph.Subgraph.Rank.Style`](Subgraph_Subgraph_Rank_Style)
 
 ## Initializers
-
-## init(id:\_:)
-
-``` swift
-public init(id: String? = nil, _ builder: () -> SubgraphMember)
-```
 
 ## init(id:)
 
@@ -26,15 +20,59 @@ public init(id: String? = nil, _ builder: () -> SubgraphMember)
 public init(id: String? = nil)
 ```
 
-## Properties
-
-## area
-
-Indicates the preferred area for a node or empty cluster when laid out by patchwork.
-1.0    \>0    patchwork only
+## init(id:\_:)
 
 ``` swift
-var area: Double?
+public init(id: String? = nil, _ builder: () -> SubgraphMember)
+```
+
+## Properties
+
+## attributes
+
+``` swift
+var attributes: Attributes = Attributes()
+```
+
+## id
+
+``` swift
+var id: String?
+```
+
+## fillColor
+
+``` swift
+var fillColor: Color?
+```
+
+> Important: Setting fillColor sets `style` to .filled; setting `nil` fillColor sets `style` to `nil`
+
+## fontSize
+
+``` swift
+var fontSize: Double?
+```
+
+## href
+
+``` swift
+var href: String?
+```
+
+## fontName
+
+``` swift
+var fontName: String?
+```
+
+> The name of the used font. (System dependend)
+> The font size for object labels.
+
+## edges
+
+``` swift
+var edges: [Edge] = []
 ```
 
 ## size
@@ -45,77 +83,20 @@ The node size set by height and width is kept fixed and not expanded to contain 
 var size: Size?
 ```
 
-## nodes
+## sortValue
+
+If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
 
 ``` swift
-var nodes: [Node] = []
+var sortValue: Int?
 ```
 
-## dictionaryValue
-
-``` swift
-var dictionaryValue: [String: Any]
-```
-
-## style
-
-``` swift
-var style: Style?
-```
-
-> Defines the graphic style on an object.
-
-## backgroundColor
-
-``` swift
-var backgroundColor: Color?
-```
-
-> The shape of a node.
-> When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
-
-## fontSize
-
-``` swift
-var fontSize: Double?
-```
-
-## \`class\`
-
-Unofficial, but supported by certain output formats, like svg.
-
-``` swift
-var `class`: String?
-```
-
-## attributes
-
-``` swift
-var attributes: Attributes = Attributes()
-```
-
-## url
-
-``` swift
-var url: URL?
-```
-
-## edges
-
-``` swift
-var edges: [Edge] = []
-```
+> GCN    int    0    0
 
 ## members
 
 ``` swift
 var members: [GraphMember]
-```
-
-## shape
-
-``` swift
-var shape: Node.Shape?
 ```
 
 ## rank
@@ -141,22 +122,29 @@ has no edges,
 has no nodes with attributes, and
 has no attributes itself.
 
-## fontName
+## nodes
 
 ``` swift
-var fontName: String?
+var nodes: [Node] = []
 ```
 
-> The name of the used font. (System dependend)
-> The font size for object labels.
+## area
 
-## noJustify
-
-By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
+Indicates the preferred area for a node or empty cluster when laid out by patchwork.
+1.0    \>0    patchwork only
 
 ``` swift
-var noJustify: Bool?
+var area: Double?
 ```
+
+## backgroundColor
+
+``` swift
+var backgroundColor: Color?
+```
+
+> The shape of a node.
+> When attached to the root graph, this color is used as the background for entire canvas. For a cluster, it is used as the initial background for the cluster. If a cluster has a filled style, the cluster's fillcolor will overlay the background color.
 
 ## borderColor
 
@@ -169,15 +157,6 @@ var borderColor: Color?
 > Color used to draw the bounding box around a cluster. If pencolor is not defined, color is used. If this is not defined, bgcolor is used. If this is not defined, the default is used.
 > Note that a cluster inherits the root graph's attributes if defined. Thus, if the root graph has defined a pencolor, this will override a color or bgcolor attribute set for the cluster.
 
-## borderWidth
-
-penwidth
-Specifies the width of the pen, in points, used to draw lines and curves, including the boundaries of edges and clusters. The value is inherited by subclusters. It has no effect on text.
-
-``` swift
-var borderWidth: Double?
-```
-
 ## textColor
 
 ``` swift
@@ -186,20 +165,38 @@ var textColor: Color?
 
 > The font color for object labels.
 
-## sortValue
-
-If packmode indicates an array packing, this attribute specifies an insertion order among the components, with smaller values inserted first.
+## url
 
 ``` swift
-var sortValue: Int?
+var url: URL?
 ```
 
-> GCN    int    0    0
-
-## href
+## style
 
 ``` swift
-var href: String?
+var style: Style?
+```
+
+> Defines the graphic style on an object.
+
+## \`class\`
+
+Unofficial, but supported by certain output formats, like svg.
+
+``` swift
+var `class`: String?
+```
+
+## shape
+
+``` swift
+var shape: Node.Shape?
+```
+
+## dictionaryValue
+
+``` swift
+var dictionaryValue: [String: Any]
 ```
 
 ## ordering
@@ -210,32 +207,35 @@ If the value of the attribute is "out", then the outedges of a node, that is, ed
 var ordering: Ordering?
 ```
 
-## id
+## noJustify
+
+By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
 
 ``` swift
-var id: String?
+var noJustify: Bool?
 ```
 
-## fillColor
+## borderWidth
+
+penwidth
+Specifies the width of the pen, in points, used to draw lines and curves, including the boundaries of edges and clusters. The value is inherited by subclusters. It has no effect on text.
 
 ``` swift
-var fillColor: Color?
+var borderWidth: Double?
 ```
-
-> Important: Setting fillColor sets `style` to .filled; setting `nil` fillColor sets `style` to `nil`
 
 ## Methods
-
-## buildEither(first:)
-
-``` swift
-public static func buildEither(first: GraphMember) -> GraphMember
-```
 
 ## append(\_:)
 
 ``` swift
 public mutating func append(_ node: @autoclosure () -> Node)
+```
+
+## append(\_:)
+
+``` swift
+public mutating func append(_ edge: @autoclosure () -> Edge)
 ```
 
 ## buildEither(second:)
@@ -250,20 +250,20 @@ public static func buildEither(second: GraphMember) -> GraphMember
 public static func buildIf(_ member: GraphMember?) -> GraphMember
 ```
 
-## buildBlock(\_:)
-
-``` swift
-public static func buildBlock(_ members: GraphMember) -> GraphMember
-```
-
-## append(\_:)
-
-``` swift
-public mutating func append(_ edge: @autoclosure () -> Edge)
-```
-
 ## Cluster(\_:)
 
 ``` swift
 public func Cluster(_ builder: () -> SubgraphMember) -> Subgraph
+```
+
+## buildEither(first:)
+
+``` swift
+public static func buildEither(first: GraphMember) -> GraphMember
+```
+
+## buildBlock(\_:)
+
+``` swift
+public static func buildBlock(_ members: GraphMember) -> GraphMember
 ```

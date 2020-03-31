@@ -20,26 +20,26 @@ Sample values: 50,50,.5,'2.8 BSD' or 100,100,2,450,300. The first will take the 
 
 ## Properties
 
-## scale
-
-``` swift
-var scale: Double
-```
-
-## width
-
-``` swift
-var width: Double
-```
-
 ## center
 
 ``` swift
 var center: Center
 ```
 
+## scale
+
+``` swift
+var scale: Double
+```
+
 ## height
 
 ``` swift
 var height: Double
+```
+
+## width
+
+``` swift
+var width: Double
 ```

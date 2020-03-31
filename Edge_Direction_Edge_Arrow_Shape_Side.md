@@ -20,14 +20,14 @@ public enum Side
 var open: Bool?
 ```
 
-## side
-
-``` swift
-var side: Side?
-```
-
 ## shape
 
 ``` swift
 var shape: Shape?
+```
+
+## side
+
+``` swift
+var side: Side?
 ```

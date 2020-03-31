@@ -28,6 +28,12 @@ public init(from: Node, to: Node, direction: Direction? = nil)
 
 ## Properties
 
+## attributes
+
+``` swift
+var attributes: Attributes = .init()
+```
+
 ## direction
 
 ``` swift
@@ -35,9 +41,3 @@ var direction: Direction?
 ```
 
 > Sets the edge type for drawing arrowheads (not for ranking purposes).
-
-## attributes
-
-``` swift
-var attributes: Attributes = .init()
-```

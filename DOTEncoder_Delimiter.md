@@ -20,14 +20,6 @@ public init()
 
 ## Properties
 
-## attributeDelimiter
-
-The delimiter used for attributes.
-
-``` swift
-var attributeDelimiter: Delimiter?
-```
-
 ## statementDelimiter
 
 The delimiter used for statements.
@@ -36,12 +28,12 @@ The delimiter used for statements.
 var statementDelimiter: Delimiter?
 ```
 
-## indentation
+## attributeDelimiter
 
-The number of spaces used for indentation; `2` by default.
+The delimiter used for attributes.
 
 ``` swift
-var indentation: Int = 2
+var attributeDelimiter: Delimiter?
 ```
 
 ## omitEmptyNodes
@@ -50,6 +42,14 @@ Whether to omit node statements that comprise only an ID.
 
 ``` swift
 var omitEmptyNodes: Bool = true
+```
+
+## indentation
+
+The number of spaces used for indentation; `2` by default.
+
+``` swift
+var indentation: Int = 2
 ```
 
 ## Methods
