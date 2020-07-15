@@ -6,11 +6,11 @@ public enum Position
 
 ## Inheritance
 
-`Hashable`
+[`DOTRepresentable`](/DOTRepresentable), `Hashable`
 
 ## Enumeration Cases
 
-## point
+### `point`
 
 "%f,%f('\!')?" representing the point (x,y). The optional '\!' indicates the node position should not change (input-only).
 If dim is 3, point may also have the format "%f,%f,%f('\!')?" to represent the point (x,y,z).
@@ -19,7 +19,7 @@ If dim is 3, point may also have the format "%f,%f,%f('\!')?" to represent the p
 case point(point: Point)
 ```
 
-## spline
+### `spline`
 
 spline ( ';' spline )\*
 where spline    =    (endp)? (startp)? point (triple)+
@@ -30,4 +30,12 @@ If a spline has points p1 p2 p3 ... pn, (n = 1 (mod 3)), the points correspond t
 
 ``` swift
 case spline(points: [Point])
+```
+
+## Methods
+
+### `representation(in:)`
+
+``` swift
+func representation(in graph: Graph) -> String?
 ```

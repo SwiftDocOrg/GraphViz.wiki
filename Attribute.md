@@ -4,9 +4,13 @@
 @propertyWrapper public struct Attribute<Value>
 ```
 
+## Inheritance
+
+[`DOTRepresentable`](/DOTRepresentable), [`Attributable`](/Attributable)
+
 ## Initializers
 
-## init(\_:)
+### `init(_:)`
 
 ``` swift
 public init(_ name: String)
@@ -14,14 +18,20 @@ public init(_ name: String)
 
 ## Properties
 
-## wrappedValue
+### `name`
+
+``` swift
+let name: String
+```
+
+### `wrappedValue`
 
 ``` swift
 var wrappedValue: Value?
 ```
 
-## name
+### `typeErasedWrappedValue`
 
 ``` swift
-let name: String
+var typeErasedWrappedValue: Any?
 ```

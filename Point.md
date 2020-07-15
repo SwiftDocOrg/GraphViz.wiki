@@ -6,11 +6,11 @@ public struct Point: Hashable
 
 ## Inheritance
 
-`Hashable`
+[`DOTRepresentable`](/DOTRepresentable), `Hashable`
 
 ## Initializers
 
-## init(x:y:z:)
+### `init(x:y:z:)`
 
 ``` swift
 public init(x: Double, y: Double, z: Double? = nil)
@@ -18,26 +18,34 @@ public init(x: Double, y: Double, z: Double? = nil)
 
 ## Properties
 
-## x
+### `x`
 
 ``` swift
 var x: Double
 ```
 
-## z
-
-``` swift
-var z: Double?
-```
-
-## y
+### `y`
 
 ``` swift
 var y: Double
 ```
 
-## fixed
+### `z`
 
 ``` swift
-var fixed: Bool = false
+var z: Double?
+```
+
+### `fixed`
+
+``` swift
+var fixed: Bool
+```
+
+## Methods
+
+### `representation(in:)`
+
+``` swift
+func representation(in graph: Graph) -> String?
 ```

@@ -6,11 +6,11 @@ public struct Size: Hashable
 
 ## Inheritance
 
-`Hashable`
+[`DOTRepresentable`](/DOTRepresentable), `Hashable`
 
 ## Initializers
 
-## init(width:height:)
+### `init(width:height:)`
 
 ``` swift
 public init(width: Double, height: Double)
@@ -18,14 +18,22 @@ public init(width: Double, height: Double)
 
 ## Properties
 
-## width
+### `width`
 
 ``` swift
 var width: Double
 ```
 
-## height
+### `height`
 
 ``` swift
 var height: Double
+```
+
+## Methods
+
+### `representation(in:)`
+
+``` swift
+func representation(in graph: Graph) -> String?
 ```

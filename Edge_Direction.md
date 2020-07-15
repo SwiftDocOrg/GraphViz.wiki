@@ -8,36 +8,28 @@ public enum Direction
 
 `Hashable`, `String`
 
-## Nested Types
+## Enumeration Cases
 
-[`Edge.Direction.Edge.Arrow`](Edge_Direction_Edge_Arrow)
-
-## Initializers
-
-## init(from:to:direction:)
+### `none`
 
 ``` swift
-public init(from: Node.ID, to: Node.ID, direction: Direction? = nil)
+case none
 ```
 
-## init(from:to:direction:)
+### `forward`
 
 ``` swift
-public init(from: Node, to: Node, direction: Direction? = nil)
+case forward
 ```
 
-## Properties
-
-## attributes
+### `backward`
 
 ``` swift
-var attributes: Attributes = .init()
+case backward
 ```
 
-## direction
+### `both`
 
 ``` swift
-var direction: Direction?
+case both
 ```
-
-> Sets the edge type for drawing arrowheads (not for ranking purposes).
