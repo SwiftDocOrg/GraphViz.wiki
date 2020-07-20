@@ -10,10 +10,10 @@ public enum Shape
 
 ## Enumeration Cases
 
-### `doublecircle`
+### `doubleoctagon`
 
 ``` swift
-case doublecircle
+case doubleoctagon
 ```
 
 ### `plaintext`
@@ -22,34 +22,10 @@ case doublecircle
 case plaintext
 ```
 
-### `Msquare`
+### `invhouse`
 
 ``` swift
-case Msquare
-```
-
-### `circle`
-
-``` swift
-case circle
-```
-
-### `egg`
-
-``` swift
-case egg
-```
-
-### `Mdiamond`
-
-``` swift
-case Mdiamond
-```
-
-### `hexagon`
-
-``` swift
-case hexagon
+case invhouse
 ```
 
 ### `invtriangle`
@@ -58,70 +34,16 @@ case hexagon
 case invtriangle
 ```
 
-### `diamond`
-
-``` swift
-case diamond
-```
-
-### `triangle`
-
-``` swift
-case triangle
-```
-
-### `invtrapezium`
-
-``` swift
-case invtrapezium
-```
-
-### `invhouse`
-
-``` swift
-case invhouse
-```
-
-### `parallelogram`
-
-``` swift
-case parallelogram
-```
-
-### `box`
-
-``` swift
-case box
-```
-
-### `trapezium`
-
-``` swift
-case trapezium
-```
-
-### `doubleoctagon`
-
-``` swift
-case doubleoctagon
-```
-
-### `point`
-
-``` swift
-case point
-```
-
 ### `house`
 
 ``` swift
 case house
 ```
 
-### `octagon`
+### `hexagon`
 
 ``` swift
-case octagon
+case hexagon
 ```
 
 ### `Mcircle`
@@ -130,8 +52,86 @@ case octagon
 case Mcircle
 ```
 
+### `parallelogram`
+
+``` swift
+case parallelogram
+```
+
+### `egg`
+
+``` swift
+case egg
+```
+
+### `invtrapezium`
+
+``` swift
+case invtrapezium
+```
+
+### `trapezium`
+
+``` swift
+case trapezium
+```
+
+### `diamond`
+
+``` swift
+case diamond
+```
+
+### `circle`
+
+``` swift
+case circle
+```
+
 ### `ellipse`
 
 ``` swift
 case ellipse
+```
+
+### `doublecircle`
+
+``` swift
+case doublecircle
+```
+
+### `octagon`
+
+``` swift
+case octagon
+```
+
+### `point`
+
+``` swift
+case point
+```
+
+### `triangle`
+
+``` swift
+case triangle
+```
+
+### `Msquare`
+
+``` swift
+case Msquare
+```
+
+### `box`
+
+``` swift
+case box
+```
+
+### `Mdiamond`
+
+``` swift
+case Mdiamond
 ```
