@@ -106,7 +106,7 @@ bool    true        not dot
 ### `normalize`
 
 normalize
-If set, normalize coordinates of final layout so that the first point is at the origin, and then rotate the layout so that the angle of the first edge is specified by the value of normalize in degrees. If normalize is not a number, it is evaluated as a bool, with true corresponding to 0 degrees. NOTE: Since the attribute is evaluated first as a number, 0 and 1 cannot be used for false and true.
+If set, normalize coordinates of final layout so that the first point is at the origin, and then rotate the layout so that the angle of the first edge is specified by the value of normalize in degrees. If normalize is not a number, it is evaluated as a bool, with true corresponding to 0 degrees. NOTE:​ Since the attribute is evaluated first as a number, 0 and 1 cannot be used for false and true.
 
 ``` swift
 var normalize: Double?
@@ -594,7 +594,7 @@ var maximumNumberOfLayoutIterations: Int?
 ### `inputScale`
 
 inputscale
-For layout algorithms that support initial input positions (specified by the pos attribute), this attribute can be used to appropriately scale the values. By default, fdp and neato interpret the x and y values of pos as being in inches. (NOTE: neato -n(2) treats the coordinates as being in points, being the unit used by the layout algorithms for the pos attribute.) Thus, if the graph has pos attributes in points, one should set inputscale=72. This can also be set on the command line using the -s flag flag.
+For layout algorithms that support initial input positions (specified by the pos attribute), this attribute can be used to appropriately scale the values. By default, fdp and neato interpret the x and y values of pos as being in inches. (NOTE:​ neato -n(2) treats the coordinates as being in points, being the unit used by the layout algorithms for the pos attribute.) Thus, if the graph has pos attributes in points, one should set inputscale=72. This can also be set on the command line using the -s flag flag.
 If not set, no scaling is done and the units on input are treated as inches. A value of 0 is equivalent to inputscale=72.
 
 ``` swift
@@ -719,14 +719,6 @@ var minimumNodeSeparation: Double?
 
 > G    double    1.0    0.0    circo only
 
-### `resolution`
-
-This specifies the expected number of pixels per inch on a display device. For bitmap output, this guarantees that text rendering will be done more accurately, both in size and in placement. For SVG output, it is used to guarantee that the dimensions in the output correspond to the correct number of points or inches.
-
-``` swift
-var resolution: Double?
-```
-
 ### `fontPath`
 
 Directory list used by libgd to search for bitmap fonts if Graphviz was not built with the fontconfig library. If fontpath is not set, the environment variable DOTFONTPATH is checked. If that is not set, GDFONTPATH is checked. If not set, libgd uses its compiled-in font path. Note that fontpath is an attribute of the root graph.
@@ -774,12 +766,6 @@ var trueColor: Bool?
 Usually, the only time it is necessary to specify the truecolor model is if the graph uses more than 256 colors. However, if one uses bgcolor=transparent with a color palette, font antialiasing can show up as a fuzzy white area around characters. Using truecolor=true avoids this problem.
 
 > truecolor    G    bool            bitmap output only
-
-### `arrayValue`
-
-``` swift
-var arrayValue: [Attributable]
-```
 
 ### `dictionaryValue`
 

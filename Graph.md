@@ -8,14 +8,6 @@
 
 `Equatable`
 
-## Nested Type Aliases
-
-### `Fragment`
-
-``` swift
-typealias Fragment = GraphBuilder.Fragment
-```
-
 ## Initializers
 
 ### `init(directed:strict:)`
@@ -28,8 +20,8 @@ public init(directed: Bool = false, strict: Bool = false)
 
 #### Parameters
 
-  - directed: - directed: Whether the graph is directed; `false by default`.
-  - strict: - strict: Whether the graph is strict; `false` by default.
+  - directed: Whether the graph is directed; `false by default`.
+  - strict: Whether the graph is strict; `false` by default.
 
 ### `init(directed:strict:_:)`
 
@@ -60,7 +52,7 @@ var strict: Bool
 The id of the graph, is any.
 
 ``` swift
-var id: String?
+var id: String? = nil
 ```
 
 ### `subgraphs`
@@ -68,7 +60,7 @@ var id: String?
 Subgraphs contained by the graph.
 
 ``` swift
-var subgraphs: [Subgraph]
+var subgraphs: [Subgraph] = []
 ```
 
 ### `nodes`
@@ -76,7 +68,7 @@ var subgraphs: [Subgraph]
 Nodes contained by the graph.
 
 ``` swift
-var nodes: [Node]
+var nodes: [Node] = []
 ```
 
 ### `edges`
@@ -84,7 +76,7 @@ var nodes: [Node]
 Edges contained by the graph.
 
 ``` swift
-var edges: [Edge]
+var edges: [Edge] = []
 ```
 
 ### `isEmpty`
@@ -149,16 +141,4 @@ public mutating func append(_ edge: Edge)
 
 ``` swift
 public mutating func append<S>(contentsOf edges: S) where S.Element == Edge, S: Sequence
-```
-
-### `append(_:)`
-
-``` swift
-private mutating func append(_ fragment: Fragment)
-```
-
-### `append(typeErased:)`
-
-``` swift
-private mutating func append(typeErased member: GraphMember)
 ```

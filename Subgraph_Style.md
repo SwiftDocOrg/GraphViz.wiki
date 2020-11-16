@@ -6,7 +6,7 @@ public enum Style
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `Hashable`
+`Hashable`
 
 ## Enumeration Cases
 
@@ -56,12 +56,4 @@ case striped(: [Color])
 
 ``` swift
 case compound(: [Style])
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```

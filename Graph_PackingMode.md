@@ -7,7 +7,7 @@ The modes "node", "clust" or "graph" specify that the components should be packe
 public enum PackingMode
 ```
 
-> Important: The mode "array(\\\_flag)?(%d)?" is unsupported.
+> 
 
 ## Inheritance
 

@@ -6,7 +6,7 @@ public indirect enum Color
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `ExpressibleByStringLiteral`, `Hashable`
+`ExpressibleByStringLiteral`, `Hashable`
 
 ## Initializers
 
@@ -52,12 +52,4 @@ case hsv(hue: Double, saturation: Double, value: Double)
 
 ``` swift
 case custom(: String)
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```

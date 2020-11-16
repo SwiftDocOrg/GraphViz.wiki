@@ -311,7 +311,7 @@ var sameHead: String?
 var tail: Arrow?
 ```
 
-> Seealso: head
+> 
 
 ### `tailClip`
 
@@ -321,7 +321,7 @@ If true, the tail of an edge is clipped to the boundary of the tail node; otherw
 var tailClip: Bool?
 ```
 
-> Seealso: headClip
+> 
 
 ### `tailURL`
 
@@ -329,7 +329,7 @@ var tailClip: Bool?
 var tailURL: URL?
 ```
 
-> Seealso: headURL
+> 
 
 ### `tailTarget`
 
@@ -339,7 +339,7 @@ If the edge has a tailURL, this attribute determines which window of the browser
 var tailTarget: String?
 ```
 
-> Seealso: headTarget
+> 
 
 ### `tailTooltip`
 
@@ -347,7 +347,7 @@ var tailTarget: String?
 var tailTooltip: String?
 ```
 
-> Seealso: headTooltip
+> 
 
 ### `logicalTail`
 
@@ -371,7 +371,7 @@ var sameTail: String?
 > dot only
 > ```
 
-> Seealso: sameHead
+> 
 
 ### `tailLabel`
 
@@ -412,12 +412,6 @@ Preferred edge length, in inches.
 
 ``` swift
 var preferredEdgeLength: Double?
-```
-
-### `arrayValue`
-
-``` swift
-var arrayValue: [Attributable]
 ```
 
 ### `dictionaryValue`

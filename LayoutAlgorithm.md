@@ -20,7 +20,7 @@ case dot
 
 ### `neato`
 
-neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, Information Processing Letters 31:1, April 1989).
+neato draws undirected graphs using \`\`spring'' models (see Kamada and Kawai, Information Processing Letters 31:​1, April 1989).
 
 ``` swift
 case neato

@@ -6,7 +6,7 @@ public struct Point: Hashable
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `Hashable`
+`Hashable`
 
 ## Initializers
 
@@ -39,13 +39,5 @@ var z: Double?
 ### `fixed`
 
 ``` swift
-var fixed: Bool
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
+var fixed: Bool = false
 ```

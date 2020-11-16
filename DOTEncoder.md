@@ -26,7 +26,7 @@ public init()
 The number of spaces used for indentation; `2` by default.
 
 ``` swift
-var indentation: Int
+var indentation: Int = 2
 ```
 
 ### `statementDelimiter`
@@ -50,13 +50,7 @@ var attributeDelimiter: Delimiter?
 Whether to omit node statements that comprise only an ID.
 
 ``` swift
-var omitEmptyNodes: Bool
-```
-
-### `shared`
-
-``` swift
-let shared
+var omitEmptyNodes: Bool = true
 ```
 
 ## Methods
@@ -71,7 +65,7 @@ public static func encode(_ graph: Graph) -> String
 
 #### Parameters
 
-  - graph: - graph: The graph to represent.
+  - graph: The graph to represent.
 
 #### Returns
 
@@ -87,62 +81,8 @@ public func encode(_ graph: Graph) -> String
 
 #### Parameters
 
-  - graph: - graph: The graph to represent.
+  - graph: The graph to represent.
 
 #### Returns
 
 The DOT language representation.
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ subgraph: Subgraph, in graph: Graph) -> String
-```
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ node: Node, in graph: Graph) -> String?
-```
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ edge: Edge, in graph: Graph) -> String
-```
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ attributes: Graph.Attributes, in graph: Graph) -> [String]
-```
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ attributes: Subgraph.Attributes, in graph: Graph) -> [String]
-```
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ attributes: Node.Attributes, in graph: Graph) -> String?
-```
-
-### `encode(_:in:)`
-
-``` swift
-func encode(_ attributes: Edge.Attributes, in graph: Graph) -> String?
-```
-
-### `encode(_:in:)`
-
-``` swift
-private func encode(_ attributes: [String: Any], in graph: Graph) -> [String]?
-```
-
-### `escape(_:)`
-
-``` swift
-private func escape(_ string: String) -> String
-```

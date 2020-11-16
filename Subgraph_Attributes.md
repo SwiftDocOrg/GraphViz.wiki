@@ -93,7 +93,7 @@ var borderWidth: Double?
 var fillColor: Color?
 ```
 
-> Important: Setting fillColor sets \`style\` to .filled; setting \`nil\` fillColor sets \`style\` to \`nil\`
+> 
 
 ### `href`
 
@@ -130,14 +130,6 @@ var textColor: Color?
 
 > The font color for object labels.
 
-### `labelFloat`
-
-``` swift
-var labelFloat: Bool?
-```
-
-> If true, allows edge labels to be less constrained in position. In particular, it may appear on top of other edges
-
 ### `noJustify`
 
 By default, the justification of multi-line labels is done within the largest context that makes sense. Thus, in the label of a polygonal node, a left-justified line will align with the left side of the node (shifted by the prescribed margin). In record nodes, left-justified line will line up with the left side of the enclosing column of fields. If nojustify is "true", multi-line labels will be justified in the context of itself. For example, if the attribute is set, the first label line is long, and the second is shorter and left-justified, the second will align with the left-most character in the first line, regardless of how large the node might be.
@@ -146,47 +138,9 @@ By default, the justification of multi-line labels is done within the largest co
 var noJustify: Bool?
 ```
 
-### `constraint`
-
-If false, the edge is not used in ranking the nodes.
-
-``` swift
-var constraint: Bool?
-```
-
-Normally, edges are used to place the nodes on ranks. In the second graph below, all nodes were placed on different ranks. In the first example, the edge b -\> c does not add a constraint during rank assignment, so the only constraints are that a be above b and c.
-
-### `decorate`
-
-If true, the edge label is attached to the edge by a 2-segment polyline, underlining the label, then going to the closest point of spline.
-
-``` swift
-var decorate: Bool?
-```
-
-### `arrowSize`
-
-Multiplicative scale factor for arrowheads.
-
-``` swift
-var arrowSize: Double?
-```
-
-### `head`
-
-``` swift
-var head: Edge.Arrow?
-```
-
-### `tail`
-
-``` swift
-var tail: Edge.Arrow?
-```
-
 ### `rank`
 
-Rank constraints on the nodes in a subgraph. If rank="same", all nodes are placed on the same rank. If rank="min", all nodes are placed on the minimum rank. If rank="source", all nodes are placed on the minimum rank, and the only nodes on the minimum rank belong to some subgraph whose rank attribute is "source" or "min". Analogous criteria hold for rank="max" and rank="sink". (Note: the minimum rank is topmost or leftmost, and the maximum rank is bottommost or rightmost.)
+Rank constraints on the nodes in a subgraph. If rank="same", all nodes are placed on the same rank. If rank="min", all nodes are placed on the minimum rank. If rank="source", all nodes are placed on the minimum rank, and the only nodes on the minimum rank belong to some subgraph whose rank attribute is "source" or "min". Analogous criteria hold for rank="max" and rank="sink". (Note:​ the minimum rank is topmost or leftmost, and the maximum rank is bottommost or rightmost.)
 
 ``` swift
 var rank: Rank?
@@ -201,12 +155,6 @@ Indicates the preferred area for a node or empty cluster when laid out by patchw
 
 ``` swift
 var area: Double?
-```
-
-### `arrayValue`
-
-``` swift
-var arrayValue: [Attributable]
 ```
 
 ### `dictionaryValue`

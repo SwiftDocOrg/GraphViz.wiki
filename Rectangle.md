@@ -8,7 +8,7 @@ public struct Rectangle: Hashable
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `Hashable`
+`Hashable`
 
 ## Initializers
 
@@ -30,12 +30,4 @@ var origin: Point
 
 ``` swift
 var size: Size
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```

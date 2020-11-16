@@ -16,7 +16,7 @@ Note that input positions, specified by a node's pos attribute, are only used wh
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `Hashable`
+`Hashable`
 
 ## Enumeration Cases
 
@@ -36,12 +36,4 @@ case `self`
 
 ``` swift
 case random(seed: Int? = nil)
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```

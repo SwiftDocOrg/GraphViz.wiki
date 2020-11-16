@@ -8,14 +8,6 @@
 
 `Hashable`
 
-## Nested Type Aliases
-
-### `Fragment`
-
-``` swift
-typealias Fragment = SubgraphBuilder.Fragment
-```
-
 ## Initializers
 
 ### `init(id:)`
@@ -41,13 +33,13 @@ var id: String?
 ### `nodes`
 
 ``` swift
-var nodes: [Node]
+var nodes: [Node] = []
 ```
 
 ### `edges`
 
 ``` swift
-var edges: [Edge]
+var edges: [Edge] = []
 ```
 
 ### `attributes`
@@ -81,16 +73,4 @@ public mutating func append(_ node: @autoclosure () -> Node)
 
 ``` swift
 public mutating func append(_ edge: @autoclosure () -> Edge)
-```
-
-### `append(_:)`
-
-``` swift
-private mutating func append(_ fragment: Fragment)
-```
-
-### `append(typeErased:)`
-
-``` swift
-private mutating func append(typeErased member: SubgraphMember)
 ```

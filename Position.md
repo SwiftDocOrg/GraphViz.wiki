@@ -6,7 +6,7 @@ public enum Position
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `Hashable`
+`Hashable`
 
 ## Enumeration Cases
 
@@ -30,12 +30,4 @@ If a spline has points p1 p2 p3 ... pn, (n = 1 (mod 3)), the points correspond t
 
 ``` swift
 case spline(points: [Point])
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```

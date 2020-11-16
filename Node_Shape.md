@@ -10,64 +10,16 @@ public enum Shape
 
 ## Enumeration Cases
 
-### `doubleoctagon`
+### `component`
 
 ``` swift
-case doubleoctagon
+case component
 ```
 
-### `plaintext`
+### `Msquare`
 
 ``` swift
-case plaintext
-```
-
-### `invhouse`
-
-``` swift
-case invhouse
-```
-
-### `invtriangle`
-
-``` swift
-case invtriangle
-```
-
-### `house`
-
-``` swift
-case house
-```
-
-### `hexagon`
-
-``` swift
-case hexagon
-```
-
-### `Mcircle`
-
-``` swift
-case Mcircle
-```
-
-### `parallelogram`
-
-``` swift
-case parallelogram
-```
-
-### `egg`
-
-``` swift
-case egg
-```
-
-### `invtrapezium`
-
-``` swift
-case invtrapezium
+case Msquare
 ```
 
 ### `trapezium`
@@ -76,28 +28,130 @@ case invtrapezium
 case trapezium
 ```
 
+### `plain`
+
+``` swift
+case plain
+```
+
+### `house`
+
+``` swift
+case house
+```
+
+### `cylinder`
+
+``` swift
+case cylinder
+```
+
+### `doubleoctagon`
+
+``` swift
+case doubleoctagon
+```
+
+### `oval`
+
+``` swift
+case oval
+```
+
+### `triangle`
+
+``` swift
+case triangle
+```
+
+### `polygon`
+
+``` swift
+case polygon
+```
+
+### `invtrapezium`
+
+``` swift
+case invtrapezium
+```
+
+### `rectangle`
+
+``` swift
+case rectangle
+```
+
+### `egg`
+
+``` swift
+case egg
+```
+
+### `tab`
+
+``` swift
+case tab
+```
+
+### `parallelogram`
+
+``` swift
+case parallelogram
+```
+
+### `hexagon`
+
+``` swift
+case hexagon
+```
+
 ### `diamond`
 
 ``` swift
 case diamond
 ```
 
-### `circle`
+### `invtriangle`
 
 ``` swift
-case circle
+case invtriangle
 ```
 
-### `ellipse`
+### `box`
 
 ``` swift
-case ellipse
+case box
+```
+
+### `plaintext`
+
+``` swift
+case plaintext
 ```
 
 ### `doublecircle`
 
 ``` swift
 case doublecircle
+```
+
+### `note`
+
+``` swift
+case note
+```
+
+### `invhouse`
+
+``` swift
+case invhouse
+```
+
+### `box3d`
+
+``` swift
+case box3d
 ```
 
 ### `octagon`
@@ -112,26 +166,56 @@ case octagon
 case point
 ```
 
-### `triangle`
+### `cds`
 
 ``` swift
-case triangle
+case cds
 ```
 
-### `Msquare`
+### `star`
 
 ``` swift
-case Msquare
+case star
 ```
 
-### `box`
+### `Mcircle`
 
 ``` swift
-case box
+case Mcircle
 ```
 
 ### `Mdiamond`
 
 ``` swift
 case Mdiamond
+```
+
+### `signature`
+
+``` swift
+case signature
+```
+
+### `folder`
+
+``` swift
+case folder
+```
+
+### `square`
+
+``` swift
+case square
+```
+
+### `circle`
+
+``` swift
+case circle
+```
+
+### `ellipse`
+
+``` swift
+case ellipse
 ```

@@ -8,7 +8,7 @@ public struct Arrow: Hashable
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `Hashable`
+`Hashable`
 
 ## Properties
 
@@ -28,12 +28,4 @@ var open: Bool?
 
 ``` swift
 var side: Side?
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```

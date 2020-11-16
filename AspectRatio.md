@@ -8,7 +8,7 @@ public enum AspectRatio
 
 ## Inheritance
 
-[`DOTRepresentable`](/DOTRepresentable), `ExpressibleByFloatLiteral`, `ExpressibleByIntegerLiteral`, `Hashable`
+`ExpressibleByFloatLiteral`, `ExpressibleByIntegerLiteral`, `Hashable`
 
 ## Initializers
 
@@ -64,12 +64,4 @@ If ratio = "auto", the page attribute is set and the graph cannot be drawn on a 
 
 ``` swift
 case auto
-```
-
-## Methods
-
-### `representation(in:)`
-
-``` swift
-func representation(in graph: Graph) -> String?
 ```
