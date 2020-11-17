@@ -47,6 +47,7 @@
   - [Point](./Point)
   - [Position](./Position)
   - [Rectangle](./Rectangle)
+  - [Renderer](./Renderer)
   - [Size](./Size)
   - [Subgraph](./Subgraph)
   - [Subgraph.Attributes](./Subgraph.Attributes)

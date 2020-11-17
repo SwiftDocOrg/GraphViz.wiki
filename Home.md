@@ -73,6 +73,8 @@
   - [Size](./Size)
   - [GraphBuilder](./GraphBuilder)
   - [SubgraphBuilder](./SubgraphBuilder)
+  - [Renderer](./Renderer):
+    A GraphViz renderer.
 
 # Protocols
 

@@ -101,12 +101,6 @@ var attributes: Attributes
 
 ## Methods
 
-### `render(using:to:)`
-
-``` swift
-public func render(using layout: LayoutAlgorithm, to format: Format) throws -> Data
-```
-
 ### `append(_:)`
 
 ``` swift
@@ -142,3 +136,20 @@ public mutating func append(_ edge: Edge)
 ``` swift
 public mutating func append<S>(contentsOf edges: S) where S.Element == Edge, S: Sequence
 ```
+
+### `render(using:to:)`
+
+Renders the graph using the specified layout algorithm to the desired output format.
+
+``` swift
+public func render(using layout: LayoutAlgorithm, to format: Format) throws -> Data
+```
+
+#### Parameters
+
+  - layout: The layout algorithm.
+  - format: The output format.
+
+#### Throws
+
+`CocoaError` if the corresponding GraphViz tool isn't available.
