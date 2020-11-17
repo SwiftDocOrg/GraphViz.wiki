@@ -10,160 +10,10 @@ public enum Shape
 
 ## Enumeration Cases
 
-### `component`
-
-``` swift
-case component
-```
-
-### `Msquare`
-
-``` swift
-case Msquare
-```
-
-### `trapezium`
-
-``` swift
-case trapezium
-```
-
-### `plain`
-
-``` swift
-case plain
-```
-
-### `house`
-
-``` swift
-case house
-```
-
-### `cylinder`
-
-``` swift
-case cylinder
-```
-
-### `doubleoctagon`
-
-``` swift
-case doubleoctagon
-```
-
-### `oval`
-
-``` swift
-case oval
-```
-
-### `triangle`
-
-``` swift
-case triangle
-```
-
-### `polygon`
-
-``` swift
-case polygon
-```
-
-### `invtrapezium`
-
-``` swift
-case invtrapezium
-```
-
-### `rectangle`
-
-``` swift
-case rectangle
-```
-
-### `egg`
-
-``` swift
-case egg
-```
-
-### `tab`
-
-``` swift
-case tab
-```
-
-### `parallelogram`
-
-``` swift
-case parallelogram
-```
-
-### `hexagon`
-
-``` swift
-case hexagon
-```
-
-### `diamond`
-
-``` swift
-case diamond
-```
-
-### `invtriangle`
-
-``` swift
-case invtriangle
-```
-
-### `box`
-
-``` swift
-case box
-```
-
-### `plaintext`
-
-``` swift
-case plaintext
-```
-
 ### `doublecircle`
 
 ``` swift
 case doublecircle
-```
-
-### `note`
-
-``` swift
-case note
-```
-
-### `invhouse`
-
-``` swift
-case invhouse
-```
-
-### `box3d`
-
-``` swift
-case box3d
-```
-
-### `octagon`
-
-``` swift
-case octagon
-```
-
-### `point`
-
-``` swift
-case point
 ```
 
 ### `cds`
@@ -172,40 +22,46 @@ case point
 case cds
 ```
 
+### `parallelogram`
+
+``` swift
+case parallelogram
+```
+
+### `plain`
+
+``` swift
+case plain
+```
+
 ### `star`
 
 ``` swift
 case star
 ```
 
-### `Mcircle`
+### `point`
 
 ``` swift
-case Mcircle
+case point
 ```
 
-### `Mdiamond`
+### `box3d`
 
 ``` swift
-case Mdiamond
+case box3d
 ```
 
-### `signature`
+### `doubleoctagon`
 
 ``` swift
-case signature
+case doubleoctagon
 ```
 
-### `folder`
+### `rectangle`
 
 ``` swift
-case folder
-```
-
-### `square`
-
-``` swift
-case square
+case rectangle
 ```
 
 ### `circle`
@@ -214,8 +70,152 @@ case square
 case circle
 ```
 
+### `octagon`
+
+``` swift
+case octagon
+```
+
+### `Msquare`
+
+``` swift
+case Msquare
+```
+
+### `cylinder`
+
+``` swift
+case cylinder
+```
+
+### `invtriangle`
+
+``` swift
+case invtriangle
+```
+
+### `polygon`
+
+``` swift
+case polygon
+```
+
+### `trapezium`
+
+``` swift
+case trapezium
+```
+
+### `oval`
+
+``` swift
+case oval
+```
+
+### `tab`
+
+``` swift
+case tab
+```
+
+### `house`
+
+``` swift
+case house
+```
+
+### `plaintext`
+
+``` swift
+case plaintext
+```
+
+### `diamond`
+
+``` swift
+case diamond
+```
+
+### `Mcircle`
+
+``` swift
+case Mcircle
+```
+
+### `component`
+
+``` swift
+case component
+```
+
+### `folder`
+
+``` swift
+case folder
+```
+
+### `Mdiamond`
+
+``` swift
+case Mdiamond
+```
+
+### `hexagon`
+
+``` swift
+case hexagon
+```
+
+### `egg`
+
+``` swift
+case egg
+```
+
+### `square`
+
+``` swift
+case square
+```
+
+### `note`
+
+``` swift
+case note
+```
+
+### `box`
+
+``` swift
+case box
+```
+
+### `invtrapezium`
+
+``` swift
+case invtrapezium
+```
+
+### `signature`
+
+``` swift
+case signature
+```
+
+### `triangle`
+
+``` swift
+case triangle
+```
+
 ### `ellipse`
 
 ``` swift
 case ellipse
+```
+
+### `invhouse`
+
+``` swift
+case invhouse
 ```

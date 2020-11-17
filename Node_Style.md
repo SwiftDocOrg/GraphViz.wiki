@@ -69,3 +69,11 @@ case wedged(: [Color])
 ``` swift
 case compound(: [Style])
 ```
+
+## Properties
+
+### `colors`
+
+``` swift
+var colors: [Color]?
+```
