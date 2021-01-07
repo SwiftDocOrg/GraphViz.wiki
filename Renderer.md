@@ -10,38 +10,34 @@ public class Renderer
 
 ## Initializers
 
-### `init(layout:)`
+### `init(layout:options:)`
 
 Creates a renderer for the specified layout algorithm.
 
 ``` swift
-public convenience init(layout: LayoutAlgorithm) throws
+public init(layout: LayoutAlgorithm, options: Options = [])
 ```
 
 #### Throws
 
 `CocoaError` if the corresponding GraphViz tool isn't available.
 
-### `init(url:)`
-
-Creates a renderer using the tool at the provided URL.
-
-``` swift
-public init(url: URL) throws
-```
-
-#### Throws
-
-`CocoaError` if the corresponding tool isn't available.
-
 ## Properties
 
-### `url`
+### `layout`
 
-The location of the GraphViz tool.
+The layout algorithm used.
 
 ``` swift
-let url: URL
+var layout: LayoutAlgorithm
+```
+
+### `options`
+
+The rendering options.
+
+``` swift
+var options: Options = []
 ```
 
 ## Methods
@@ -61,7 +57,7 @@ public func render(graph: Graph, to format: Format) throws -> Data
 
 #### Throws
 
-`CocoaError` if the tool's external process fails.
+`Error` if GraphViz is unable to render.
 
 ### `render(dot:to:)`
 
@@ -78,4 +74,4 @@ public func render(dot: String, to format: Format) throws -> Data
 
 #### Throws
 
-`CocoaError` if the tool's external process fails.
+`Error` if GraphViz is unable to render.

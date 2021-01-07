@@ -73,8 +73,12 @@
   - [Size](./Size)
   - [GraphBuilder](./GraphBuilder)
   - [SubgraphBuilder](./SubgraphBuilder)
+  - [Error](./Error):
+    A libgit error.
   - [Renderer](./Renderer):
     A GraphViz renderer.
+  - [Renderer.Options](./Renderer_Options):
+    Rendering options.
 
 # Protocols
 
@@ -84,3 +88,5 @@
 # Global Functions
 
   - [Cluster(\_:​)](./Cluster\(_:\))
+  - [attempt(throwing:​)](./attempt\(throwing:\))
+  - [attempt(throwing:​)](./attempt\(throwing:\))

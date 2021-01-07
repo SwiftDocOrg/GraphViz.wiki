@@ -137,18 +137,19 @@ public mutating func append(_ edge: Edge)
 public mutating func append<S>(contentsOf edges: S) where S.Element == Edge, S: Sequence
 ```
 
-### `render(using:to:)`
+### `render(using:to:with:)`
 
 Renders the graph using the specified layout algorithm to the desired output format.
 
 ``` swift
-public func render(using layout: LayoutAlgorithm, to format: Format) throws -> Data
+public func render(using layout: LayoutAlgorithm, to format: Format, with options: Renderer.Options = []) throws -> Data
 ```
 
 #### Parameters
 
   - layout: The layout algorithm.
   - format: The output format.
+  - options: The rendering options.
 
 #### Throws
 

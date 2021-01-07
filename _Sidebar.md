@@ -16,6 +16,7 @@
   - [Edge.Direction](./Edge.Direction)
   - [Edge.Port](./Edge.Port)
   - [Edge.Style](./Edge.Style)
+  - [Error](./Error)
   - [Format](./Format)
   - [Graph](./Graph)
   - [Graph.Attributes](./Graph.Attributes)
@@ -48,6 +49,7 @@
   - [Position](./Position)
   - [Rectangle](./Rectangle)
   - [Renderer](./Renderer)
+  - [Renderer.Options](./Renderer.Options)
   - [Size](./Size)
   - [Subgraph](./Subgraph)
   - [Subgraph.Attributes](./Subgraph.Attributes)
@@ -69,5 +71,6 @@
 <summary>Global Functions</summary>
 
   - [Cluster(\_:)](./Cluster\(_:\))
+  - [attempt(throwing:)](./attempt\(throwing:\))
 
 </details>
